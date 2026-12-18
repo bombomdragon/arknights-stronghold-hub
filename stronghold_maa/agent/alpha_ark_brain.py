@@ -1360,6 +1360,31 @@ class AlphaArkPlacer:
         return obj.cpu().numpy()
 
     @torch.no_grad()
+    def score_layouts(
+        self,
+        env: StrongholdRLEnv,
+        specs: list[CombatUnitSpec],
+        layouts: list[dict[int, tuple[int, int, str]]],
+    ) -> list[float]:
+        """使用 placement-scorer-v0.1.0 对多套候选布阵进行批量神经网络评分。"""
+        if not specs or not layouts or self.scorer is None:
+            return [0.0 for _ in layouts]
+        enc = self._encode_inputs(env, specs, {})
+        tile_to_j = {(gc, gr): j for j, (_, _, gc, gr) in enumerate(enc["dmap"])}
+        B = len(layouts)
+        cur_t = np.full((B, GEN_T_SLOTS), -1, dtype=np.int64)
+        cur_d = np.zeros((B, GEN_T_SLOTS), dtype=np.int64)
+        for b, lay in enumerate(layouts):
+            for idx, (gc, gr, fac) in lay.items():
+                if 0 <= idx < GEN_T_SLOTS:
+                    j = tile_to_j.get((int(gc), int(gr)), -1)
+                    if j >= 0:
+                        cur_t[b, idx] = j
+                        cur_d[b, idx] = GEN_DIR_IDX.get(str(fac).upper(), 1)
+        scores = self._score_candidates(enc, cur_t, cur_d)
+        return [float(x) for x in scores]
+
+    @torch.no_grad()
     def plan_deployment(
         self,
         env: StrongholdRLEnv,

@@ -79,13 +79,15 @@
         </div>
         <div id="relayStatusCard" class="brain-panel-card is-relay">
           <div class="brain-panel-head">
-            <span class="brain-panel-title">接力指挥通道</span>
+            <span class="brain-panel-title">接力指挥 / MCP 通道</span>
             <span id="relayStateBadge" class="brain-panel-badge tnum">待命中</span>
           </div>
-          <div id="relayNoteLine" class="brain-panel-note">每回合休整期推送局面至本地 JSON API，等待指挥官下发宏决策与摆位。</div>
+          <div id="relayNoteLine" class="brain-panel-note">休整期推送局面至 JSON API 与 MCP stdio Server，内置攻略 RAG 检索与 AlphaArk 站位打分试算。</div>
           <div class="brain-panel-endpoints" translate="no">
-            <code>GET /api/relay/state</code>
-            <code>POST /api/relay/plan</code>
+            <code>MCP stdio</code>
+            <code>/api/relay/state</code>
+            <code>/api/guide/query</code>
+            <code>/api/lineup/evaluate</code>
           </div>
         </div>
         <div id="alphaArkInfoCard" class="brain-panel-card is-alpha" style="display:none">
@@ -299,6 +301,7 @@
               <button type="button" class="btn" onclick="sendManualCmd('inspect_equips')">查清装备名称</button>
               <button type="button" class="btn" onclick="sendManualCmd('skip_shop_round')">本回合停买留钱</button>
               <button type="button" class="btn" onclick="sendManualCmd('sync_board')">重置棋盘记忆</button>
+              <button type="button" class="btn btn-sync" onclick="archiveRegressionFrame()" title="将当前实机帧与 OCR 识别结果脱敏归档到 tests/regression_cases/ 供离线回归">归档难例帧</button>
             </div>
             <div class="toggles inline">
               <label><input type="checkbox" id="chkPauseBeforeReady" onchange="updateManualSetting({pause_before_ready: this.checked})" /> 每回合摆完暂停等我纠正</label>
@@ -2117,6 +2120,24 @@
           note.textContent = "每回合休整期推送局面至本地 JSON API，等待指挥官下发宏决策与摆位。";
         }
       } catch (_) {}
+    }
+
+    async function archiveRegressionFrame() {
+      try {
+        const resp = await fetch("/api/regression/archive", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ tag: "ui_capture", note: "控制台人工归档难例帧", permanent: true }),
+        });
+        const data = await resp.json();
+        if (data && data.ok) {
+          showToast(`已归档回归样本：${data.case_id}`);
+        } else {
+          showToast(`归档失败：${(data && data.error) || resp.status}`);
+        }
+      } catch (e) {
+        showToast("归档请求异常");
+      }
     }
 
     function onLlmProviderPreset() {

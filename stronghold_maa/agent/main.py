@@ -5050,6 +5050,22 @@ class StrongholdAgentController:
             self._write_manual_control(state)
 
     def _pause_for_verification(self, reason: str, *, require_takeover: bool = False) -> NoReturn:
+        try:
+            snap = getattr(self, "_debug_dir", None)
+            if snap is not None and (Path(snap) / "last_self_check.png").is_file():
+                from agent.regression_archive import archive_hard_case
+                archive_hard_case(
+                    root=Path(snap).parent,
+                    tag="verify_pause",
+                    observed={
+                        "round": getattr(self, "_last_observed_ocr_round", None),
+                        "require_takeover": bool(require_takeover),
+                    },
+                    note=str(reason),
+                    permanent=False,
+                )
+        except Exception:
+            pass
         if self._unattended and not require_takeover:
             # 一般异常交给托管恢复。回合不明或空场仍可部署时必须交还触控。
             raise _AutoInputStopped(reason)

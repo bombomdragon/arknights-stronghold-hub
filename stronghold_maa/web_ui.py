@@ -3987,6 +3987,12 @@ def create_server(host: str = "127.0.0.1", port: int = 8765, controller: Strongh
             if path == "/api/relay/state":
                 self._send_json(read_relay_state(ctrl.root_dir))
                 return
+            if path == "/api/regression/cases":
+                from agent.regression_archive import list_regression_cases
+                qs = parse_qs(parsed.query)
+                perm = (qs.get("permanent") or ["1"])[0] not in ("0", "false", "False")
+                self._send_json({"ok": True, "cases": list_regression_cases(root=ctrl.root_dir, permanent=perm)})
+                return
             if path == "/api/llm-config":
                 self._send_json({"ok": True, "config": LlmConfig.load().to_public_dict()})
                 return
@@ -4149,6 +4155,52 @@ def create_server(host: str = "127.0.0.1", port: int = 8765, controller: Strongh
                             f"📡 收到接力宏决策: req={res['request_id']} steps={res['queued_steps']} placement={res['placement_engine']}",
                         )
                     self._send_json(res, HTTPStatus.OK if res.get("ok") else HTTPStatus.BAD_REQUEST)
+                    return
+                if path == "/api/guide/query":
+                    from agent.guide_rag import query_guide
+                    raw_obj, read_err = self._read_json_strict()
+                    if read_err is not None:
+                        self._send_json({"ok": False, "error": read_err}, HTTPStatus.BAD_REQUEST)
+                        return
+                    res = query_guide(
+                        str(raw_obj.get("query") or ""),
+                        round_num=int(raw_obj["round_num"]) if raw_obj.get("round_num") is not None else None,
+                        board_names=list(raw_obj.get("board_names") or []) or None,
+                        faction=str(raw_obj.get("faction") or "") or None,
+                        top_k=int(raw_obj.get("top_k", 5)),
+                    )
+                    self._send_json(res)
+                    return
+                if path == "/api/lineup/evaluate":
+                    from agent.lineup_eval import evaluate_lineup_plans
+                    raw_obj, read_err = self._read_json_strict()
+                    if read_err is not None:
+                        self._send_json({"ok": False, "error": read_err}, HTTPStatus.BAD_REQUEST)
+                        return
+                    res = evaluate_lineup_plans(raw_obj)
+                    self._send_json(res, HTTPStatus.OK if res.get("ok") else HTTPStatus.BAD_REQUEST)
+                    return
+                if path == "/api/regression/archive":
+                    from agent.regression_archive import archive_hard_case
+                    raw_obj, read_err = self._read_json_strict()
+                    if read_err is not None:
+                        self._send_json({"ok": False, "error": read_err}, HTTPStatus.BAD_REQUEST)
+                        return
+                    obs = raw_obj.get("observed")
+                    if obs is None:
+                        mem = ctrl.get_ai_memory_state() or {}
+                        obs = mem.get("ocr") if isinstance(mem, dict) else {}
+                    res = archive_hard_case(
+                        root=ctrl.root_dir,
+                        tag=str(raw_obj.get("tag") or "manual_capture"),
+                        observed=obs if isinstance(obs, dict) else {},
+                        expected=raw_obj.get("expected") if isinstance(raw_obj.get("expected"), dict) else {},
+                        note=str(raw_obj.get("note") or ""),
+                        permanent=bool(raw_obj.get("permanent", True)),
+                    )
+                    if res.get("ok"):
+                        ctrl.append_log("info", f"📦 已归档离线回归样本: {res['relative_dir']} (含截图={res['has_frame']})")
+                    self._send_json(res)
                     return
                 if path == "/api/llm-config":
                     raw_obj, read_err = self._read_json_strict()

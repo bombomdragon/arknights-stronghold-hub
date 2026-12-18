@@ -56,10 +56,11 @@ STRONGHOLD_RELAY_TIMEOUT=300 ./start_live.sh --mode auto --brain relay --device 
 ./start_live.sh --mode auto --brain hybrid --device adb-generic --adb-address 5555 --no-auto-next
 ```
 
-## Relay JSON API 协议
+## Relay JSON API 与标准 MCP Server
 
-当选择 `--brain relay` 时，本地 Web 作战台提供以下接口：
+当选择 `--brain relay` 时，本地 Web 作战台与标准 **MCP stdio Server** 同时就绪：
 
+### HTTP JSON API
 - `GET /api/relay/state`：获取当前休整期结构化状态（`status: "waiting_plan" | "executing" | "idle"`、`request_id`、`state`、`legal_actions`、`alpha_ark_hint`、`prompt_text`）。
 - `POST /api/relay/plan`：提交宏动作队列与布阵策略：
   ```json
@@ -74,16 +75,37 @@ STRONGHOLD_RELAY_TIMEOUT=300 ./start_live.sh --mode auto --brain relay --device 
     "placement_engine": "alpha_ark"
   }
   ```
+- `POST /api/guide/query`：本地 2.8.01 攻略 RAG 检索与回合/阵容体检（支持 `query`、`round_num`、`board_names`、`faction`）。
+- `POST /api/lineup/evaluate`：多套候选站位合法性校验 + **AlphaArk `placement-scorer-v0.1.0`** 批量神经打分 + 基线横评（~15ms）。
+- `POST /api/regression/archive` & `GET /api/regression/cases`：一键将实机难例帧与 OCR 观测/预期脱敏归档到 `tests/regression_cases/` 供离线回归。
+
+### 标准 MCP Server（Claude Code / Codex / Antigravity / Cursor 即插即用）
+```json
+{
+  "mcpServers": {
+    "stronghold-hub": {
+      "command": "/path/to/stronghold-hub/.venv/bin/python",
+      "args": [
+        "/path/to/stronghold-hub/stronghold_maa/mcp_server.py",
+        "--url",
+        "http://127.0.0.1:8765"
+      ]
+    }
+  }
+}
+```
+内置 6 个标准 MCP 工具：`stronghold_get_state`、`stronghold_wait_turn`、`stronghold_submit_plan`、`stronghold_query_guide`、`stronghold_evaluate_lineup`、`stronghold_archive_regression`。
 
 ## 运行单元测试
 
 ```bash
 cd stronghold_maa
-../.venv/bin/python -m unittest tests/test_alpha_ark_and_llm_brains.py -v
+../.venv/bin/python -m unittest tests/test_alpha_ark_and_llm_brains.py tests/test_absorbed_features.py -v
 ```
 
 ## 致谢
 
 - 实机视觉、状态机、通用 ADB 与 Web 作战台底座基于 [bluenight258/arknights-stronghold-ai](https://github.com/bluenight258/arknights-stronghold-ai)
 - 本地神经网络经济与站位模型基于 [Archettto/alpha-ark](https://github.com/Archettto/alpha-ark)
+- MCP 协议、本地攻略 RAG、候选阵容试算与难例离线回归思路参考 [ArkStrongholdRL/ArkHarness](https://github.com/ArkStrongholdRL/ArkHarness)
 - 自动化框架基于 [MaaFramework](https://github.com/MaaXYZ/MaaFramework)
