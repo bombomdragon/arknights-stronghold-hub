@@ -65,7 +65,7 @@
           <button id="btnZoneCoop" class="brain-zone-btn" data-zone="coop" aria-pressed="false" onclick="setBrainZone('coop')">4人叠层 <small id="coopCountBadge" hidden>0</small></button>
         </div>
         <div class="field" id="fieldBrainEngine">
-          <label for="selBrain">推理引擎</label>
+          <label for="selBrain">推理引擎 / 模型选择</label>
           <select id="selBrain" onchange="onBrainChange()">
             <option value="relay" selected>Antigravity 接力指挥 (JSON API 宏决策)</option>
             <option value="alpha_ark">AlphaArk v0.3.0 (规程20 96.6%)</option>
@@ -495,7 +495,7 @@
             <div class="dock-coop-sec" id="coopCompareSection">
               <div class="dock-coop-bar">
                 <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-                  <b style="font-size:12px;color:#fde68a">4人叠层 · Wave 18 全十阵营指标对比</b>
+                  <b class="coop-sec-title" style="font-size:12px">4人叠层 · Wave 18 全十阵营指标对比</b>
                   <span style="font-size:11px;color:var(--ink-dim)">R1–R14 锁血 + 敌强 +20 · 均过 Boss <span class="tnum">59.2%</span>（均原死率 <span class="tnum">89.9%</span>）</span>
                 </div>
                 <div class="coop-filter-group" id="coopTierFilters" aria-label="按推荐梯队筛选">
@@ -1643,11 +1643,23 @@
       syncCustomSelect(selStrat);
     }
 
+    function _resetMenuFloating(menu) {
+      if (!menu) return;
+      menu.style.position = "";
+      menu.style.top = "";
+      menu.style.bottom = "";
+      menu.style.left = "";
+      menu.style.minWidth = "";
+      menu.style.maxWidth = "";
+      menu.style.zIndex = "";
+    }
+
     function closeAllCustomSelects(exceptWrap = null) {
       document.querySelectorAll(".cselect.open").forEach(w => {
         if (w === exceptWrap) return;
         w.classList.remove("open", "drop-up");
         w.querySelector(".cselect-trigger").setAttribute("aria-expanded", "false");
+        _resetMenuFloating(w.querySelector(".cselect-menu"));
         const card = w.closest(".card, .preset-bar, .preset-board-panel");
         if (card) card.classList.remove("has-open-select");
       });
@@ -1772,14 +1784,29 @@
           syncCustomSelect(sel);
           const rect = trigger.getBoundingClientRect();
           const spaceBelow = window.innerHeight - rect.bottom;
-          wrap.classList.toggle("drop-up", spaceBelow < 220 && rect.top > 240);
+          const above = spaceBelow < 220 && rect.top > 240;
+          wrap.classList.toggle("drop-up", above);
           wrap.classList.add("open");
           trigger.setAttribute("aria-expanded", "true");
-          const above = wrap.classList.contains("drop-up");
-          menu.style.maxHeight = Math.min(300, (above ? rect.top : spaceBelow) - 12) + "px";
-          menu.style.left = "0px";
-          const overflow = menu.getBoundingClientRect().right - document.documentElement.clientWidth + 12;
-          if (overflow > 0) menu.style.left = -Math.min(overflow,rect.left-8) + "px";
+          // 使用 fixed 定位防被左侧 .rail-scroll / .rail 的 overflow 裁剪
+          const maxH = Math.max(120, Math.min(300, (above ? rect.top : spaceBelow) - 12));
+          menu.style.position = "fixed";
+          menu.style.zIndex = "2200";
+          menu.style.minWidth = Math.max(rect.width, 160) + "px";
+          menu.style.maxWidth = Math.min(360, window.innerWidth - 16) + "px";
+          menu.style.maxHeight = maxH + "px";
+          if (above) {
+            menu.style.top = "auto";
+            menu.style.bottom = (window.innerHeight - rect.top + 4) + "px";
+          } else {
+            menu.style.bottom = "auto";
+            menu.style.top = (rect.bottom + 4) + "px";
+          }
+          menu.style.left = Math.max(8, rect.left) + "px";
+          const mRect = menu.getBoundingClientRect();
+          if (mRect.right > window.innerWidth - 8) {
+            menu.style.left = Math.max(8, window.innerWidth - mRect.width - 8) + "px";
+          }
           const card = wrap.closest(".card, .preset-bar, .preset-board-panel");
           if (card) card.classList.add("has-open-select");
           const act = menu.querySelector(".cselect-item.active");
@@ -1787,6 +1814,7 @@
         } else {
           wrap.classList.remove("open", "drop-up");
           trigger.setAttribute("aria-expanded", "false");
+          _resetMenuFloating(menu);
           const card = wrap.closest(".card, .preset-bar, .preset-board-panel");
           if (card) card.classList.remove("has-open-select");
         }
@@ -1813,6 +1841,9 @@
             if (activeMainTab === "preset" && presetBrushOp) setPresetBrush(null);
           }
         });
+        const railScroll = document.querySelector(".rail-scroll");
+        if (railScroll) railScroll.addEventListener("scroll", () => closeAllCustomSelects(), { passive: true });
+        window.addEventListener("resize", () => closeAllCustomSelects());
       }
     }
 

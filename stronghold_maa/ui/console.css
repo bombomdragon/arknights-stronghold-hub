@@ -789,6 +789,23 @@ html[data-theme="rhine"] .mem-sp.speedup { background:#e0f2fe; color:#0369a1; bo
 html[data-theme="rhine"] .mem-sp.mire { background:#fef3c7; color:#92400e; border:1px solid #f59e0b; font-weight:700 }
 html[data-theme="rhine"] .mem-sp.hide { background:#ede9fe; color:#6d28d9; border:1px solid #a78bfa; font-weight:700 }
 html[data-theme="rhine"] .warn-box { background:#fffbeb; border-color:#fcd34d; color:#92400e }
+.coop-sec-title { color:#fde68a }
+html[data-theme="rhine"] .coop-sec-title { color:#b45309 }
+html[data-theme="rhine"] .coop-inline-card { background:#fffbeb; border-color:#fcd34d }
+html[data-theme="rhine"] .coop-inline-head { color:#92400e }
+html[data-theme="rhine"] .coop-inline-stat { background:#ffffff; border-color:#e2e8f0 }
+html[data-theme="rhine"] .coop-inline-stat strong { color:#0f172a!important }
+html[data-theme="rhine"] .coop-link-btn { color:#0284c7 }
+html[data-theme="rhine"] .coop-filter-btn { background:#f1f5f9; border-color:#cbd5e1; color:#475569 }
+html[data-theme="rhine"] .coop-filter-btn.active { background:#e0f2fe; border-color:#38bdf8; color:#0369a1 }
+html[data-theme="rhine"] .coop-tier-1 { background:#ecfdf5; color:#065f46; border-color:#6ee7b7 }
+html[data-theme="rhine"] .coop-tier-2 { background:#fffbeb; color:#92400e; border-color:#fcd34d }
+html[data-theme="rhine"] .coop-metric { background:#f8fafc; border-color:#e2e8f0 }
+html[data-theme="rhine"] .coop-metric strong.hi-cyan { color:#0369a1 }
+html[data-theme="rhine"] .coop-metric strong.hi-green { color:#047857 }
+html[data-theme="rhine"] .coop-metric strong.hi-amber { color:#b45309 }
+html[data-theme="rhine"] .coop-metric strong.hi-red { color:#b91c1c }
+html[data-theme="rhine"] .model-info { background:#f8fafc; border-color:#dbe3ee; color:#334155 }
 html[data-theme="rhine"] #settingsDialog {
   background:#ffffff; color:#0f172a; border-color:#cbd5e1;
   box-shadow:0 20px 50px rgba(15, 23, 42, 0.20);
