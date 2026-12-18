@@ -402,3 +402,399 @@ h2 { font-size:16px; font-weight:650 }
   .preset-bar { position:static }
   .ed-grid-4 { grid-template-columns:repeat(2,minmax(0,1fr)) }
 }
+
+.theme-toggle-btn {
+  display:inline-flex; align-items:center; justify-content:center;
+  height:30px; padding:0 10px; border-radius:7px;
+  border:1px solid var(--line); background:var(--surface-2); color:var(--ink-sub);
+  font-size:11.5px; font-weight:600; white-space:nowrap;
+  transition:border-color 140ms var(--ease-out), background-color 140ms var(--ease-out), color 140ms var(--ease-out);
+}
+.theme-toggle-btn:hover { border-color:var(--accent-line); background:var(--accent-soft); color:var(--accent) }
+
+/* ==========================================================================
+   莱茵实验室浅色主题 (Rhine Lab Light · 默认)
+   极简冷白/浅灰实验室画布 + 深炭高对比字 + 罗德岛冰蓝 / 琥珀金精密点缀
+   ========================================================================== */
+html[data-theme="rhine"] {
+  color-scheme:light;
+  --bg:#eef2f7;
+  --surface:#ffffff;
+  --surface-2:#f4f7fb;
+  --surface-3:#e6edf6;
+  --well:#f6f8fc;
+  --line:#d7e0ec;
+  --line-hi:#b8c7dc;
+  --ink:#0f172a;
+  --ink-sub:#334155;
+  --ink-dim:#64748b;
+  --accent:#0284c7;
+  --accent-soft:rgba(2, 132, 199, 0.10);
+  --accent-line:rgba(2, 132, 199, 0.42);
+  --ok:#059669;
+  --ok-soft:rgba(5, 150, 105, 0.11);
+  --ok-line:rgba(5, 150, 105, 0.42);
+  --amber:#d97706;
+  --amber-soft:rgba(217, 119, 6, 0.11);
+  --amber-line:rgba(217, 119, 6, 0.44);
+  --danger:#dc2626;
+  --danger-soft:rgba(220, 38, 38, 0.10);
+  --danger-line:rgba(220, 38, 38, 0.42);
+  --violet:#7c3aed;
+  --tier-1:#64748b;
+  --tier-2:#16a34a;
+  --tier-3:#0284c7;
+  --tier-4:#7c3aed;
+  --tier-5:#d97706;
+  --tier-6:#e11d48;
+  --scrollbar-thumb:#c0cedf;
+  --scrollbar-track:#eef2f7;
+  --cyan:var(--accent);
+  --border:var(--line);
+  --muted:var(--ink-dim);
+  --panel:var(--surface);
+  --panel-2:var(--surface-2);
+  --green:var(--ok);
+  --red:var(--danger);
+}
+
+html[data-theme="rhine"] body {
+  background:var(--bg);
+  background-image:
+    radial-gradient(ellipse 70% 42% at 58% -8%, rgba(2, 132, 199, 0.085), transparent 65%),
+    linear-gradient(rgba(15, 23, 42, 0.024) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.024) 1px, transparent 1px);
+  background-size:100% 100%, 32px 32px, 32px 32px;
+}
+
+/* 顶栏 */
+html[data-theme="rhine"] .topbar {
+  background:rgba(255, 255, 255, 0.90);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 1px 0 rgba(2, 132, 199, 0.08), 0 4px 16px rgba(15, 23, 42, 0.05);
+}
+html[data-theme="rhine"] .topbar::before {
+  background:linear-gradient(90deg, #0284c7 0%, #38bdf8 36%, #f59e0b 68%, transparent 100%);
+  opacity:.85;
+}
+html[data-theme="rhine"] .brand { color:#0284c7 }
+html[data-theme="rhine"] .brand h1 { color:#0f172a }
+html[data-theme="rhine"] .brand small { color:#0284c7; opacity:.9 }
+html[data-theme="rhine"] #presetCountBadge,
+html[data-theme="rhine"] .brain-zone-btn small { background:rgba(15, 23, 42, 0.07); color:#475569 }
+html[data-theme="rhine"] .top-brain-chip {
+  border-color:rgba(2, 132, 199, 0.35); background:rgba(2, 132, 199, 0.09); color:#0369a1;
+}
+html[data-theme="rhine"] .top-brain-chip.is-alpha {
+  border-color:rgba(5, 150, 105, 0.36); background:rgba(5, 150, 105, 0.09); color:#047857;
+}
+html[data-theme="rhine"] .top-brain-chip.is-llm {
+  border-color:rgba(124, 58, 237, 0.35); background:rgba(124, 58, 237, 0.09); color:#6d28d9;
+}
+html[data-theme="rhine"] .top-brain-chip.is-onnx,
+html[data-theme="rhine"] .top-brain-chip.is-rule {
+  border-color:var(--line-hi); background:var(--surface-2); color:var(--ink-sub);
+}
+html[data-theme="rhine"] .top-preset-chip { color:#0369a1 }
+html[data-theme="rhine"] .dot { background:#94a3b8; box-shadow:0 0 0 4px rgba(148, 163, 184, 0.18) }
+html[data-theme="rhine"] .dot.running { background:#059669; box-shadow:0 0 0 4px rgba(5, 150, 105, 0.18) }
+html[data-theme="rhine"] .icon-btn { background:#ffffff; border-color:var(--line); color:var(--ink-sub) }
+html[data-theme="rhine"] .icon-btn:hover { background:var(--accent-soft); border-color:var(--accent-line); color:var(--accent) }
+
+/* 卡片与左侧配置栏 */
+html[data-theme="rhine"] .card {
+  background:#ffffff;
+  border:1px solid var(--line);
+  box-shadow:0 2px 10px rgba(15, 23, 42, 0.045), 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+html[data-theme="rhine"] .rail-bottom {
+  background:linear-gradient(180deg, rgba(248, 250, 252, 0.96), #ffffff);
+  border-top:1px solid var(--line);
+}
+html[data-theme="rhine"] .mode-opt {
+  background:#f8fafc; border-color:var(--line); color:var(--ink-sub);
+}
+html[data-theme="rhine"] .mode-opt:hover { background:#f1f5f9; border-color:var(--line-hi) }
+html[data-theme="rhine"] .mode-opt.active {
+  border-color:#0284c7; color:#0369a1;
+  background:linear-gradient(135deg, rgba(2, 132, 199, 0.11), rgba(224, 242, 254, 0.65));
+  box-shadow:inset 0 0 0 1px rgba(2, 132, 199, 0.22);
+}
+html[data-theme="rhine"] .mode-opt.active small { color:#0369a1; opacity:.85 }
+html[data-theme="rhine"] .brain-zone-switch,
+html[data-theme="rhine"] .view-switch,
+html[data-theme="rhine"] .seg-switch {
+  background:#edf2f7; border:1px solid #e2e8f0;
+}
+html[data-theme="rhine"] .brain-zone-btn.active,
+html[data-theme="rhine"] .seg-btn.active {
+  background:#ffffff; color:#0f172a; box-shadow:0 1px 3px rgba(15, 23, 42, 0.10);
+}
+html[data-theme="rhine"] .rail .cselect-trigger,
+html[data-theme="rhine"] .cselect-trigger {
+  background:#ffffff; border-color:#cbd5e1; color:#0f172a;
+}
+html[data-theme="rhine"] .cselect-trigger:hover { background:#f8fafc; border-color:#94a3b8 }
+html[data-theme="rhine"] .cselect-menu {
+  background:#ffffff; border-color:#cbd5e1;
+  box-shadow:0 12px 28px rgba(15, 23, 42, 0.14);
+}
+html[data-theme="rhine"] .cselect-item { color:#334155 }
+html[data-theme="rhine"] .cselect-item:hover { background:#f1f5f9; color:#0f172a }
+html[data-theme="rhine"] .cselect-item.active { color:#0284c7; background:rgba(2, 132, 199, 0.08); font-weight:650 }
+html[data-theme="rhine"] .cselect-item:focus { background:#e0f2fe; outline-color:#0284c7 }
+
+/* 专属大脑战术卡片 */
+html[data-theme="rhine"] .brain-panel-card {
+  background:linear-gradient(155deg, #f8fbff, #f1f5f9);
+  border-color:#cbd5e1;
+}
+html[data-theme="rhine"] .brain-panel-card.is-relay {
+  background:linear-gradient(155deg, #f0f9ff, #f8fafc);
+  border-color:rgba(2, 132, 199, 0.36);
+  box-shadow:inset 0 2px 0 rgba(2, 132, 199, 0.25);
+}
+html[data-theme="rhine"] .brain-panel-card.is-alpha {
+  background:linear-gradient(155deg, #ecfdf5, #f8fafc);
+  border-color:rgba(5, 150, 105, 0.36);
+  box-shadow:inset 0 2px 0 rgba(5, 150, 105, 0.25);
+}
+html[data-theme="rhine"] .brain-panel-card.is-llm {
+  background:linear-gradient(155deg, #f5f3ff, #f8fafc);
+  border-color:rgba(124, 58, 237, 0.34);
+  box-shadow:inset 0 2px 0 rgba(124, 58, 237, 0.24);
+}
+html[data-theme="rhine"] .brain-panel-badge {
+  background:#e2e8f0; color:#475569; border-color:#cbd5e1;
+}
+html[data-theme="rhine"] .brain-panel-badge.is-ok {
+  background:#d1fae5; color:#065f46; border-color:#6ee7b7;
+}
+html[data-theme="rhine"] .brain-panel-badge.is-warn {
+  background:#fef3c7; color:#92400e; border-color:#fcd34d;
+}
+html[data-theme="rhine"] .brain-panel-note { color:#475569 }
+html[data-theme="rhine"] .brain-panel-note code {
+  color:#0369a1; background:#e0f2fe; border:1px solid #bae6fd;
+}
+html[data-theme="rhine"] .brain-panel-endpoints code {
+  background:#ffffff; border-color:#cbd5e1; color:#334155;
+}
+html[data-theme="rhine"] .brain-form-row input,
+html[data-theme="rhine"] .brain-form-row select,
+html[data-theme="rhine"] .brain-form-row .cselect-trigger {
+  background:#ffffff; border-color:#cbd5e1; color:#0f172a;
+}
+html[data-theme="rhine"] .brain-form-row input:focus,
+html[data-theme="rhine"] .brain-form-row select:focus {
+  border-color:#0284c7; box-shadow:0 0 0 2px rgba(2, 132, 199, 0.16);
+}
+
+/* 按钮与表单控件 */
+html[data-theme="rhine"] .btn {
+  background:#f8fafc; border-color:#cbd5e1; color:#1e293b;
+}
+html[data-theme="rhine"] .btn:hover:not(:disabled) { background:#eef2f7; border-color:#94a3b8 }
+html[data-theme="rhine"] .btn-primary,
+html[data-theme="rhine"] .btn-primary:hover:not(:disabled) {
+  background:#0284c7; color:#ffffff; border-color:#0284c7;
+}
+html[data-theme="rhine"] .btn-primary:hover:not(:disabled) {
+  background:#0369a1; border-color:#0369a1;
+  box-shadow:0 4px 14px rgba(2, 132, 199, 0.28);
+}
+html[data-theme="rhine"] .btn-danger {
+  background:#fef2f2; border-color:#fca5a5; color:#b91c1c;
+}
+html[data-theme="rhine"] .btn-danger:hover:not(:disabled) {
+  background:#dc2626; border-color:#dc2626; color:#ffffff;
+}
+html[data-theme="rhine"] #btnStop:disabled {
+  background:#f1f5f9; border-color:#d7e0ec; color:#94a3b8; opacity:.85;
+}
+html[data-theme="rhine"] .btn-sync {
+  background:rgba(2, 132, 199, 0.09); border-color:rgba(2, 132, 199, 0.35); color:#0369a1;
+}
+html[data-theme="rhine"] .btn-ok {
+  background:#ecfdf5; border-color:#6ee7b7; color:#047857;
+}
+html[data-theme="rhine"] .btn-warn {
+  background:#fffbeb; border-color:#fcd34d; color:#b45309;
+}
+html[data-theme="rhine"] .btn-ghost {
+  background:transparent; border-color:transparent; color:#64748b;
+}
+html[data-theme="rhine"] .btn-ghost:hover:not(:disabled) { background:#f1f5f9; color:#0f172a }
+html[data-theme="rhine"] .rail-preset-box { background:#f8fafc; border-color:var(--line) }
+html[data-theme="rhine"] input[type="text"],
+html[data-theme="rhine"] input[type="number"],
+html[data-theme="rhine"] input[type="search"],
+html[data-theme="rhine"] input[type="password"],
+html[data-theme="rhine"] select {
+  background:#ffffff; border-color:#cbd5e1; color:#0f172a;
+}
+
+/* KPI 指标条 */
+html[data-theme="rhine"] .kpi>i:first-child { background:rgba(2, 132, 199, 0.11); color:#0284c7 }
+html[data-theme="rhine"] .kpi:nth-child(2)>i { background:rgba(217, 119, 6, 0.12); color:#d97706 }
+html[data-theme="rhine"] .kpi:nth-child(3)>i { background:rgba(37, 99, 235, 0.11); color:#2563eb }
+html[data-theme="rhine"] .kpi:nth-child(4)>i:first-child { background:rgba(124, 58, 237, 0.11); color:#7c3aed }
+html[data-theme="rhine"] .kpi strong { color:#0f172a }
+
+/* 战术沙盘（莱茵精密蓝图风） */
+html[data-theme="rhine"] .stage-viewport {
+  background:#e8eff7; border-block:1px solid var(--line);
+}
+html[data-theme="rhine"] .tactical-twin {
+  background-image:
+    radial-gradient(ellipse at 50% 48%, rgba(255, 255, 255, 0.72), transparent 74%),
+    radial-gradient(#c2d0e2 0.9px, transparent 1px);
+  background-size:auto, 12px 12px;
+}
+html[data-theme="rhine"] #mapHealth { color:#047857; font-weight:600 }
+html[data-theme="rhine"] #mapState { background:#ffffff; border-color:#cbd5e1; color:#475569 }
+html[data-theme="rhine"] .gate-slot { color:#64748b }
+html[data-theme="rhine"] .gate-slot.is-defense {
+  background:#e0f2fe; border-color:#38bdf8; color:#0369a1;
+}
+html[data-theme="rhine"] .gate-slot.is-spawn {
+  background:#fee2e2; border-color:#f87171; color:#b91c1c;
+}
+html[data-theme="rhine"] .mem-cell,
+html[data-theme="rhine"] .p-cell { background:#edf3f9; border-color:#c8d5e5 }
+html[data-theme="rhine"] .mem-cell.t-route,
+html[data-theme="rhine"] .p-cell.t-route { background:#e2ebf5; border-color:#c3d2e4 }
+html[data-theme="rhine"] .mem-cell.t-high,
+html[data-theme="rhine"] .p-cell.t-high {
+  background:linear-gradient(145deg, #ffffff, #edf3fa);
+  border-color:#9eb5cf;
+  box-shadow:inset 0 -3px #cdd9e8, inset 0 1px #ffffff;
+}
+html[data-theme="rhine"] .mem-cell.t-sealed,
+html[data-theme="rhine"] .p-cell.t-sealed {
+  background:repeating-linear-gradient(135deg, #e5ecf4 0 5px, #d8e2ee 5px 7px);
+  border-color:#bccad9;
+}
+html[data-theme="rhine"] .mem-cell.t-high:not(.has-live,.has-plan)::after { opacity:.42 }
+html[data-theme="rhine"] .mem-cell.has-live {
+  background:linear-gradient(160deg, #ecfdf5, #d1fae5);
+  border-color:#10b981;
+  box-shadow:inset 0 -2px #059669, 0 2px 6px rgba(5, 150, 105, 0.12);
+}
+html[data-theme="rhine"] .mem-cell.has-live .unit-token-name { color:#064e3b }
+html[data-theme="rhine"] .mem-cell.has-plan:not(.has-live) {
+  border:1.5px dashed #d97706;
+  background:rgba(254, 243, 199, 0.55);
+}
+html[data-theme="rhine"] .mem-cell .mem-cell-top { color:#64748b }
+html[data-theme="rhine"] .mem-cell .mem-unit-plan {
+  background:#fef3c7; border:1px solid #f59e0b; color:#92400e;
+  box-shadow:0 1px 3px rgba(180, 83, 9, 0.14);
+}
+html[data-theme="rhine"] .mem-cell .mem-unit-eq { color:#0369a1 }
+html[data-theme="rhine"] .mem-cell.in-range,
+html[data-theme="rhine"] .p-cell.in-range {
+  background:#dbeafe; border-color:#0284c7;
+}
+html[data-theme="rhine"] .route-path-line,
+html[data-theme="rhine"] .route-path-line.alt { stroke:#ea580c; stroke-width:2.2 }
+html[data-theme="rhine"] .route-path-glow { stroke:rgba(234, 88, 12, 0.16) }
+html[data-theme="rhine"] .legend-swatch.sw-high { background:#ffffff; border-color:#8ea6c2 }
+html[data-theme="rhine"] .legend-swatch.sw-route { background:#dde7f3; border-color:#b2c4da }
+html[data-theme="rhine"] .legend-swatch.sw-sealed { background:#dce5f0; border-color:#b2c2d4 }
+html[data-theme="rhine"] .legend-swatch.sw-special { background:#fef3c7; border-color:#d97706 }
+html[data-theme="rhine"] .legend-swatch.sw-live { background:#d1fae5; border-color:#059669 }
+html[data-theme="rhine"] .legend-swatch.sw-plan { background:#fef3c7; border-color:#d97706 }
+html[data-theme="rhine"] .legend-swatch.sw-preset { background:#e0f2fe; border-color:#0284c7 }
+html[data-theme="rhine"] #previewInfo {
+  background:#fffbeb; color:#92400e; border:1px solid #fde68a;
+}
+
+/* 商店 / 装备 / 整备区槽位 */
+html[data-theme="rhine"] .stock .slot-card {
+  background:#f8fafc; border-color:#cbd5e1; color:#475569;
+}
+html[data-theme="rhine"] .stock .slot-card.empty {
+  background:#f8fafc; border-color:#cbd5e1; color:#94a3b8;
+}
+html[data-theme="rhine"] .stock .slot-card.occ {
+  background:linear-gradient(160deg, #f0f9ff, #ffffff);
+  border-color:#7dd3fc;
+  box-shadow:inset 0 2px 0 #0284c7;
+}
+html[data-theme="rhine"] .stock .slot-card.occ b { color:#0f172a }
+html[data-theme="rhine"] .stock .slot-card.bought {
+  background:#f1f5f9; border-color:#e2e8f0; opacity:.58;
+}
+html[data-theme="rhine"] .stock .slot-card.avoid {
+  background:#fef2f2; border-color:#fca5a5; color:#991b1b;
+}
+html[data-theme="rhine"] .stock .slot-card.warn {
+  background:#fffbeb; border-color:#fcd34d; color:#92400e;
+}
+
+/* 底部多合一工作台、日志与状态胶囊 */
+html[data-theme="rhine"] .sub-dock-bar { background:#f8fafc; border-bottom-color:var(--line) }
+html[data-theme="rhine"] .dock-tab { color:#64748b }
+html[data-theme="rhine"] .dock-tab:hover { color:#0f172a }
+html[data-theme="rhine"] .dock-tab[aria-selected="true"] { color:#0284c7 }
+html[data-theme="rhine"] .log-time { color:#64748b }
+html[data-theme="rhine"] .lvl-system { color:#334155 }
+html[data-theme="rhine"] .lvl-ok { color:#059669 }
+html[data-theme="rhine"] .lvl-warn { color:#b45309 }
+html[data-theme="rhine"] .lvl-error { color:#dc2626 }
+html[data-theme="rhine"] #decisionNote { color:#0369a1; font-weight:600 }
+html[data-theme="rhine"] .mem-pill { background:#f8fafc; border-color:#cbd5e1; color:#475569 }
+html[data-theme="rhine"] .mem-pill b { color:#0f172a }
+html[data-theme="rhine"] .mem-pill.hi { border-color:#7dd3fc; background:#f0f9ff; color:#0369a1 }
+html[data-theme="rhine"] .mem-pill.hi b { color:#0c4a6e }
+html[data-theme="rhine"] .mem-pill.ok { border-color:#6ee7b7; background:#ecfdf5; color:#047857 }
+html[data-theme="rhine"] .mem-pill.ok b { color:#064e3b }
+html[data-theme="rhine"] .mem-pill.warn { border-color:#fcd34d; background:#fffbeb; color:#b45309 }
+html[data-theme="rhine"] .mem-pill.warn b { color:#78350f }
+html[data-theme="rhine"] .mem-pill.bad { border-color:#fca5a5; background:#fef2f2; color:#b91c1c }
+
+/* 阵容编排与弹窗 */
+html[data-theme="rhine"] .preset-bar,
+html[data-theme="rhine"] .preset-board-panel,
+html[data-theme="rhine"] .op-lib-card {
+  background:#ffffff; border-color:var(--line);
+  box-shadow:0 2px 10px rgba(15, 23, 42, 0.045);
+}
+html[data-theme="rhine"] .brush-banner,
+html[data-theme="rhine"] .tile-inspector,
+html[data-theme="rhine"] .op-group {
+  background:#f8fafc; border-color:#dbe3ee; color:#334155;
+}
+html[data-theme="rhine"] .op-group-hdr,
+html[data-theme="rhine"] .op-filter-row { border-bottom-color:#e2e8f0 }
+html[data-theme="rhine"] .cat-pill { background:#f1f5f9; border-color:#cbd5e1; color:#334155 }
+html[data-theme="rhine"] .cat-pill.active,
+html[data-theme="rhine"] .mini-pill.active,
+html[data-theme="rhine"] .facing-btn.active {
+  background:#e0f2fe; border-color:#38bdf8; color:#0369a1;
+}
+html[data-theme="rhine"] .cat-pill.active .cnt { color:#0284c7 }
+html[data-theme="rhine"] .op-tile { background:#ffffff; border-color:#dbe3ee }
+html[data-theme="rhine"] .op-tile:hover { background:#f8fafc; border-color:#94a3b8 }
+html[data-theme="rhine"] .op-tile.is-brush { background:#e0f2fe; border-color:#0284c7 }
+html[data-theme="rhine"] .op-tile.is-placed { background:#ecfdf5; border-color:#34d399 }
+html[data-theme="rhine"] .syn-pill.st1 { background:#ecfdf5; border-color:#6ee7b7; color:#065f46 }
+html[data-theme="rhine"] .syn-pill.st2 { background:#e0f2fe; border-color:#38bdf8; color:#0c4a6e }
+html[data-theme="rhine"] .pri-badge.must { background:#e0f2fe; color:#0369a1; border-color:#7dd3fc }
+html[data-theme="rhine"] .pri-badge.high { background:#fef3c7; color:#92400e; border-color:#fcd34d }
+html[data-theme="rhine"] .op-diy-tag { background:#fef3c7; color:#92400e; border:1px solid #f59e0b; font-weight:700 }
+html[data-theme="rhine"] .mem-sp.infection { background:#fee2e2; color:#b91c1c; border:1px solid #f87171; font-weight:700 }
+html[data-theme="rhine"] .mem-sp.speedup { background:#e0f2fe; color:#0369a1; border:1px solid #38bdf8; font-weight:700 }
+html[data-theme="rhine"] .mem-sp.mire { background:#fef3c7; color:#92400e; border:1px solid #f59e0b; font-weight:700 }
+html[data-theme="rhine"] .mem-sp.hide { background:#ede9fe; color:#6d28d9; border:1px solid #a78bfa; font-weight:700 }
+html[data-theme="rhine"] .warn-box { background:#fffbeb; border-color:#fcd34d; color:#92400e }
+html[data-theme="rhine"] #settingsDialog {
+  background:#ffffff; color:#0f172a; border-color:#cbd5e1;
+  box-shadow:0 20px 50px rgba(15, 23, 42, 0.20);
+}
+html[data-theme="rhine"] #settingsDialog::backdrop { background:rgba(15, 23, 42, 0.36) }
+html[data-theme="rhine"] #toast {
+  background:#0f172a; color:#f8fafc; border-color:#334155;
+  box-shadow:0 10px 26px rgba(15, 23, 42, 0.22);
+}

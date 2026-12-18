@@ -1,11 +1,19 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="rhine">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#10151b"/>
+  <meta id="metaThemeColor" name="theme-color" content="#f1f5f9"/>
   <title>Stronghold Hub · 卫戍协议多大脑作战台</title>
-  <style>html { color-scheme: dark }</style>
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem("stronghold_ui_theme") || "rhine";
+        document.documentElement.setAttribute("data-theme", t);
+        document.documentElement.style.colorScheme = (t === "dark") ? "dark" : "light";
+      } catch (_) {}
+    })();
+  </script>
   <link rel="stylesheet" href="/ui/components.css">
   <link rel="stylesheet" href="/ui/console.css">
 </head>
@@ -30,6 +38,7 @@
         <span class="status-pill" role="status"><i id="statusDot" class="dot"></i><span id="statusText">连接中</span></span>
         <button id="btnQuickPause" class="btn btn-xs btn-warn" onclick="toggleManualPause()" style="display:none">暂停接管</button>
         <button class="btn btn-danger btn-sm" id="topStop" onclick="stopTask()" hidden>停止</button>
+        <button class="theme-toggle-btn" id="btnThemeToggle" type="button" title="切换 莱茵浅色 / 夜间战术 主题" aria-label="切换配色主题" onclick="toggleUiTheme()">夜间战术</button>
         <button class="icon-btn" id="openSettings" title="设备和偏好设置" aria-label="打开设置" onclick="openSettingsPanel()"><i data-icon="settings"></i></button>
       </div>
     </div>
@@ -2036,6 +2045,29 @@
         _llmLoaded = true;
       } catch (_) {}
     }
+
+    function applyUiTheme(theme) {
+      const t = (theme === "dark") ? "dark" : "rhine";
+      document.documentElement.setAttribute("data-theme", t);
+      document.documentElement.style.colorScheme = (t === "dark") ? "dark" : "light";
+      const meta = document.getElementById("metaThemeColor");
+      if (meta) meta.setAttribute("content", t === "dark" ? "#10151b" : "#f1f5f9");
+      const btn = document.getElementById("btnThemeToggle");
+      if (btn) {
+        btn.textContent = (t === "dark") ? "莱茵浅色" : "夜间战术";
+        btn.title = (t === "dark") ? "切换到莱茵实验室浅色主题" : "切换到深色战术主题";
+      }
+      try { localStorage.setItem("stronghold_ui_theme", t); } catch (_) {}
+    }
+
+    function toggleUiTheme() {
+      const cur = document.documentElement.getAttribute("data-theme") || "rhine";
+      applyUiTheme(cur === "dark" ? "rhine" : "dark");
+    }
+
+    applyUiTheme((() => {
+      try { return localStorage.getItem("stronghold_ui_theme") || "rhine"; } catch (_) { return "rhine"; }
+    })());
 
     function updateTopBrainChip(brain) {
       const chip = document.getElementById("topBrainChip");
