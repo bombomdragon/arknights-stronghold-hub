@@ -1,0 +1,24 @@
+{
+  "current": {
+    "levels/enemydata/enemy_database.json": "ece6fca47ebc76e534cabb7a705f154bed0dfcda12956a9156628143f0ff4af3",
+    "levels/activities/act3autochess/level_autochess_enemy_data.json": "dcd0eab0636a14f8b670a6e80fcfbf8d062ab527f2d1c693b507f97839dd896d"
+  },
+  "early": {
+    "levels/enemydata/enemy_database.json": "7bc8db35c0e13105b10278017df07ae8be1cfba1ae8af8b44cf5d23fffe3577d",
+    "levels/activities/act3autochess/level_autochess_enemy_data.json": "1590ed7538e7ce36da471986e25db7f6ff27193bc8544c24ba402976f87a76b1",
+    "excel/activity_table.json": "8a4327bb9651f875c67990e3a2faab2ba8fe81559d322cdbd27bf34bf0f7169d",
+    "levels/activities/act3autochess/level_act3autochess_01.json": "568ff720be5eee4b78288bda664faa3058794676adcea91b1dc8b6b90fe31348",
+    "levels/activities/act3autochess/level_act3autochess_02.json": "a84c2cc0bb23766600ed98b9fa02b94c34d636cd9261c10f4fa0411dbd43d4a2",
+    "levels/activities/act3autochess/level_act3autochess_03.json": "4d146f8f481e6cdf0d9a87b0a03bedd8635ef21a6475e184ba320e97942e8f9b",
+    "levels/activities/act3autochess/level_act3autochess_04.json": "981055c016e3449015a77bd1bd3f6a0f573d61d4e1ab4614d77c06cc6e0f464f",
+    "levels/activities/act3autochess/level_act3autochess_05.json": "b7bac2e188a3046a63beb0fc4d4fe90b5bd4ecc67e413edfc6f8c17f4ecfabd6",
+    "levels/activities/act3autochess/level_act3autochess_06.json": "98c35a8f33d63f55a3917e300660f54e70fb208c85fb261bdf5e1954f0ed1718",
+    "levels/activities/act3autochess/level_act3autochess_07.json": "4276feaf907b245102340060cb01bae92e9c4c94eec8b56e003792557322a7f3",
+    "levels/activities/act3autochess/level_act3autochess_h01.json": "17cea8fbe197a5bc6b42b592c9c045052fe746435139f02143ffdf544868ae9b",
+    "levels/activities/act3autochess/level_act3autochess_h02.json": "0ca85b0eaca2473c2fca376225013a1238fa61043fb4826e4656be944854fb3c",
+    "levels/activities/act3autochess/level_act3autochess_h03.json": "d9f512d62fb94316f93ee1c53d00292c064bb73f6c3786e75a30f92c07dd7e37",
+    "levels/activities/act3autochess/level_act3autochess_h04.json": "e21c6f516ecb3102de708ee528ef4943cb2443109a6af8803bc222377e502668",
+    "levels/activities/act3autochess/level_act3autochess_h05.json": "15f7adb09168c59b03bfc61affe1a77a1f9c94d9152ef5baaf314ab9a819205f",
+    "levels/activities/act3autochess/level_act3autochess_h06.json": "f366f712c9d61b1087d6897f3857f71af76c68172e34191c74a643b12ffd97f4"
+  }
+}

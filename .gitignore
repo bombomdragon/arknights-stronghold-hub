@@ -1,0 +1,26 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime logs, locks, screenshots & local state
+stronghold_maa/debug/
+*.log
+*.lock
+
+# Local API keys & personal runtime config (NEVER commit secrets!)
+stronghold_maa/config/llm_config.json
+stronghold_maa/config/live_manual_control.json
+stronghold_maa/config/user_presets.json
+stronghold_maa/config/roi_overrides.json

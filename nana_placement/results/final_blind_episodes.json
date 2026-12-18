@@ -1,0 +1,3178 @@
+[
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "ml",
+    "raw_placement": false,
+    "seed_base": 90000,
+    "episodes": 100,
+    "elapsed_sec": 29.08,
+    "clear_rate": 0.58,
+    "r14_clear_rate": 0.58,
+    "r15_clear_rate": 0.39,
+    "r14_boss_dmg_avg": 0.8696488095238097,
+    "avg_round": 14.29,
+    "avg_hp": 12.98,
+    "avg_level": 4.87,
+    "avg_ranged_deaths": 9.13,
+    "avg_core_layers": 214.53,
+    "wave_hold_rate": 0.7441860465116279,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 16,
+        "r14_rate": 0.4375,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.6473,
+        "avg_rd": 7.88
+      },
+      "m03": {
+        "n": 9,
+        "r14_rate": 0.8889,
+        "r15_rate": 0.8889,
+        "wave_hold_rate": 0.9104,
+        "avg_rd": 4.22
+      },
+      "m04": {
+        "n": 17,
+        "r14_rate": 0.5882,
+        "r15_rate": 0.2941,
+        "wave_hold_rate": 0.7202,
+        "avg_rd": 22.41
+      },
+      "m05": {
+        "n": 11,
+        "r14_rate": 0.4545,
+        "r15_rate": 0.2727,
+        "wave_hold_rate": 0.7211,
+        "avg_rd": 6.18
+      },
+      "m06": {
+        "n": 16,
+        "r14_rate": 0.5625,
+        "r15_rate": 0.375,
+        "wave_hold_rate": 0.8097,
+        "avg_rd": 2.94
+      },
+      "m09": {
+        "n": 4,
+        "r14_rate": 0.5,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.6491,
+        "avg_rd": 21.0
+      },
+      "m10": {
+        "n": 13,
+        "r14_rate": 0.6923,
+        "r15_rate": 0.4615,
+        "wave_hold_rate": 0.7277,
+        "avg_rd": 6.46
+      },
+      "m11": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.7527,
+        "avg_rd": 6.23
+      },
+      "m12": {
+        "n": 1,
+        "r14_rate": 1.0,
+        "r15_rate": 1.0,
+        "wave_hold_rate": 0.8,
+        "avg_rd": 4.0
+      }
+    },
+    "label": "V8.4_GrandChamp_Fixed100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "old_rule_v7",
+    "raw_placement": false,
+    "seed_base": 90000,
+    "episodes": 100,
+    "elapsed_sec": 30.66,
+    "clear_rate": 0.48,
+    "r14_clear_rate": 0.48,
+    "r15_clear_rate": 0.29,
+    "r14_boss_dmg_avg": 0.8088820224719101,
+    "avg_round": 14.21,
+    "avg_hp": 13.6,
+    "avg_level": 4.8,
+    "avg_ranged_deaths": 8.3,
+    "avg_core_layers": 212.93,
+    "wave_hold_rate": 0.7689581856839122,
+    "ms_per_wave": 1.202222680267736,
+    "per_map": {
+      "m02": {
+        "n": 16,
+        "r14_rate": 0.1875,
+        "r15_rate": 0.125,
+        "wave_hold_rate": 0.6498,
+        "avg_rd": 10.5
+      },
+      "m03": {
+        "n": 9,
+        "r14_rate": 0.8889,
+        "r15_rate": 0.6667,
+        "wave_hold_rate": 0.9254,
+        "avg_rd": 4.67
+      },
+      "m04": {
+        "n": 17,
+        "r14_rate": 0.7059,
+        "r15_rate": 0.2941,
+        "wave_hold_rate": 0.7737,
+        "avg_rd": 14.24
+      },
+      "m05": {
+        "n": 11,
+        "r14_rate": 0.2727,
+        "r15_rate": 0.1818,
+        "wave_hold_rate": 0.731,
+        "avg_rd": 8.82
+      },
+      "m06": {
+        "n": 16,
+        "r14_rate": 0.4375,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.7797,
+        "avg_rd": 3.75
+      },
+      "m09": {
+        "n": 4,
+        "r14_rate": 0.25,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.7368,
+        "avg_rd": 18.25
+      },
+      "m10": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.7778,
+        "avg_rd": 4.92
+      },
+      "m11": {
+        "n": 13,
+        "r14_rate": 0.4615,
+        "r15_rate": 0.3846,
+        "wave_hold_rate": 0.7989,
+        "avg_rd": 5.38
+      },
+      "m12": {
+        "n": 1,
+        "r14_rate": 1.0,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.8667,
+        "avg_rd": 14.0
+      }
+    },
+    "label": "V8.4_GrandChamp_Fixed100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "nana",
+    "raw_placement": false,
+    "seed_base": 90000,
+    "episodes": 100,
+    "elapsed_sec": 66.08,
+    "clear_rate": 0.61,
+    "r14_clear_rate": 0.63,
+    "r15_clear_rate": 0.48,
+    "r14_boss_dmg_avg": 0.8614305263157894,
+    "avg_round": 14.49,
+    "avg_hp": 15.49,
+    "avg_level": 4.94,
+    "avg_ranged_deaths": 3.66,
+    "avg_core_layers": 220.89,
+    "wave_hold_rate": 0.802640722724114,
+    "ms_per_wave": 25.86662307005606,
+    "per_map": {
+      "m02": {
+        "n": 16,
+        "r14_rate": 0.5625,
+        "r15_rate": 0.375,
+        "wave_hold_rate": 0.7729,
+        "avg_rd": 3.31
+      },
+      "m03": {
+        "n": 9,
+        "r14_rate": 0.8889,
+        "r15_rate": 0.7778,
+        "wave_hold_rate": 0.9179,
+        "avg_rd": 3.0
+      },
+      "m04": {
+        "n": 17,
+        "r14_rate": 0.6471,
+        "r15_rate": 0.4118,
+        "wave_hold_rate": 0.7805,
+        "avg_rd": 7.94
+      },
+      "m05": {
+        "n": 11,
+        "r14_rate": 0.4545,
+        "r15_rate": 0.2727,
+        "wave_hold_rate": 0.7616,
+        "avg_rd": 3.0
+      },
+      "m06": {
+        "n": 16,
+        "r14_rate": 0.5,
+        "r15_rate": 0.4375,
+        "wave_hold_rate": 0.815,
+        "avg_rd": 1.06
+      },
+      "m09": {
+        "n": 4,
+        "r14_rate": 0.75,
+        "r15_rate": 0.75,
+        "wave_hold_rate": 0.8644,
+        "avg_rd": 2.75
+      },
+      "m10": {
+        "n": 13,
+        "r14_rate": 0.6154,
+        "r15_rate": 0.4615,
+        "wave_hold_rate": 0.7884,
+        "avg_rd": 3.31
+      },
+      "m11": {
+        "n": 13,
+        "r14_rate": 0.7692,
+        "r15_rate": 0.6154,
+        "wave_hold_rate": 0.7884,
+        "avg_rd": 3.15
+      },
+      "m12": {
+        "n": 1,
+        "r14_rate": 1.0,
+        "r15_rate": 1.0,
+        "wave_hold_rate": 0.9333,
+        "avg_rd": 6.0
+      }
+    },
+    "label": "V8.4_GrandChamp_Fixed100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "nana_fast",
+    "raw_placement": false,
+    "seed_base": 90000,
+    "episodes": 100,
+    "elapsed_sec": 44.16,
+    "clear_rate": 0.67,
+    "r14_clear_rate": 0.68,
+    "r15_clear_rate": 0.46,
+    "r14_boss_dmg_avg": 0.8948768421052632,
+    "avg_round": 14.54,
+    "avg_hp": 15.3,
+    "avg_level": 4.97,
+    "avg_ranged_deaths": 3.63,
+    "avg_core_layers": 224.16,
+    "wave_hold_rate": 0.8012465373961218,
+    "ms_per_wave": 10.591943283682081,
+    "per_map": {
+      "m02": {
+        "n": 16,
+        "r14_rate": 0.625,
+        "r15_rate": 0.375,
+        "wave_hold_rate": 0.7368,
+        "avg_rd": 3.5
+      },
+      "m03": {
+        "n": 9,
+        "r14_rate": 0.7778,
+        "r15_rate": 0.5556,
+        "wave_hold_rate": 0.8797,
+        "avg_rd": 3.11
+      },
+      "m04": {
+        "n": 17,
+        "r14_rate": 0.7647,
+        "r15_rate": 0.4118,
+        "wave_hold_rate": 0.7912,
+        "avg_rd": 6.12
+      },
+      "m05": {
+        "n": 11,
+        "r14_rate": 0.5455,
+        "r15_rate": 0.3636,
+        "wave_hold_rate": 0.7829,
+        "avg_rd": 2.82
+      },
+      "m06": {
+        "n": 16,
+        "r14_rate": 0.625,
+        "r15_rate": 0.4375,
+        "wave_hold_rate": 0.8253,
+        "avg_rd": 1.69
+      },
+      "m09": {
+        "n": 4,
+        "r14_rate": 0.75,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.8644,
+        "avg_rd": 3.0
+      },
+      "m10": {
+        "n": 13,
+        "r14_rate": 0.6154,
+        "r15_rate": 0.4615,
+        "wave_hold_rate": 0.8053,
+        "avg_rd": 3.54
+      },
+      "m11": {
+        "n": 13,
+        "r14_rate": 0.7692,
+        "r15_rate": 0.6154,
+        "wave_hold_rate": 0.7989,
+        "avg_rd": 3.62
+      },
+      "m12": {
+        "n": 1,
+        "r14_rate": 1.0,
+        "r15_rate": 1.0,
+        "wave_hold_rate": 0.8,
+        "avg_rd": 12.0
+      }
+    },
+    "label": "V8.4_GrandChamp_Fixed100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "ml",
+    "raw_placement": true,
+    "seed_base": 90000,
+    "episodes": 100,
+    "elapsed_sec": 28.96,
+    "clear_rate": 0.52,
+    "r14_clear_rate": 0.53,
+    "r15_clear_rate": 0.31,
+    "r14_boss_dmg_avg": 0.8431525000000001,
+    "avg_round": 14.01,
+    "avg_hp": 11.18,
+    "avg_level": 4.78,
+    "avg_ranged_deaths": 8.25,
+    "avg_core_layers": 201.53,
+    "wave_hold_rate": 0.706685837526959,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 16,
+        "r14_rate": 0.375,
+        "r15_rate": 0.125,
+        "wave_hold_rate": 0.5972,
+        "avg_rd": 8.31
+      },
+      "m03": {
+        "n": 9,
+        "r14_rate": 0.8889,
+        "r15_rate": 0.7778,
+        "wave_hold_rate": 0.8284,
+        "avg_rd": 3.89
+      },
+      "m04": {
+        "n": 17,
+        "r14_rate": 0.5294,
+        "r15_rate": 0.1765,
+        "wave_hold_rate": 0.7043,
+        "avg_rd": 17.35
+      },
+      "m05": {
+        "n": 11,
+        "r14_rate": 0.3636,
+        "r15_rate": 0.1818,
+        "wave_hold_rate": 0.7083,
+        "avg_rd": 7.18
+      },
+      "m06": {
+        "n": 16,
+        "r14_rate": 0.5,
+        "r15_rate": 0.3125,
+        "wave_hold_rate": 0.7743,
+        "avg_rd": 3.69
+      },
+      "m09": {
+        "n": 4,
+        "r14_rate": 0.25,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.5714,
+        "avg_rd": 16.5
+      },
+      "m10": {
+        "n": 13,
+        "r14_rate": 0.6923,
+        "r15_rate": 0.5385,
+        "wave_hold_rate": 0.712,
+        "avg_rd": 6.54
+      },
+      "m11": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.6983,
+        "avg_rd": 5.31
+      },
+      "m12": {
+        "n": 1,
+        "r14_rate": 1.0,
+        "r15_rate": 1.0,
+        "wave_hold_rate": 0.7333,
+        "avg_rd": 4.0
+      }
+    },
+    "label": "V8.4_GrandChamp_Fixed100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "old_rule_v7",
+    "raw_placement": true,
+    "seed_base": 90000,
+    "episodes": 100,
+    "elapsed_sec": 29.86,
+    "clear_rate": 0.48,
+    "r14_clear_rate": 0.48,
+    "r15_clear_rate": 0.29,
+    "r14_boss_dmg_avg": 0.7963344444444443,
+    "avg_round": 14.22,
+    "avg_hp": 13.57,
+    "avg_level": 4.79,
+    "avg_ranged_deaths": 8.57,
+    "avg_core_layers": 212.96,
+    "wave_hold_rate": 0.7677053824362606,
+    "ms_per_wave": 1.212103966021351,
+    "per_map": {
+      "m02": {
+        "n": 16,
+        "r14_rate": 0.25,
+        "r15_rate": 0.1875,
+        "wave_hold_rate": 0.6514,
+        "avg_rd": 10.75
+      },
+      "m03": {
+        "n": 9,
+        "r14_rate": 0.8889,
+        "r15_rate": 0.6667,
+        "wave_hold_rate": 0.9254,
+        "avg_rd": 4.67
+      },
+      "m04": {
+        "n": 17,
+        "r14_rate": 0.5882,
+        "r15_rate": 0.1765,
+        "wave_hold_rate": 0.7718,
+        "avg_rd": 15.24
+      },
+      "m05": {
+        "n": 11,
+        "r14_rate": 0.2727,
+        "r15_rate": 0.1818,
+        "wave_hold_rate": 0.731,
+        "avg_rd": 8.82
+      },
+      "m06": {
+        "n": 16,
+        "r14_rate": 0.4375,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.7797,
+        "avg_rd": 3.75
+      },
+      "m09": {
+        "n": 4,
+        "r14_rate": 0.25,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.7368,
+        "avg_rd": 18.75
+      },
+      "m10": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.7778,
+        "avg_rd": 4.92
+      },
+      "m11": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.4615,
+        "wave_hold_rate": 0.7903,
+        "avg_rd": 6.0
+      },
+      "m12": {
+        "n": 1,
+        "r14_rate": 1.0,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.8667,
+        "avg_rd": 10.0
+      }
+    },
+    "label": "V8.4_GrandChamp_Fixed100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "nana",
+    "raw_placement": true,
+    "seed_base": 90000,
+    "episodes": 100,
+    "elapsed_sec": 76.62,
+    "clear_rate": 0.64,
+    "r14_clear_rate": 0.65,
+    "r15_clear_rate": 0.45,
+    "r14_boss_dmg_avg": 0.8832978723404256,
+    "avg_round": 14.48,
+    "avg_hp": 15.41,
+    "avg_level": 4.91,
+    "avg_ranged_deaths": 3.44,
+    "avg_core_layers": 225.85,
+    "wave_hold_rate": 0.7955493741307371,
+    "ms_per_wave": 31.473150486285217,
+    "per_map": {
+      "m02": {
+        "n": 16,
+        "r14_rate": 0.5625,
+        "r15_rate": 0.375,
+        "wave_hold_rate": 0.76,
+        "avg_rd": 3.12
+      },
+      "m03": {
+        "n": 9,
+        "r14_rate": 0.8889,
+        "r15_rate": 0.7778,
+        "wave_hold_rate": 0.9179,
+        "avg_rd": 2.89
+      },
+      "m04": {
+        "n": 17,
+        "r14_rate": 0.7647,
+        "r15_rate": 0.2941,
+        "wave_hold_rate": 0.7692,
+        "avg_rd": 6.35
+      },
+      "m05": {
+        "n": 11,
+        "r14_rate": 0.4545,
+        "r15_rate": 0.2727,
+        "wave_hold_rate": 0.7667,
+        "avg_rd": 2.91
+      },
+      "m06": {
+        "n": 16,
+        "r14_rate": 0.5625,
+        "r15_rate": 0.375,
+        "wave_hold_rate": 0.8026,
+        "avg_rd": 1.94
+      },
+      "m09": {
+        "n": 4,
+        "r14_rate": 0.75,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.8305,
+        "avg_rd": 2.0
+      },
+      "m10": {
+        "n": 13,
+        "r14_rate": 0.6154,
+        "r15_rate": 0.4615,
+        "wave_hold_rate": 0.7789,
+        "avg_rd": 2.77
+      },
+      "m11": {
+        "n": 13,
+        "r14_rate": 0.6923,
+        "r15_rate": 0.6923,
+        "wave_hold_rate": 0.8,
+        "avg_rd": 3.23
+      },
+      "m12": {
+        "n": 1,
+        "r14_rate": 1.0,
+        "r15_rate": 1.0,
+        "wave_hold_rate": 0.8667,
+        "avg_rd": 11.0
+      }
+    },
+    "label": "V8.4_GrandChamp_Fixed100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "nana_fast",
+    "raw_placement": true,
+    "seed_base": 90000,
+    "episodes": 100,
+    "elapsed_sec": 48.11,
+    "clear_rate": 0.63,
+    "r14_clear_rate": 0.63,
+    "r15_clear_rate": 0.42,
+    "r14_boss_dmg_avg": 0.8757054347826086,
+    "avg_round": 14.47,
+    "avg_hp": 15.45,
+    "avg_level": 4.92,
+    "avg_ranged_deaths": 3.45,
+    "avg_core_layers": 227.84,
+    "wave_hold_rate": 0.802366040361865,
+    "ms_per_wave": 12.530771467887208,
+    "per_map": {
+      "m02": {
+        "n": 16,
+        "r14_rate": 0.625,
+        "r15_rate": 0.375,
+        "wave_hold_rate": 0.7456,
+        "avg_rd": 2.69
+      },
+      "m03": {
+        "n": 9,
+        "r14_rate": 0.7778,
+        "r15_rate": 0.6667,
+        "wave_hold_rate": 0.9098,
+        "avg_rd": 2.78
+      },
+      "m04": {
+        "n": 17,
+        "r14_rate": 0.6471,
+        "r15_rate": 0.2941,
+        "wave_hold_rate": 0.7673,
+        "avg_rd": 5.29
+      },
+      "m05": {
+        "n": 11,
+        "r14_rate": 0.3636,
+        "r15_rate": 0.2727,
+        "wave_hold_rate": 0.7733,
+        "avg_rd": 3.09
+      },
+      "m06": {
+        "n": 16,
+        "r14_rate": 0.6875,
+        "r15_rate": 0.4375,
+        "wave_hold_rate": 0.8261,
+        "avg_rd": 2.06
+      },
+      "m09": {
+        "n": 4,
+        "r14_rate": 0.75,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.8475,
+        "avg_rd": 4.0
+      },
+      "m10": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.4615,
+        "wave_hold_rate": 0.8042,
+        "avg_rd": 3.62
+      },
+      "m11": {
+        "n": 13,
+        "r14_rate": 0.6923,
+        "r15_rate": 0.5385,
+        "wave_hold_rate": 0.8138,
+        "avg_rd": 3.46
+      },
+      "m12": {
+        "n": 1,
+        "r14_rate": 1.0,
+        "r15_rate": 1.0,
+        "wave_hold_rate": 0.8667,
+        "avg_rd": 12.0
+      }
+    },
+    "label": "V8.4_GrandChamp_Fixed100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "ml",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 27.1,
+    "clear_rate": 0.58,
+    "r14_clear_rate": 0.59,
+    "r15_clear_rate": 0.34,
+    "r14_boss_dmg_avg": 0.9027278481012658,
+    "avg_round": 14.05,
+    "avg_hp": 11.15,
+    "avg_level": 4.83,
+    "avg_ranged_deaths": 7.13,
+    "avg_core_layers": 216.77,
+    "wave_hold_rate": 0.715721464465183,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.4615,
+        "r15_rate": 0.1538,
+        "wave_hold_rate": 0.5698,
+        "avg_rd": 10.23
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.6154,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.7784,
+        "avg_rd": 5.38
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.1538,
+        "r15_rate": 0.0769,
+        "wave_hold_rate": 0.5789,
+        "avg_rd": 20.23
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.8462,
+        "r15_rate": 0.6154,
+        "wave_hold_rate": 0.7912,
+        "avg_rd": 1.69
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.8,
+        "r15_rate": 0.65,
+        "wave_hold_rate": 0.8385,
+        "avg_rd": 4.0
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.5556,
+        "wave_hold_rate": 0.728,
+        "avg_rd": 6.0
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.5,
+        "r15_rate": 0.125,
+        "wave_hold_rate": 0.6636,
+        "avg_rd": 5.0
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.675,
+        "avg_rd": 3.67
+      }
+    },
+    "label": "V8.4_GrandChamp_Blind100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "old_rule_v7",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 27.83,
+    "clear_rate": 0.47,
+    "r14_clear_rate": 0.47,
+    "r15_clear_rate": 0.22,
+    "r14_boss_dmg_avg": 0.8350764705882353,
+    "avg_round": 14.09,
+    "avg_hp": 12.19,
+    "avg_level": 4.74,
+    "avg_ranged_deaths": 7.06,
+    "avg_core_layers": 214.37,
+    "wave_hold_rate": 0.7444523979957051,
+    "ms_per_wave": 1.145092983371475,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.3077,
+        "r15_rate": 0.1538,
+        "wave_hold_rate": 0.6464,
+        "avg_rd": 13.69
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.7892,
+        "avg_rd": 5.54
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.0769,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.64,
+        "avg_rd": 14.54
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.6154,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.8436,
+        "avg_rd": 2.54
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.8,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.8367,
+        "avg_rd": 4.25
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.4444,
+        "r15_rate": 0.2222,
+        "wave_hold_rate": 0.7581,
+        "avg_rd": 5.78
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.3125,
+        "r15_rate": 0.0625,
+        "wave_hold_rate": 0.653,
+        "avg_rd": 5.38
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.775,
+        "avg_rd": 3.67
+      }
+    },
+    "label": "V8.4_GrandChamp_Blind100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "nana",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 65.2,
+    "clear_rate": 0.65,
+    "r14_clear_rate": 0.66,
+    "r15_clear_rate": 0.43,
+    "r14_boss_dmg_avg": 0.9302488636363637,
+    "avg_round": 14.36,
+    "avg_hp": 13.3,
+    "avg_level": 4.84,
+    "avg_ranged_deaths": 3.45,
+    "avg_core_layers": 227.37,
+    "wave_hold_rate": 0.7661516853932584,
+    "ms_per_wave": 24.86478736388021,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.6931,
+        "avg_rd": 4.38
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.6154,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.7688,
+        "avg_rd": 4.69
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.3846,
+        "r15_rate": 0.1538,
+        "wave_hold_rate": 0.6593,
+        "avg_rd": 6.62
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.7692,
+        "r15_rate": 0.6154,
+        "wave_hold_rate": 0.8508,
+        "avg_rd": 0.46
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 1.0,
+        "r15_rate": 0.8,
+        "wave_hold_rate": 0.8557,
+        "avg_rd": 2.0
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.4444,
+        "r15_rate": 0.4444,
+        "wave_hold_rate": 0.7642,
+        "avg_rd": 4.89
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.6875,
+        "r15_rate": 0.3125,
+        "wave_hold_rate": 0.7124,
+        "avg_rd": 2.81
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.3333,
+        "wave_hold_rate": 0.8462,
+        "avg_rd": 2.0
+      }
+    },
+    "label": "V8.4_GrandChamp_Blind100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "nana_fast",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 44.36,
+    "clear_rate": 0.71,
+    "r14_clear_rate": 0.71,
+    "r15_clear_rate": 0.49,
+    "r14_boss_dmg_avg": 0.917965934065934,
+    "avg_round": 14.49,
+    "avg_hp": 13.33,
+    "avg_level": 4.91,
+    "avg_ranged_deaths": 3.78,
+    "avg_core_layers": 232.7,
+    "wave_hold_rate": 0.7696590118302018,
+    "ms_per_wave": 10.521134658212395,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.6923,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.6963,
+        "avg_rd": 5.15
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.6154,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.7473,
+        "avg_rd": 4.92
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.7005,
+        "avg_rd": 7.54
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.7692,
+        "r15_rate": 0.7692,
+        "wave_hold_rate": 0.8674,
+        "avg_rd": 0.46
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 1.0,
+        "r15_rate": 0.8,
+        "wave_hold_rate": 0.8523,
+        "avg_rd": 2.25
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.4444,
+        "r15_rate": 0.4444,
+        "wave_hold_rate": 0.76,
+        "avg_rd": 5.56
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.75,
+        "r15_rate": 0.4375,
+        "wave_hold_rate": 0.7217,
+        "avg_rd": 2.75
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.3333,
+        "wave_hold_rate": 0.7949,
+        "avg_rd": 1.33
+      }
+    },
+    "label": "V8.4_GrandChamp_Blind100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "ml",
+    "raw_placement": true,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 28.4,
+    "clear_rate": 0.56,
+    "r14_clear_rate": 0.58,
+    "r15_clear_rate": 0.28,
+    "r14_boss_dmg_avg": 0.9146315068493152,
+    "avg_round": 13.82,
+    "avg_hp": 9.49,
+    "avg_level": 4.74,
+    "avg_ranged_deaths": 7.09,
+    "avg_core_layers": 208.12,
+    "wave_hold_rate": 0.6861313868613139,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.2308,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.5444,
+        "avg_rd": 8.08
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.6923,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.7017,
+        "avg_rd": 6.46
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.3846,
+        "r15_rate": 0.1538,
+        "wave_hold_rate": 0.6222,
+        "avg_rd": 17.69
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.8462,
+        "r15_rate": 0.3846,
+        "wave_hold_rate": 0.7747,
+        "avg_rd": 1.77
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.75,
+        "r15_rate": 0.6,
+        "wave_hold_rate": 0.7917,
+        "avg_rd": 5.6
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.4444,
+        "wave_hold_rate": 0.704,
+        "avg_rd": 7.0
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.4375,
+        "r15_rate": 0.125,
+        "wave_hold_rate": 0.6098,
+        "avg_rd": 4.94
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.675,
+        "avg_rd": 4.33
+      }
+    },
+    "label": "V8.4_GrandChamp_Blind100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "old_rule_v7",
+    "raw_placement": true,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 29.6,
+    "clear_rate": 0.51,
+    "r14_clear_rate": 0.51,
+    "r15_clear_rate": 0.23,
+    "r14_boss_dmg_avg": 0.857304705882353,
+    "avg_round": 14.13,
+    "avg_hp": 12.27,
+    "avg_level": 4.78,
+    "avg_ranged_deaths": 7.16,
+    "avg_core_layers": 216.72,
+    "wave_hold_rate": 0.7451820128479657,
+    "ms_per_wave": 1.2273078515619136,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.3077,
+        "r15_rate": 0.1538,
+        "wave_hold_rate": 0.6464,
+        "avg_rd": 13.77
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.7838,
+        "avg_rd": 5.85
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.2308,
+        "r15_rate": 0.0769,
+        "wave_hold_rate": 0.6441,
+        "avg_rd": 14.62
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.6923,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.8444,
+        "avg_rd": 2.15
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.85,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.8407,
+        "avg_rd": 4.0
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.4444,
+        "r15_rate": 0.2222,
+        "wave_hold_rate": 0.7581,
+        "avg_rd": 5.78
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.3125,
+        "r15_rate": 0.0625,
+        "wave_hold_rate": 0.653,
+        "avg_rd": 5.94
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.775,
+        "avg_rd": 5.33
+      }
+    },
+    "label": "V8.4_GrandChamp_Blind100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "nana",
+    "raw_placement": true,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 72.82,
+    "clear_rate": 0.69,
+    "r14_clear_rate": 0.71,
+    "r15_clear_rate": 0.46,
+    "r14_boss_dmg_avg": 0.9321068181818183,
+    "avg_round": 14.46,
+    "avg_hp": 13.84,
+    "avg_level": 4.93,
+    "avg_ranged_deaths": 3.33,
+    "avg_core_layers": 234.92,
+    "wave_hold_rate": 0.7726638772663877,
+    "ms_per_wave": 29.394884105230133,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.6923,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.6859,
+        "avg_rd": 4.08
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.6154,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.7688,
+        "avg_rd": 4.46
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.4615,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.6848,
+        "avg_rd": 5.62
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.7692,
+        "r15_rate": 0.6923,
+        "wave_hold_rate": 0.8674,
+        "avg_rd": 0.38
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.95,
+        "r15_rate": 0.8,
+        "wave_hold_rate": 0.8682,
+        "avg_rd": 2.3
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.5556,
+        "r15_rate": 0.5556,
+        "wave_hold_rate": 0.7742,
+        "avg_rd": 5.11
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.75,
+        "r15_rate": 0.3125,
+        "wave_hold_rate": 0.7112,
+        "avg_rd": 2.69
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.3333,
+        "wave_hold_rate": 0.825,
+        "avg_rd": 3.0
+      }
+    },
+    "label": "V8.4_GrandChamp_Blind100"
+  },
+  {
+    "econ_source": "phase1_ban_oracle_dagger",
+    "placer": "nana_fast",
+    "raw_placement": true,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 42.61,
+    "clear_rate": 0.71,
+    "r14_clear_rate": 0.72,
+    "r15_clear_rate": 0.47,
+    "r14_boss_dmg_avg": 0.9417329545454546,
+    "avg_round": 14.43,
+    "avg_hp": 13.7,
+    "avg_level": 4.92,
+    "avg_ranged_deaths": 3.57,
+    "avg_core_layers": 233.13,
+    "wave_hold_rate": 0.7707896575821104,
+    "ms_per_wave": 10.933136901099711,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.6923,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.6806,
+        "avg_rd": 4.69
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.6154,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.7609,
+        "avg_rd": 4.23
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.6923,
+        "r15_rate": 0.3846,
+        "wave_hold_rate": 0.7074,
+        "avg_rd": 6.46
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.7692,
+        "r15_rate": 0.6923,
+        "wave_hold_rate": 0.8564,
+        "avg_rd": 0.31
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 1.0,
+        "r15_rate": 0.85,
+        "wave_hold_rate": 0.8624,
+        "avg_rd": 2.4
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.4444,
+        "r15_rate": 0.4444,
+        "wave_hold_rate": 0.7661,
+        "avg_rd": 5.78
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.6875,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.7168,
+        "avg_rd": 3.19
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.3333,
+        "wave_hold_rate": 0.7949,
+        "avg_rd": 0.67
+      }
+    },
+    "label": "V8.4_GrandChamp_Blind100"
+  },
+  {
+    "econ_source": "stage2_V84_A_oracle_clean_ppo",
+    "placer": "ml",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 27.0,
+    "clear_rate": 0.58,
+    "r14_clear_rate": 0.58,
+    "r15_clear_rate": 0.33,
+    "r14_boss_dmg_avg": 0.9071901234567901,
+    "avg_round": 13.98,
+    "avg_hp": 12.49,
+    "avg_level": 4.41,
+    "avg_ranged_deaths": 6.51,
+    "avg_core_layers": 199.14,
+    "wave_hold_rate": 0.728448275862069,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.3846,
+        "r15_rate": 0.1538,
+        "wave_hold_rate": 0.6047,
+        "avg_rd": 8.31
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.4615,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.7796,
+        "avg_rd": 4.0
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.2308,
+        "r15_rate": 0.1538,
+        "wave_hold_rate": 0.6857,
+        "avg_rd": 16.46
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.7692,
+        "r15_rate": 0.3846,
+        "wave_hold_rate": 0.7737,
+        "avg_rd": 3.92
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.95,
+        "r15_rate": 0.55,
+        "wave_hold_rate": 0.8528,
+        "avg_rd": 3.3
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.5556,
+        "r15_rate": 0.5556,
+        "wave_hold_rate": 0.685,
+        "avg_rd": 6.67
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.5,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.6382,
+        "avg_rd": 3.94
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.3333,
+        "wave_hold_rate": 0.6591,
+        "avg_rd": 12.33
+      }
+    },
+    "label": "V8.4_CoChamp_Blind100"
+  },
+  {
+    "econ_source": "stage2_V84_A_oracle_clean_ppo",
+    "placer": "nana",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 66.03,
+    "clear_rate": 0.72,
+    "r14_clear_rate": 0.72,
+    "r15_clear_rate": 0.48,
+    "r14_boss_dmg_avg": 0.9157193548387097,
+    "avg_round": 14.55,
+    "avg_hp": 14.62,
+    "avg_level": 4.48,
+    "avg_ranged_deaths": 3.03,
+    "avg_core_layers": 219.7,
+    "wave_hold_rate": 0.7715665976535542,
+    "ms_per_wave": 23.32902560131065,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.6923,
+        "r15_rate": 0.3846,
+        "wave_hold_rate": 0.6859,
+        "avg_rd": 4.15
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.6154,
+        "r15_rate": 0.4615,
+        "wave_hold_rate": 0.7979,
+        "avg_rd": 2.85
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.4615,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.7151,
+        "avg_rd": 6.38
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.9231,
+        "r15_rate": 0.6923,
+        "wave_hold_rate": 0.8125,
+        "avg_rd": 0.69
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 1.0,
+        "r15_rate": 0.65,
+        "wave_hold_rate": 0.87,
+        "avg_rd": 2.05
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.4444,
+        "r15_rate": 0.4444,
+        "wave_hold_rate": 0.7244,
+        "avg_rd": 3.44
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.6875,
+        "r15_rate": 0.375,
+        "wave_hold_rate": 0.7285,
+        "avg_rd": 2.12
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.6667,
+        "wave_hold_rate": 0.7727,
+        "avg_rd": 4.67
+      }
+    },
+    "label": "V8.4_CoChamp_Blind100"
+  },
+  {
+    "econ_source": "stage2_V84_A_oracle_clean_ppo",
+    "placer": "ml",
+    "raw_placement": true,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 27.78,
+    "clear_rate": 0.53,
+    "r14_clear_rate": 0.53,
+    "r15_clear_rate": 0.29,
+    "r14_boss_dmg_avg": 0.9152319444444446,
+    "avg_round": 13.66,
+    "avg_hp": 9.77,
+    "avg_level": 4.38,
+    "avg_ranged_deaths": 6.33,
+    "avg_core_layers": 190.67,
+    "wave_hold_rate": 0.6639705882352941,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.3846,
+        "r15_rate": 0.1538,
+        "wave_hold_rate": 0.5412,
+        "avg_rd": 6.77
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.3846,
+        "r15_rate": 0.1538,
+        "wave_hold_rate": 0.6704,
+        "avg_rd": 4.69
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.3077,
+        "r15_rate": 0.0769,
+        "wave_hold_rate": 0.6229,
+        "avg_rd": 14.15
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.7692,
+        "r15_rate": 0.3846,
+        "wave_hold_rate": 0.7632,
+        "avg_rd": 4.08
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.8,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.7711,
+        "avg_rd": 4.1
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.4444,
+        "r15_rate": 0.4444,
+        "wave_hold_rate": 0.6378,
+        "avg_rd": 6.67
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.4375,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.5759,
+        "avg_rd": 4.38
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.3333,
+        "wave_hold_rate": 0.6136,
+        "avg_rd": 11.67
+      }
+    },
+    "label": "V8.4_CoChamp_Blind100"
+  },
+  {
+    "econ_source": "stage2_V84_A_oracle_clean_ppo",
+    "placer": "nana",
+    "raw_placement": true,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 70.15,
+    "clear_rate": 0.71,
+    "r14_clear_rate": 0.71,
+    "r15_clear_rate": 0.47,
+    "r14_boss_dmg_avg": 0.9233065217391305,
+    "avg_round": 14.52,
+    "avg_hp": 14.62,
+    "avg_level": 4.5,
+    "avg_ranged_deaths": 3.25,
+    "avg_core_layers": 219.12,
+    "wave_hold_rate": 0.7793914246196404,
+    "ms_per_wave": 28.183223028750355,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.6923,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.6806,
+        "avg_rd": 4.38
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.4615,
+        "wave_hold_rate": 0.8011,
+        "avg_rd": 3.54
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.1538,
+        "wave_hold_rate": 0.754,
+        "avg_rd": 6.23
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.9231,
+        "r15_rate": 0.6923,
+        "wave_hold_rate": 0.8281,
+        "avg_rd": 0.62
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.95,
+        "r15_rate": 0.7,
+        "wave_hold_rate": 0.8829,
+        "avg_rd": 2.2
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.4444,
+        "r15_rate": 0.4444,
+        "wave_hold_rate": 0.7244,
+        "avg_rd": 3.56
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.6875,
+        "r15_rate": 0.375,
+        "wave_hold_rate": 0.7227,
+        "avg_rd": 2.62
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.6667,
+        "wave_hold_rate": 0.75,
+        "avg_rd": 5.0
+      }
+    },
+    "label": "V8.4_CoChamp_Blind100"
+  },
+  {
+    "econ_source": "stage2_V84_B_oracle_exit_place",
+    "placer": "ml",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 28.32,
+    "clear_rate": 0.45,
+    "r14_clear_rate": 0.48,
+    "r15_clear_rate": 0.27,
+    "r14_boss_dmg_avg": 0.8362430379746835,
+    "avg_round": 13.94,
+    "avg_hp": 10.71,
+    "avg_level": 4.59,
+    "avg_ranged_deaths": 7.17,
+    "avg_core_layers": 195.07,
+    "wave_hold_rate": 0.694683908045977,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.2308,
+        "r15_rate": 0.1538,
+        "wave_hold_rate": 0.5394,
+        "avg_rd": 8.54
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.4615,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.7151,
+        "avg_rd": 3.69
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.2308,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6519,
+        "avg_rd": 17.85
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.5385,
+        "wave_hold_rate": 0.8289,
+        "avg_rd": 5.0
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.8,
+        "r15_rate": 0.45,
+        "wave_hold_rate": 0.7973,
+        "avg_rd": 3.8
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.2222,
+        "wave_hold_rate": 0.6167,
+        "avg_rd": 5.78
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.5625,
+        "r15_rate": 0.1875,
+        "wave_hold_rate": 0.6391,
+        "avg_rd": 6.31
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6154,
+        "avg_rd": 10.67
+      }
+    },
+    "label": "V8.4_ExItPlace_Blind100"
+  },
+  {
+    "econ_source": "stage2_V84_B_oracle_exit_place",
+    "placer": "nana",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 66.73,
+    "clear_rate": 0.61,
+    "r14_clear_rate": 0.61,
+    "r15_clear_rate": 0.32,
+    "r14_boss_dmg_avg": 0.897396590909091,
+    "avg_round": 14.39,
+    "avg_hp": 13.59,
+    "avg_level": 4.8,
+    "avg_ranged_deaths": 3.52,
+    "avg_core_layers": 212.04,
+    "wave_hold_rate": 0.7459986082115518,
+    "ms_per_wave": 25.019647459102252,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.7692,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.7074,
+        "avg_rd": 4.08
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.7692,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.7579,
+        "avg_rd": 2.31
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.4615,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6898,
+        "avg_rd": 7.54
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.4615,
+        "wave_hold_rate": 0.8466,
+        "avg_rd": 1.85
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.75,
+        "r15_rate": 0.45,
+        "wave_hold_rate": 0.8,
+        "avg_rd": 1.4
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.2222,
+        "wave_hold_rate": 0.6667,
+        "avg_rd": 4.44
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.5,
+        "r15_rate": 0.3125,
+        "wave_hold_rate": 0.6856,
+        "avg_rd": 3.94
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.6667,
+        "wave_hold_rate": 0.8409,
+        "avg_rd": 5.33
+      }
+    },
+    "label": "V8.4_ExItPlace_Blind100"
+  },
+  {
+    "econ_source": "stage2_V84_B_oracle_exit_place",
+    "placer": "ml",
+    "raw_placement": true,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 26.73,
+    "clear_rate": 0.42,
+    "r14_clear_rate": 0.42,
+    "r15_clear_rate": 0.27,
+    "r14_boss_dmg_avg": 0.8431923076923077,
+    "avg_round": 13.52,
+    "avg_hp": 9.47,
+    "avg_level": 4.47,
+    "avg_ranged_deaths": 6.81,
+    "avg_core_layers": 177.48,
+    "wave_hold_rate": 0.6503703703703704,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.0769,
+        "r15_rate": 0.0769,
+        "wave_hold_rate": 0.475,
+        "avg_rd": 7.38
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.4615,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.6307,
+        "avg_rd": 3.92
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.3077,
+        "r15_rate": 0.0769,
+        "wave_hold_rate": 0.6222,
+        "avg_rd": 16.77
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.5385,
+        "wave_hold_rate": 0.8289,
+        "avg_rd": 5.31
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.65,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.7584,
+        "avg_rd": 3.75
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.2222,
+        "wave_hold_rate": 0.5833,
+        "avg_rd": 4.78
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.4375,
+        "r15_rate": 0.125,
+        "wave_hold_rate": 0.5708,
+        "avg_rd": 6.38
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.641,
+        "avg_rd": 9.0
+      }
+    },
+    "label": "V8.4_ExItPlace_Blind100"
+  },
+  {
+    "econ_source": "stage2_V84_B_oracle_exit_place",
+    "placer": "nana",
+    "raw_placement": true,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 72.62,
+    "clear_rate": 0.65,
+    "r14_clear_rate": 0.65,
+    "r15_clear_rate": 0.38,
+    "r14_boss_dmg_avg": 0.927371111111111,
+    "avg_round": 14.47,
+    "avg_hp": 13.88,
+    "avg_level": 4.84,
+    "avg_ranged_deaths": 3.59,
+    "avg_core_layers": 214.45,
+    "wave_hold_rate": 0.7515570934256055,
+    "ms_per_wave": 29.641920552269966,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.7692,
+        "r15_rate": 0.3077,
+        "wave_hold_rate": 0.6915,
+        "avg_rd": 3.38
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.7692,
+        "r15_rate": 0.3846,
+        "wave_hold_rate": 0.7579,
+        "avg_rd": 2.31
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.6915,
+        "avg_rd": 6.92
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.6154,
+        "r15_rate": 0.6154,
+        "wave_hold_rate": 0.8526,
+        "avg_rd": 1.77
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.75,
+        "r15_rate": 0.45,
+        "wave_hold_rate": 0.8144,
+        "avg_rd": 2.05
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.2222,
+        "wave_hold_rate": 0.6639,
+        "avg_rd": 5.0
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.625,
+        "r15_rate": 0.375,
+        "wave_hold_rate": 0.7198,
+        "avg_rd": 4.44
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.3333,
+        "wave_hold_rate": 0.7955,
+        "avg_rd": 5.0
+      }
+    },
+    "label": "V8.4_ExItPlace_Blind100"
+  },
+  {
+    "econ_source": "stage2_V83_D_g02_level_equip",
+    "placer": "ml",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 28.18,
+    "clear_rate": 0.34,
+    "r14_clear_rate": 0.34,
+    "r15_clear_rate": 0.09,
+    "r14_boss_dmg_avg": 0.7401244186046513,
+    "avg_round": 14.1,
+    "avg_hp": 10.7,
+    "avg_level": 4.08,
+    "avg_ranged_deaths": 8.43,
+    "avg_core_layers": 169.78,
+    "wave_hold_rate": 0.7269503546099291,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.1538,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6742,
+        "avg_rd": 6.69
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.4615,
+        "r15_rate": 0.1538,
+        "wave_hold_rate": 0.7742,
+        "avg_rd": 7.15
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.0769,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6857,
+        "avg_rd": 20.77
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.0769,
+        "wave_hold_rate": 0.7884,
+        "avg_rd": 9.0
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.5,
+        "r15_rate": 0.2,
+        "wave_hold_rate": 0.7778,
+        "avg_rd": 3.8
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.2222,
+        "wave_hold_rate": 0.736,
+        "avg_rd": 9.11
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.25,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6372,
+        "avg_rd": 6.62
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7442,
+        "avg_rd": 4.0
+      }
+    },
+    "label": "V8.3_Champ_Blind100"
+  },
+  {
+    "econ_source": "stage2_V83_D_g02_level_equip",
+    "placer": "nana",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 63.72,
+    "clear_rate": 0.49,
+    "r14_clear_rate": 0.49,
+    "r15_clear_rate": 0.18,
+    "r14_boss_dmg_avg": 0.8322341176470589,
+    "avg_round": 14.25,
+    "avg_hp": 13.09,
+    "avg_level": 4.2,
+    "avg_ranged_deaths": 5.28,
+    "avg_core_layers": 187.41,
+    "wave_hold_rate": 0.7698245614035087,
+    "ms_per_wave": 23.949302812025213,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.4615,
+        "r15_rate": 0.0769,
+        "wave_hold_rate": 0.7742,
+        "avg_rd": 5.23
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.5385,
+        "r15_rate": 0.2308,
+        "wave_hold_rate": 0.8021,
+        "avg_rd": 5.46
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.2308,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7486,
+        "avg_rd": 9.77
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.6154,
+        "r15_rate": 0.3846,
+        "wave_hold_rate": 0.8201,
+        "avg_rd": 4.0
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.65,
+        "r15_rate": 0.3,
+        "wave_hold_rate": 0.8084,
+        "avg_rd": 2.0
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.4444,
+        "r15_rate": 0.2222,
+        "wave_hold_rate": 0.7063,
+        "avg_rd": 8.44
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.375,
+        "r15_rate": 0.0625,
+        "wave_hold_rate": 0.6951,
+        "avg_rd": 5.31
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.6667,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7955,
+        "avg_rd": 3.0
+      }
+    },
+    "label": "V8.3_Champ_Blind100"
+  },
+  {
+    "econ_source": "rule_policy",
+    "placer": "old_rule_v7",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 28.44,
+    "clear_rate": 0.09,
+    "r14_clear_rate": 0.09,
+    "r15_clear_rate": 0.0,
+    "r14_boss_dmg_avg": 0.45319325842696623,
+    "avg_round": 13.89,
+    "avg_hp": 14.12,
+    "avg_level": 4.92,
+    "avg_ranged_deaths": 2.82,
+    "avg_core_layers": 147.02,
+    "wave_hold_rate": 0.7249820014398848,
+    "ms_per_wave": 1.2470073431403068,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.0,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7241,
+        "avg_rd": 4.46
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.0769,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7637,
+        "avg_rd": 2.15
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.0769,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6778,
+        "avg_rd": 5.69
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.0769,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7814,
+        "avg_rd": 3.23
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.15,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7419,
+        "avg_rd": 0.55
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7344,
+        "avg_rd": 2.67
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.0,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6606,
+        "avg_rd": 2.56
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.0,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7143,
+        "avg_rd": 1.33
+      }
+    },
+    "label": "PureRuleEcon_Blind100"
+  },
+  {
+    "econ_source": "rule_policy",
+    "placer": "nana",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 100,
+    "elapsed_sec": 65.08,
+    "clear_rate": 0.32,
+    "r14_clear_rate": 0.32,
+    "r15_clear_rate": 0.1,
+    "r14_boss_dmg_avg": 0.7213200000000001,
+    "avg_round": 14.2,
+    "avg_hp": 15.15,
+    "avg_level": 4.96,
+    "avg_ranged_deaths": 1.63,
+    "avg_core_layers": 158.83,
+    "wave_hold_rate": 0.7401408450704225,
+    "ms_per_wave": 27.789068939229868,
+    "per_map": {
+      "m02": {
+        "n": 13,
+        "r14_rate": 0.2308,
+        "r15_rate": 0.0769,
+        "wave_hold_rate": 0.7765,
+        "avg_rd": 1.92
+      },
+      "m03": {
+        "n": 13,
+        "r14_rate": 0.2308,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7663,
+        "avg_rd": 0.54
+      },
+      "m04": {
+        "n": 13,
+        "r14_rate": 0.1538,
+        "r15_rate": 0.0769,
+        "wave_hold_rate": 0.6739,
+        "avg_rd": 3.62
+      },
+      "m05": {
+        "n": 13,
+        "r14_rate": 0.3077,
+        "r15_rate": 0.0769,
+        "wave_hold_rate": 0.828,
+        "avg_rd": 1.85
+      },
+      "m06": {
+        "n": 20,
+        "r14_rate": 0.35,
+        "r15_rate": 0.15,
+        "wave_hold_rate": 0.757,
+        "avg_rd": 0.1
+      },
+      "m10": {
+        "n": 9,
+        "r14_rate": 0.5556,
+        "r15_rate": 0.2222,
+        "wave_hold_rate": 0.7252,
+        "avg_rd": 2.67
+      },
+      "m11": {
+        "n": 16,
+        "r14_rate": 0.4375,
+        "r15_rate": 0.125,
+        "wave_hold_rate": 0.6638,
+        "avg_rd": 2.0
+      },
+      "m12": {
+        "n": 3,
+        "r14_rate": 0.3333,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7209,
+        "avg_rd": 0.67
+      }
+    },
+    "label": "PureRuleEcon_Blind100"
+  },
+  {
+    "econ_source": "v8_v311_solo20_nolock_victoria",
+    "placer": "ml",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 50,
+    "elapsed_sec": 15.96,
+    "clear_rate": 0.76,
+    "r14_clear_rate": 0.76,
+    "r15_clear_rate": 0.62,
+    "r14_boss_dmg_avg": 0.9586022222222224,
+    "avg_round": 14.62,
+    "avg_hp": 14.8,
+    "avg_level": 4.98,
+    "avg_ranged_deaths": 6.24,
+    "avg_core_layers": 234.14,
+    "wave_hold_rate": 0.7674418604651163,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 7,
+        "r14_rate": 1.0,
+        "r15_rate": 0.8571,
+        "wave_hold_rate": 0.7429,
+        "avg_rd": 7.0
+      },
+      "m03": {
+        "n": 8,
+        "r14_rate": 0.75,
+        "r15_rate": 0.75,
+        "wave_hold_rate": 0.822,
+        "avg_rd": 3.38
+      },
+      "m04": {
+        "n": 4,
+        "r14_rate": 0.75,
+        "r15_rate": 0.75,
+        "wave_hold_rate": 0.6897,
+        "avg_rd": 20.5
+      },
+      "m05": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.5714,
+        "wave_hold_rate": 0.7767,
+        "avg_rd": 7.57
+      },
+      "m06": {
+        "n": 7,
+        "r14_rate": 1.0,
+        "r15_rate": 0.7143,
+        "wave_hold_rate": 0.8762,
+        "avg_rd": 2.57
+      },
+      "m10": {
+        "n": 4,
+        "r14_rate": 0.5,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.7321,
+        "avg_rd": 7.5
+      },
+      "m11": {
+        "n": 11,
+        "r14_rate": 0.5455,
+        "r15_rate": 0.3636,
+        "wave_hold_rate": 0.7115,
+        "avg_rd": 3.73
+      },
+      "m12": {
+        "n": 2,
+        "r14_rate": 1.0,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.7333,
+        "avg_rd": 6.0
+      }
+    },
+    "label": "Solo20_victoria_Blind50"
+  },
+  {
+    "econ_source": "v8_v311_solo20_nolock_victoria",
+    "placer": "nana",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 50,
+    "elapsed_sec": 36.54,
+    "clear_rate": 0.88,
+    "r14_clear_rate": 0.9,
+    "r15_clear_rate": 0.72,
+    "r14_boss_dmg_avg": 0.9485779999999999,
+    "avg_round": 14.88,
+    "avg_hp": 18.64,
+    "avg_level": 5.14,
+    "avg_ranged_deaths": 2.82,
+    "avg_core_layers": 246.82,
+    "wave_hold_rate": 0.8508064516129032,
+    "ms_per_wave": 27.860604028338916,
+    "per_map": {
+      "m02": {
+        "n": 7,
+        "r14_rate": 1.0,
+        "r15_rate": 1.0,
+        "wave_hold_rate": 0.8762,
+        "avg_rd": 4.29
+      },
+      "m03": {
+        "n": 8,
+        "r14_rate": 1.0,
+        "r15_rate": 0.875,
+        "wave_hold_rate": 0.8833,
+        "avg_rd": 1.38
+      },
+      "m04": {
+        "n": 4,
+        "r14_rate": 1.0,
+        "r15_rate": 1.0,
+        "wave_hold_rate": 0.85,
+        "avg_rd": 8.0
+      },
+      "m05": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.4286,
+        "wave_hold_rate": 0.835,
+        "avg_rd": 1.71
+      },
+      "m06": {
+        "n": 7,
+        "r14_rate": 1.0,
+        "r15_rate": 0.7143,
+        "wave_hold_rate": 0.9048,
+        "avg_rd": 1.14
+      },
+      "m10": {
+        "n": 4,
+        "r14_rate": 0.75,
+        "r15_rate": 0.75,
+        "wave_hold_rate": 0.8136,
+        "avg_rd": 3.25
+      },
+      "m11": {
+        "n": 11,
+        "r14_rate": 0.8182,
+        "r15_rate": 0.4545,
+        "wave_hold_rate": 0.7901,
+        "avg_rd": 2.45
+      },
+      "m12": {
+        "n": 2,
+        "r14_rate": 1.0,
+        "r15_rate": 1.0,
+        "wave_hold_rate": 0.9,
+        "avg_rd": 4.0
+      }
+    },
+    "label": "Solo20_victoria_Blind50"
+  },
+  {
+    "econ_source": "v8_v311_solo20_nolock_siracusa",
+    "placer": "ml",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 50,
+    "elapsed_sec": 14.79,
+    "clear_rate": 0.58,
+    "r14_clear_rate": 0.58,
+    "r15_clear_rate": 0.24,
+    "r14_boss_dmg_avg": 0.8987434782608695,
+    "avg_round": 14.36,
+    "avg_hp": 13.9,
+    "avg_level": 4.84,
+    "avg_ranged_deaths": 14.02,
+    "avg_core_layers": 256.14,
+    "wave_hold_rate": 0.7667597765363129,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.1429,
+        "wave_hold_rate": 0.6893,
+        "avg_rd": 19.86
+      },
+      "m03": {
+        "n": 8,
+        "r14_rate": 0.5,
+        "r15_rate": 0.125,
+        "wave_hold_rate": 0.7544,
+        "avg_rd": 9.12
+      },
+      "m04": {
+        "n": 4,
+        "r14_rate": 0.25,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.7143,
+        "avg_rd": 37.0
+      },
+      "m05": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.2857,
+        "wave_hold_rate": 0.7921,
+        "avg_rd": 21.57
+      },
+      "m06": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.2857,
+        "wave_hold_rate": 0.8447,
+        "avg_rd": 5.0
+      },
+      "m10": {
+        "n": 4,
+        "r14_rate": 0.25,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.7544,
+        "avg_rd": 10.0
+      },
+      "m11": {
+        "n": 11,
+        "r14_rate": 0.5455,
+        "r15_rate": 0.2727,
+        "wave_hold_rate": 0.7763,
+        "avg_rd": 7.91
+      },
+      "m12": {
+        "n": 2,
+        "r14_rate": 1.0,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.8,
+        "avg_rd": 14.0
+      }
+    },
+    "label": "Solo20_siracusa_Blind50"
+  },
+  {
+    "econ_source": "v8_v311_solo20_nolock_siracusa",
+    "placer": "nana",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 50,
+    "elapsed_sec": 33.97,
+    "clear_rate": 0.7,
+    "r14_clear_rate": 0.7,
+    "r15_clear_rate": 0.3,
+    "r14_boss_dmg_avg": 0.9305148936170213,
+    "avg_round": 14.64,
+    "avg_hp": 15.56,
+    "avg_level": 4.9,
+    "avg_ranged_deaths": 7.04,
+    "avg_core_layers": 275.64,
+    "wave_hold_rate": 0.7945205479452054,
+    "ms_per_wave": 25.9950376774363,
+    "per_map": {
+      "m02": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.2857,
+        "wave_hold_rate": 0.8039,
+        "avg_rd": 10.0
+      },
+      "m03": {
+        "n": 8,
+        "r14_rate": 0.5,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.7434,
+        "avg_rd": 8.38
+      },
+      "m04": {
+        "n": 4,
+        "r14_rate": 0.5,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.7586,
+        "avg_rd": 11.5
+      },
+      "m05": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.2857,
+        "wave_hold_rate": 0.835,
+        "avg_rd": 5.71
+      },
+      "m06": {
+        "n": 7,
+        "r14_rate": 0.8571,
+        "r15_rate": 0.2857,
+        "wave_hold_rate": 0.8942,
+        "avg_rd": 2.57
+      },
+      "m10": {
+        "n": 4,
+        "r14_rate": 0.5,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.7586,
+        "avg_rd": 8.5
+      },
+      "m11": {
+        "n": 11,
+        "r14_rate": 0.8182,
+        "r15_rate": 0.3636,
+        "wave_hold_rate": 0.7716,
+        "avg_rd": 6.18
+      },
+      "m12": {
+        "n": 2,
+        "r14_rate": 1.0,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7333,
+        "avg_rd": 4.5
+      }
+    },
+    "label": "Solo20_siracusa_Blind50"
+  },
+  {
+    "econ_source": "v8_v311_solo20_nolock_yan",
+    "placer": "ml",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 50,
+    "elapsed_sec": 14.51,
+    "clear_rate": 0.58,
+    "r14_clear_rate": 0.6,
+    "r15_clear_rate": 0.24,
+    "r14_boss_dmg_avg": 0.8742222222222223,
+    "avg_round": 14.2,
+    "avg_hp": 13.34,
+    "avg_level": 4.88,
+    "avg_ranged_deaths": 1.88,
+    "avg_core_layers": 220.38,
+    "wave_hold_rate": 0.6915492957746479,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 7,
+        "r14_rate": 0.4286,
+        "r15_rate": 0.1429,
+        "wave_hold_rate": 0.5385,
+        "avg_rd": 2.71
+      },
+      "m03": {
+        "n": 8,
+        "r14_rate": 0.5,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.7155,
+        "avg_rd": 1.62
+      },
+      "m04": {
+        "n": 4,
+        "r14_rate": 1.0,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.7627,
+        "avg_rd": 2.75
+      },
+      "m05": {
+        "n": 7,
+        "r14_rate": 0.5714,
+        "r15_rate": 0.1429,
+        "wave_hold_rate": 0.7843,
+        "avg_rd": 0.57
+      },
+      "m06": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.1429,
+        "wave_hold_rate": 0.699,
+        "avg_rd": 0.29
+      },
+      "m10": {
+        "n": 4,
+        "r14_rate": 0.75,
+        "r15_rate": 0.75,
+        "wave_hold_rate": 0.7966,
+        "avg_rd": 4.75
+      },
+      "m11": {
+        "n": 11,
+        "r14_rate": 0.5455,
+        "r15_rate": 0.1818,
+        "wave_hold_rate": 0.6415,
+        "avg_rd": 2.36
+      },
+      "m12": {
+        "n": 2,
+        "r14_rate": 0.5,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.619,
+        "avg_rd": 0.0
+      }
+    },
+    "label": "Solo20_yan_Blind50"
+  },
+  {
+    "econ_source": "v8_v311_solo20_nolock_yan",
+    "placer": "nana",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 50,
+    "elapsed_sec": 32.62,
+    "clear_rate": 0.66,
+    "r14_clear_rate": 0.66,
+    "r15_clear_rate": 0.36,
+    "r14_boss_dmg_avg": 0.9508291666666665,
+    "avg_round": 14.52,
+    "avg_hp": 18.58,
+    "avg_level": 5.12,
+    "avg_ranged_deaths": 1.08,
+    "avg_core_layers": 230.18,
+    "wave_hold_rate": 0.78099173553719,
+    "ms_per_wave": 25.040770525538644,
+    "per_map": {
+      "m02": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.4286,
+        "wave_hold_rate": 0.7282,
+        "avg_rd": 1.86
+      },
+      "m03": {
+        "n": 8,
+        "r14_rate": 0.5,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.7586,
+        "avg_rd": 1.25
+      },
+      "m04": {
+        "n": 4,
+        "r14_rate": 1.0,
+        "r15_rate": 0.75,
+        "wave_hold_rate": 0.8667,
+        "avg_rd": 0.25
+      },
+      "m05": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.2857,
+        "wave_hold_rate": 0.8544,
+        "avg_rd": 0.29
+      },
+      "m06": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.2857,
+        "wave_hold_rate": 0.7864,
+        "avg_rd": 0.14
+      },
+      "m10": {
+        "n": 4,
+        "r14_rate": 0.5,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.8448,
+        "avg_rd": 2.75
+      },
+      "m11": {
+        "n": 11,
+        "r14_rate": 0.6364,
+        "r15_rate": 0.2727,
+        "wave_hold_rate": 0.75,
+        "avg_rd": 1.45
+      },
+      "m12": {
+        "n": 2,
+        "r14_rate": 0.5,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.6087,
+        "avg_rd": 0.0
+      }
+    },
+    "label": "Solo20_yan_Blind50"
+  },
+  {
+    "econ_source": "v8_v311_solo20_nolock_kjerag",
+    "placer": "ml",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 50,
+    "elapsed_sec": 14.52,
+    "clear_rate": 0.54,
+    "r14_clear_rate": 0.54,
+    "r15_clear_rate": 0.26,
+    "r14_boss_dmg_avg": 0.8541090909090908,
+    "avg_round": 14.3,
+    "avg_hp": 10.28,
+    "avg_level": 5.12,
+    "avg_ranged_deaths": 6.58,
+    "avg_core_layers": 219.0,
+    "wave_hold_rate": 0.7296918767507002,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 7,
+        "r14_rate": 0.5714,
+        "r15_rate": 0.2857,
+        "wave_hold_rate": 0.7228,
+        "avg_rd": 8.29
+      },
+      "m03": {
+        "n": 8,
+        "r14_rate": 0.5,
+        "r15_rate": 0.375,
+        "wave_hold_rate": 0.7909,
+        "avg_rd": 2.5
+      },
+      "m04": {
+        "n": 4,
+        "r14_rate": 0.25,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.75,
+        "avg_rd": 23.0
+      },
+      "m05": {
+        "n": 7,
+        "r14_rate": 0.5714,
+        "r15_rate": 0.1429,
+        "wave_hold_rate": 0.8039,
+        "avg_rd": 5.43
+      },
+      "m06": {
+        "n": 7,
+        "r14_rate": 0.5714,
+        "r15_rate": 0.2857,
+        "wave_hold_rate": 0.7451,
+        "avg_rd": 3.43
+      },
+      "m10": {
+        "n": 4,
+        "r14_rate": 0.5,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.7759,
+        "avg_rd": 9.75
+      },
+      "m11": {
+        "n": 11,
+        "r14_rate": 0.5455,
+        "r15_rate": 0.1818,
+        "wave_hold_rate": 0.6323,
+        "avg_rd": 4.45
+      },
+      "m12": {
+        "n": 2,
+        "r14_rate": 1.0,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6,
+        "avg_rd": 4.5
+      }
+    },
+    "label": "Solo20_kjerag_Blind50"
+  },
+  {
+    "econ_source": "v8_v311_solo20_nolock_kjerag",
+    "placer": "nana",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 50,
+    "elapsed_sec": 34.27,
+    "clear_rate": 0.8,
+    "r14_clear_rate": 0.8,
+    "r15_clear_rate": 0.48,
+    "r14_boss_dmg_avg": 0.94349375,
+    "avg_round": 14.74,
+    "avg_hp": 14.88,
+    "avg_level": 5.22,
+    "avg_ranged_deaths": 3.6,
+    "avg_core_layers": 239.42,
+    "wave_hold_rate": 0.7934782608695652,
+    "ms_per_wave": 26.052613314791614,
+    "per_map": {
+      "m02": {
+        "n": 7,
+        "r14_rate": 1.0,
+        "r15_rate": 0.5714,
+        "wave_hold_rate": 0.7429,
+        "avg_rd": 5.29
+      },
+      "m03": {
+        "n": 8,
+        "r14_rate": 0.75,
+        "r15_rate": 0.625,
+        "wave_hold_rate": 0.8034,
+        "avg_rd": 3.88
+      },
+      "m04": {
+        "n": 4,
+        "r14_rate": 0.25,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7321,
+        "avg_rd": 9.75
+      },
+      "m05": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.5714,
+        "wave_hold_rate": 0.8932,
+        "avg_rd": 1.29
+      },
+      "m06": {
+        "n": 7,
+        "r14_rate": 0.8571,
+        "r15_rate": 0.5714,
+        "wave_hold_rate": 0.8269,
+        "avg_rd": 0.43
+      },
+      "m10": {
+        "n": 4,
+        "r14_rate": 1.0,
+        "r15_rate": 0.75,
+        "wave_hold_rate": 0.8833,
+        "avg_rd": 6.5
+      },
+      "m11": {
+        "n": 11,
+        "r14_rate": 0.8182,
+        "r15_rate": 0.3636,
+        "wave_hold_rate": 0.7391,
+        "avg_rd": 2.91
+      },
+      "m12": {
+        "n": 2,
+        "r14_rate": 1.0,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7,
+        "avg_rd": 1.5
+      }
+    },
+    "label": "Solo20_kjerag_Blind50"
+  },
+  {
+    "econ_source": "v8_v311_solo20_nolock_aegir",
+    "placer": "ml",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 50,
+    "elapsed_sec": 12.69,
+    "clear_rate": 0.34,
+    "r14_clear_rate": 0.34,
+    "r15_clear_rate": 0.0,
+    "r14_boss_dmg_avg": 0.7150710526315789,
+    "avg_round": 13.9,
+    "avg_hp": 7.98,
+    "avg_level": 5.54,
+    "avg_ranged_deaths": 4.14,
+    "avg_core_layers": 293.94,
+    "wave_hold_rate": 0.7093525179856115,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 7,
+        "r14_rate": 0.5714,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6531,
+        "avg_rd": 10.71
+      },
+      "m03": {
+        "n": 8,
+        "r14_rate": 0.125,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7248,
+        "avg_rd": 2.38
+      },
+      "m04": {
+        "n": 4,
+        "r14_rate": 0.0,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7115,
+        "avg_rd": 8.25
+      },
+      "m05": {
+        "n": 7,
+        "r14_rate": 0.2857,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.77,
+        "avg_rd": 2.29
+      },
+      "m06": {
+        "n": 7,
+        "r14_rate": 0.5714,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7353,
+        "avg_rd": 3.0
+      },
+      "m10": {
+        "n": 4,
+        "r14_rate": 0.25,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7719,
+        "avg_rd": 2.5
+      },
+      "m11": {
+        "n": 11,
+        "r14_rate": 0.3636,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6419,
+        "avg_rd": 2.82
+      },
+      "m12": {
+        "n": 2,
+        "r14_rate": 0.5,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7586,
+        "avg_rd": 1.0
+      }
+    },
+    "label": "Solo20_aegir_Blind50"
+  },
+  {
+    "econ_source": "v8_v311_solo20_nolock_aegir",
+    "placer": "nana",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 50,
+    "elapsed_sec": 32.24,
+    "clear_rate": 0.3,
+    "r14_clear_rate": 0.32,
+    "r15_clear_rate": 0.0,
+    "r14_boss_dmg_avg": 0.7840025641025641,
+    "avg_round": 13.8,
+    "avg_hp": 7.34,
+    "avg_level": 5.54,
+    "avg_ranged_deaths": 2.06,
+    "avg_core_layers": 279.44,
+    "wave_hold_rate": 0.717391304347826,
+    "ms_per_wave": 27.022074635370053,
+    "per_map": {
+      "m02": {
+        "n": 7,
+        "r14_rate": 0.4286,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6489,
+        "avg_rd": 7.43
+      },
+      "m03": {
+        "n": 8,
+        "r14_rate": 0.125,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7232,
+        "avg_rd": 0.88
+      },
+      "m04": {
+        "n": 4,
+        "r14_rate": 0.0,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6863,
+        "avg_rd": 4.75
+      },
+      "m05": {
+        "n": 7,
+        "r14_rate": 0.2857,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7857,
+        "avg_rd": 0.29
+      },
+      "m06": {
+        "n": 7,
+        "r14_rate": 0.4286,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7525,
+        "avg_rd": 0.86
+      },
+      "m10": {
+        "n": 4,
+        "r14_rate": 0.25,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7719,
+        "avg_rd": 0.75
+      },
+      "m11": {
+        "n": 11,
+        "r14_rate": 0.3636,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.6803,
+        "avg_rd": 1.18
+      },
+      "m12": {
+        "n": 2,
+        "r14_rate": 1.0,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7,
+        "avg_rd": 0.5
+      }
+    },
+    "label": "Solo20_aegir_Blind50"
+  },
+  {
+    "econ_source": "v8_v311_w22_victoria",
+    "placer": "ml",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 50,
+    "elapsed_sec": 16.28,
+    "clear_rate": 0.3,
+    "r14_clear_rate": 0.58,
+    "r15_clear_rate": 0.3,
+    "r14_boss_dmg_avg": 0.83365,
+    "avg_round": 15.0,
+    "avg_hp": 10.92,
+    "avg_level": 5.36,
+    "avg_ranged_deaths": 8.86,
+    "avg_core_layers": 271.16,
+    "wave_hold_rate": 0.6933333333333334,
+    "ms_per_wave": 0.0,
+    "per_map": {
+      "m02": {
+        "n": 7,
+        "r14_rate": 0.5714,
+        "r15_rate": 0.4286,
+        "wave_hold_rate": 0.6571,
+        "avg_rd": 13.29
+      },
+      "m03": {
+        "n": 8,
+        "r14_rate": 0.875,
+        "r15_rate": 0.375,
+        "wave_hold_rate": 0.7583,
+        "avg_rd": 6.38
+      },
+      "m04": {
+        "n": 4,
+        "r14_rate": 0.75,
+        "r15_rate": 0.25,
+        "wave_hold_rate": 0.5333,
+        "avg_rd": 21.0
+      },
+      "m05": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.1429,
+        "wave_hold_rate": 0.7238,
+        "avg_rd": 12.43
+      },
+      "m06": {
+        "n": 7,
+        "r14_rate": 0.5714,
+        "r15_rate": 0.4286,
+        "wave_hold_rate": 0.7619,
+        "avg_rd": 2.86
+      },
+      "m10": {
+        "n": 4,
+        "r14_rate": 0.25,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.7667,
+        "avg_rd": 8.5
+      },
+      "m11": {
+        "n": 11,
+        "r14_rate": 0.3636,
+        "r15_rate": 0.1818,
+        "wave_hold_rate": 0.6364,
+        "avg_rd": 5.45
+      },
+      "m12": {
+        "n": 2,
+        "r14_rate": 0.5,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7,
+        "avg_rd": 7.0
+      }
+    },
+    "label": "CoopAbyss_v8_v311_w22_victoria_Blind50"
+  },
+  {
+    "econ_source": "v8_v311_w22_victoria",
+    "placer": "nana",
+    "raw_placement": false,
+    "seed_base": 202600,
+    "episodes": 50,
+    "elapsed_sec": 34.91,
+    "clear_rate": 0.58,
+    "r14_clear_rate": 0.8,
+    "r15_clear_rate": 0.58,
+    "r14_boss_dmg_avg": 0.934986,
+    "avg_round": 15.0,
+    "avg_hp": 15.24,
+    "avg_level": 5.32,
+    "avg_ranged_deaths": 3.24,
+    "avg_core_layers": 266.66,
+    "wave_hold_rate": 0.78,
+    "ms_per_wave": 26.063212130218744,
+    "per_map": {
+      "m02": {
+        "n": 7,
+        "r14_rate": 1.0,
+        "r15_rate": 0.8571,
+        "wave_hold_rate": 0.781,
+        "avg_rd": 4.43
+      },
+      "m03": {
+        "n": 8,
+        "r14_rate": 0.875,
+        "r15_rate": 0.875,
+        "wave_hold_rate": 0.8083,
+        "avg_rd": 2.88
+      },
+      "m04": {
+        "n": 4,
+        "r14_rate": 1.0,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.7667,
+        "avg_rd": 10.25
+      },
+      "m05": {
+        "n": 7,
+        "r14_rate": 0.8571,
+        "r15_rate": 0.5714,
+        "wave_hold_rate": 0.8095,
+        "avg_rd": 1.29
+      },
+      "m06": {
+        "n": 7,
+        "r14_rate": 0.7143,
+        "r15_rate": 0.4286,
+        "wave_hold_rate": 0.819,
+        "avg_rd": 1.0
+      },
+      "m10": {
+        "n": 4,
+        "r14_rate": 0.5,
+        "r15_rate": 0.5,
+        "wave_hold_rate": 0.8167,
+        "avg_rd": 4.5
+      },
+      "m11": {
+        "n": 11,
+        "r14_rate": 0.6364,
+        "r15_rate": 0.4545,
+        "wave_hold_rate": 0.7152,
+        "avg_rd": 2.64
+      },
+      "m12": {
+        "n": 2,
+        "r14_rate": 1.0,
+        "r15_rate": 0.0,
+        "wave_hold_rate": 0.7333,
+        "avg_rd": 2.0
+      }
+    },
+    "label": "CoopAbyss_v8_v311_w22_victoria_Blind50"
+  }
+]

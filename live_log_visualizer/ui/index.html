@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRTS 实机日志可视化演示台 — 卫戍协议 StrongholdMAA</title>
+  <link rel="stylesheet" href="/ui/styles.css" />
+</head>
+<body>
+  <!-- 顶部主控条（演播纯净模式 H 键自动隐藏） -->
+  <header class="topbar" aria-label="演示台主控制栏">
+    <div class="topbar-left">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-title">PRTS 实机日志演示台</span>
+        <span class="brand-ver tnum">V8</span>
+      </div>
+      <select id="sessionSelect" class="session-picker" aria-label="选择实机对局或截图轨迹"></select>
+      <button id="btnOverview" type="button" class="btn">场次总览</button>
+    </div>
+
+    <div class="topbar-right">
+      <button id="btnLiveTail" type="button" class="btn" aria-pressed="false" title="开启后每秒增量同步本地实机日志与实时记忆快照">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span id="liveTailLabel">实时跟随</span>
+      </button>
+      <button id="btnUpload" type="button" class="btn">导入日志</button>
+      <button id="btnExportPng" type="button" class="btn">保存画幅 PNG</button>
+      <button id="btnExportMd" type="button" class="btn">导出战报</button>
+      <button id="btnCinema" type="button" class="btn is-primary" title="切换 16:9 广播级纯净演播模式（快捷键 H）">演播模式 H</button>
+    </div>
+  </header>
+
+  <!-- 主工作区：左 7×4 战术舞台 + 商店/整备/盟约 | 右 遥测事件流/曲线/实机截图/原始日志 -->
+  <main class="workspace">
+    <section class="stage-col" aria-label="实机战术复现主舞台">
+      <!-- 对局上下文与核心遥测带 -->
+      <div class="hud-strip">
+        <div class="hud-identity">
+          <span id="chipMap" class="hud-chip is-map">地图：等待加载</span>
+          <span id="chipStrategy" class="hud-chip">策略：默认</span>
+          <span id="chipModel" class="hud-chip">大脑：-</span>
+          <span id="chipPosture" class="hud-chip">蓝门稳守</span>
+        </div>
+        <div class="hud-metrics">
+          <div class="kpi-inline">
+            <span class="kpi-inline-lbl">回合</span>
+            <span id="kpiRound" class="kpi-inline-val tnum">R1</span>
+          </div>
+          <div class="kpi-inline">
+            <span class="kpi-inline-lbl">资金</span>
+            <span id="kpiMoney" class="kpi-inline-val is-gold tnum">-</span>
+          </div>
+          <div class="kpi-inline">
+            <span class="kpi-inline-lbl">商店</span>
+            <span id="kpiLevel" class="kpi-inline-val tnum">-</span>
+          </div>
+          <div class="kpi-inline">
+            <span class="kpi-inline-lbl">生命</span>
+            <span id="kpiHp" class="kpi-inline-val tnum">-</span>
+          </div>
+          <div class="kpi-inline">
+            <span class="kpi-inline-lbl">ONNX 推理</span>
+            <span id="kpiInfer" class="kpi-inline-val is-ok tnum">-</span>
+          </div>
+          <div class="kpi-inline">
+            <span class="kpi-inline-lbl">OCR 读屏</span>
+            <span id="kpiOcr" class="kpi-inline-val is-warn tnum">-</span>
+          </div>
+          <div class="kpi-inline">
+            <span class="kpi-inline-lbl">估值 V</span>
+            <span id="kpiVal" class="kpi-inline-val is-prts tnum">-</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 中央 7×4 实机战术沙盘 -->
+      <div class="board-shell">
+        <div class="board-arena">
+          <div id="leftGates" class="gate-col" aria-label="蓝门防线"></div>
+          <div class="board-grid-wrap">
+            <svg id="routeSvg" class="route-svg" viewBox="0 0 700 400" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <div id="boardGrid" class="board-grid" role="grid" aria-label="7乘4 卫戍战术棋盘"></div>
+          </div>
+          <div id="rightGates" class="gate-col" aria-label="红门出怪口"></div>
+        </div>
+      </div>
+
+      <!-- 高光解说字幕条 -->
+      <div id="spotlightBar" class="spotlight-bar" role="status" aria-live="polite">
+        <div class="spotlight-main">
+          <span id="spotlightCat" class="spotlight-cat">系统</span>
+          <span id="spotlightTitle" class="spotlight-title">正在读取本地实机日志档案…</span>
+          <span id="spotlightDetail" class="spotlight-detail"></span>
+        </div>
+        <div class="spotlight-meta">
+          <span id="unitInspector" class="unit-inspector-pill" hidden></span>
+          <span id="spotlightTime" class="spotlight-time tnum">--:--:--</span>
+        </div>
+      </div>
+
+      <!-- 商店 6 槽 + 整备 10 槽 + 实时激活盟约 -->
+      <div class="deck-panel">
+        <div class="deck-row-head">
+          <span class="deck-label" id="shopRowLabel">商店货架（6 槽）</span>
+          <span class="deck-label tnum" id="boardCountLabel">场上 0 人 ｜ 整备 0 人</span>
+        </div>
+        <div id="shopStrip" class="shop-strip" aria-label="商店六槽卡片"></div>
+        <div class="bench-cov-row">
+          <div id="benchStrip" class="bench-strip" aria-label="整备区十槽"></div>
+          <div id="covenantStrip" class="covenant-strip" aria-label="当前激活盟约"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 右侧遥测与日志轨道 -->
+    <aside class="rail-col" aria-label="实机事件流与遥测诊断">
+      <nav class="rail-tabs" role="tablist">
+        <button type="button" class="rail-tab is-active" data-tab="events" role="tab" aria-selected="true">
+          时间轴 <span id="tabEventsCount" class="tab-badge">0</span>
+        </button>
+        <button type="button" class="rail-tab" data-tab="charts" role="tab" aria-selected="false">
+          指标耗时
+        </button>
+        <button type="button" class="rail-tab" data-tab="frame" role="tab" aria-selected="false">
+          实机画面 <span id="tabFrameBadge" class="tab-badge" hidden>图</span>
+        </button>
+        <button type="button" class="rail-tab" data-tab="raw" role="tab" aria-selected="false">
+          原始日志
+        </button>
+      </nav>
+
+      <!-- Tab 1: 结构化决策事件流 -->
+      <div id="paneEvents" class="rail-pane is-active" role="tabpanel">
+        <div class="filter-bar">
+          <div id="filterPills" class="filter-pills">
+            <button type="button" class="filter-pill is-active" data-filter="all">全部</button>
+            <button type="button" class="filter-pill" data-filter="highlight">高光</button>
+            <button type="button" class="filter-pill" data-filter="decision">决策</button>
+            <button type="button" class="filter-pill" data-filter="deploy">部署</button>
+            <button type="button" class="filter-pill" data-filter="elite_equip">精锐/穿装</button>
+            <button type="button" class="filter-pill" data-filter="verify_safety">回核/自愈</button>
+            <button type="button" class="filter-pill" data-filter="combat">作战</button>
+          </div>
+          <input id="eventSearch" class="search-input" type="search" placeholder="筛选干员名、回合（如 R14）或动作关键词…" />
+        </div>
+        <div id="eventFeed" class="event-feed scroller"></div>
+      </div>
+
+      <!-- 演播模式专属底部迷你实时曲线或实机截帧（常规模式隐藏） -->
+      <div class="cinema-mini-telemetry">
+        <div class="chart-head">
+          <span id="cinemaBottomTitle" class="chart-title">实时 AI 估值 V(s) 与资金演进</span>
+          <span id="cinemaLatSummary" class="chart-hint tnum"></span>
+        </div>
+        <canvas id="cinemaChart" class="chart-canvas"></canvas>
+        <img id="cinemaFrameImg" class="cinema-frame-img" alt="演播同步实机画面" hidden />
+      </div>
+
+      <!-- Tab 2: 指标与耗时曲线 -->
+      <div id="paneCharts" class="rail-pane" role="tabpanel">
+        <div class="charts-pane-body scroller">
+          <div class="chart-block">
+            <div class="chart-head">
+              <span class="chart-title">AI 估值 V(s) 与资金余额轨</span>
+              <span class="chart-hint">点击曲线可直达该步</span>
+            </div>
+            <canvas id="chartValue" class="chart-canvas"></canvas>
+          </div>
+
+          <div class="chart-block">
+            <div class="chart-head">
+              <span class="chart-title">Sim2Real 耗时拆解：OCR 秒级 vs ONNX 毫秒</span>
+              <span class="chart-hint">点击柱点跳转</span>
+            </div>
+            <canvas id="chartLatency" class="chart-canvas"></canvas>
+          </div>
+
+          <div id="kpiGrid" class="stat-grid"></div>
+        </div>
+      </div>
+
+      <!-- Tab 3: 实机画面同步对照 -->
+      <div id="paneFrame" class="rail-pane" role="tabpanel">
+        <div class="frame-pane-body scroller">
+          <div id="frameViewport" class="frame-viewport">
+            <div id="frameEmpty" class="frame-empty">
+              <div>当前纯文本实机日志不含内嵌截帧。</div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
+                <button id="btnJumpTrace" type="button" class="btn is-primary">切换至含实机截图的 Trace 轨迹</button>
+                <button id="btnShowLastCheck" type="button" class="btn">查看最新实机自检图</button>
+              </div>
+            </div>
+            <img id="frameImg" class="frame-img" alt="实机游戏画面截图" hidden />
+          </div>
+          <div class="frame-caption">
+            <span id="frameCaptionText">等待画面同步</span>
+            <span id="frameTsBadge" class="mono"></span>
+          </div>
+          <div id="frameMetaBox" class="frame-meta-box"></div>
+        </div>
+      </div>
+
+      <!-- Tab 4: 原始日志终端 -->
+      <div id="paneRaw" class="rail-pane" role="tabpanel">
+        <div class="raw-toolbar">
+          <input id="rawSearch" class="search-input" type="search" placeholder="搜索原始日志行（如 托管恢复 / 摆阵回核）…" />
+          <select id="rawLevelFilter" class="speed-select" aria-label="按日志级别筛选">
+            <option value="all">全部级别</option>
+            <option value="ok">成功 ok</option>
+            <option value="warn">警告 warn</option>
+            <option value="error">错误 error</option>
+          </select>
+        </div>
+        <div id="rawLogView" class="raw-log-view scroller"></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- 底部演播控制条 -->
+  <footer class="playback-bar" aria-label="时间轴播放控制">
+    <div class="transport-group">
+      <button id="btnPrev" type="button" class="btn is-icon" title="上一步（←）" aria-label="上一步">◀</button>
+      <button id="btnPlay" type="button" class="btn is-primary" title="播放或暂停（Space）">播放</button>
+      <button id="btnNext" type="button" class="btn is-icon" title="下一步（→）" aria-label="下一步">▶</button>
+      <button id="btnNextHighlight" type="button" class="btn is-gold" title="直达下一个高光里程碑（N）">★ 下一高光</button>
+    </div>
+
+    <div class="scrubber-center">
+      <div id="roundPills" class="round-pills" aria-label="回合快速跳转"></div>
+      <div class="scrubber-track-wrap">
+        <input id="timelineRange" class="timeline-range" type="range" min="0" max="0" value="0" aria-label="时间轴进度" />
+        <span id="scrubberCounter" class="scrubber-counter tnum">0 / 0</span>
+      </div>
+    </div>
+
+    <div class="director-toggles">
+      <select id="speedSelect" class="speed-select" aria-label="播放倍速">
+        <option value="0.5">0.5x</option>
+        <option value="1" selected>1.0x</option>
+        <option value="2">2.0x</option>
+        <option value="4">4.0x</option>
+      </select>
+      <label class="toggle-chip"><input id="chkSkipWait" type="checkbox" checked /> 跳过等待</label>
+      <label class="toggle-chip"><input id="chkSlowHl" type="checkbox" checked /> 高光慢放</label>
+    </div>
+
+    <span class="cinema-exit-hint">按 <strong>H</strong> 恢复控制栏 · <strong>Space</strong> 播放/暂停 · <strong>←/→</strong> 步进</span>
+  </footer>
+
+  <!-- 弹窗 1：导入或粘贴实机日志 -->
+  <dialog id="dlgUpload" class="prts-dialog" aria-labelledby="dlgUploadTitle">
+    <div class="dialog-head">
+      <h2 id="dlgUploadTitle" class="dialog-title">导入实机日志或记忆快照</h2>
+      <button type="button" class="btn" data-close-dialog="dlgUpload">关闭</button>
+    </div>
+    <div class="dialog-body">
+      <div id="dropZone" class="dropzone" tabindex="0">
+        将 <code>agent_live.log</code>、<code>.txt</code> 或 <code>ai_memory_state.json</code> 拖到此处，或点击选择本地文件（上限 16 MB）
+        <input id="fileInput" type="file" accept=".log,.txt,.json,.jsonl" hidden />
+      </div>
+      <label for="pasteLogInput" style="font-size:12px;color:var(--ink-sub);">或直接粘贴日志文本：</label>
+      <textarea id="pasteLogInput" class="paste-area" placeholder="粘贴 StrongholdMAA 运行日志片段，支持含 [Step XX]、[部署阶段]、[摆阵回核] 的完整或局部片段…"></textarea>
+      <div style="display:flex;justify-content:flex-end;gap:8px;">
+        <button id="btnParsePaste" type="button" class="btn is-primary">立即解析并演示</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 弹窗 2：全部场次总览与对比 -->
+  <dialog id="dlgOverview" class="prts-dialog" aria-labelledby="dlgOverviewTitle">
+    <div class="dialog-head">
+      <h2 id="dlgOverviewTitle" class="dialog-title">本地实机日志场次总览与对比</h2>
+      <button type="button" class="btn" data-close-dialog="dlgOverview">关闭</button>
+    </div>
+    <div class="dialog-body">
+      <div id="overviewSummary" style="font-size:12px;color:var(--ink-sub);"></div>
+      <table class="sessions-table">
+        <thead>
+          <tr>
+            <th>对局 / 来源</th>
+            <th>地图与策略</th>
+            <th>回合 / 步数</th>
+            <th>精锐 / 穿装</th>
+            <th>回核率</th>
+            <th>推理 / OCR</th>
+            <th>时长</th>
+          </tr>
+        </thead>
+        <tbody id="overviewTableBody"></tbody>
+      </table>
+    </div>
+  </dialog>
+
+  <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/ui/app.js"></script>
+</body>
+</html>

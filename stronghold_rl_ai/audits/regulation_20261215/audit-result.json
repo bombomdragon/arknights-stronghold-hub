@@ -1,0 +1,1534 @@
+{
+  "ref": "9aeb1e8b025ba6719a299dd915161b92a989af3e",
+  "static": {
+    "regular": 142,
+    "reference_regular": 142,
+    "extra": [],
+    "operator_mismatches": [],
+    "trait_text_mismatches": [],
+    "different_skill_index_client_then_profile": {
+      "灰喉": [
+        1,
+        0
+      ],
+      "渡桥": [
+        1,
+        0
+      ],
+      "铸铁": [
+        0,
+        1
+      ],
+      "卡涅利安": [
+        2,
+        1
+      ],
+      "忍冬": [
+        2,
+        1
+      ],
+      "罗比菈塔": [
+        1,
+        0
+      ],
+      "青枳": [
+        0,
+        1
+      ],
+      "流明": [
+        2,
+        0
+      ],
+      "霍尔海雅": [
+        1,
+        0
+      ],
+      "赫德雷": [
+        2,
+        0
+      ],
+      "纯烬艾雅法拉": [
+        2,
+        1
+      ],
+      "怒潮凛冬": [
+        1,
+        2
+      ],
+      "凛御银灰": [
+        2,
+        1
+      ],
+      "塞雷娅": [
+        0,
+        1
+      ],
+      "老鲤": [
+        1,
+        2
+      ],
+      "烛煌": [
+        2,
+        1
+      ],
+      "耀骑士临光": [
+        2,
+        1
+      ],
+      "真言": [
+        2,
+        0
+      ],
+      "魔王": [
+        2,
+        1
+      ]
+    },
+    "item_count": 70,
+    "reference_items": 70,
+    "mismatched_items": [],
+    "covenant_count": 26,
+    "threshold_diffs": [],
+    "capacities_match": true,
+    "diy_limit": {
+      "5": 2,
+      "6": 2
+    },
+    "diy_available": {
+      "5": 75
+    },
+    "default_strategy_count": 15,
+    "special_strategy_count": 3,
+    "strategy_hp_diff": []
+  },
+  "probes": {
+    "recipes": {
+      "不退者之盾+不退者力场": {
+        "expected": "不退者卫护系统",
+        "actual": [
+          "不退者之盾",
+          "不退者力场"
+        ]
+      },
+      "驱逐者警棍+驱逐者瓦斯": {
+        "expected": "驱逐者防暴装备",
+        "actual": [
+          "驱逐者警棍",
+          "驱逐者瓦斯"
+        ]
+      },
+      "动能单手弩+动能加速器": {
+        "expected": "动能轰击弩",
+        "actual": [
+          "动能单手弩",
+          "动能加速器"
+        ]
+      },
+      "汲取者之喙+汲取者之心": {
+        "expected": "汲取者之镰",
+        "actual": [
+          "汲取者之喙",
+          "汲取者之心"
+        ]
+      },
+      "天马之盔+天马之枪": {
+        "expected": "天马之耀",
+        "actual": [
+          "天马之耀"
+        ]
+      }
+    },
+    "unlisted_elites": [
+      "定期存折",
+      "不退者之盾",
+      "驱逐者警棍",
+      "动能单手弩",
+      "汲取者之喙",
+      "信标",
+      "不退者力场",
+      "驱逐者瓦斯",
+      "投机骰子",
+      "动能加速器",
+      "汲取者之心",
+      "不退者卫护系统",
+      "动能轰击弩",
+      "汲取者之镰",
+      "驱逐者防暴装备"
+    ],
+    "unlisted_elites_available_in_shop": [
+      "不退者之盾",
+      "不退者力场",
+      "信标",
+      "动能加速器",
+      "动能单手弩",
+      "定期存折",
+      "投机骰子",
+      "汲取者之喙",
+      "汲取者之心",
+      "驱逐者瓦斯",
+      "驱逐者警棍"
+    ],
+    "panel_probe": {
+      "normal": {
+        "profile": [
+          471,
+          948,
+          89
+        ],
+        "simulation": [
+          682.95,
+          1469.4,
+          120.15
+        ]
+      },
+      "elite": {
+        "profile": [
+          584,
+          1265,
+          105
+        ],
+        "simulation": [
+          1147.356,
+          2548.975,
+          141.75
+        ]
+      }
+    },
+    "items": {
+      "人事部记录": {
+        "gold_delta": 0,
+        "layers": {},
+        "free": 1,
+        "shop_changed": false,
+        "strategy": "band_amiya",
+        "board": [
+          "折光"
+        ],
+        "worn": []
+      },
+      "定期存折": {
+        "gold_delta": 0,
+        "layers": {},
+        "free": 0,
+        "shop_changed": false,
+        "strategy": "band_amiya",
+        "board": [
+          "折光"
+        ],
+        "worn": [
+          "定期存折"
+        ]
+      },
+      "投机骰子": {
+        "gold_delta": 0,
+        "layers": {},
+        "free": 0,
+        "shop_changed": false,
+        "strategy": "band_amiya",
+        "board": [
+          "折光"
+        ],
+        "worn": [
+          "投机骰子"
+        ]
+      },
+      "信标": {
+        "gold_delta": 0,
+        "layers": {},
+        "free": 0,
+        "shop_changed": false,
+        "strategy": "band_amiya",
+        "board": [
+          "折光"
+        ],
+        "worn": [
+          "信标"
+        ]
+      },
+      "随身身份牌": {
+        "gold_delta": 0,
+        "layers": {
+          "莱塔尼亚": 3
+        },
+        "free": 0,
+        "shop_changed": false,
+        "strategy": "band_amiya",
+        "board": [
+          "折光"
+        ],
+        "worn": []
+      }
+    },
+    "can_unfreeze": false,
+    "aosta_free_refresh": [
+      1,
+      0
+    ],
+    "ursus": {
+      "in_placement": true,
+      "enemies": 4,
+      "projected": 8,
+      "permanent_delta": 5
+    },
+    "empty_normal": {
+      "first_death": {
+        "round": 5,
+        "hp": 0,
+        "virtual_hp": 0
+      },
+      "last_round": 5,
+      "cleared": false
+    },
+    "empty_locked": {
+      "first_death": {
+        "round": 5,
+        "hp": 1,
+        "virtual_hp": -7
+      },
+      "last_round": 15,
+      "cleared": false
+    }
+  },
+  "enemies": {
+    "total": 225,
+    "with_extra_traits": 100,
+    "unchanged": 100,
+    "unchanged_in_wave_actions": 94,
+    "changed": [],
+    "examples": {
+      "enemy_9011_acrefr": {
+        "name": "假想敌：镜膜",
+        "handbook_entries": 2,
+        "local_traits": [
+          "refraction",
+          "refractionHp"
+        ],
+        "used": true,
+        "unchanged": true
+      },
+      "enemy_9040_accrit": {
+        "name": "假想敌：丛生",
+        "handbook_entries": 1,
+        "local_traits": [
+          "crit"
+        ],
+        "used": true,
+        "unchanged": true
+      },
+      "enemy_9010_acpupp": {
+        "name": "假想敌：再生",
+        "handbook_entries": 2,
+        "local_traits": [
+          "deathShieldAura",
+          "ember"
+        ],
+        "used": true,
+        "unchanged": true
+      },
+      "enemy_9013_acstmk": {
+        "name": "假想敌：胄",
+        "handbook_entries": 8,
+        "local_traits": [],
+        "used": true,
+        "unchanged": null
+      }
+    }
+  },
+  "normal_packs": {
+    "slots": {
+      "-": 36,
+      "N": 2339,
+      "E": 1070,
+      "S": 1115
+    },
+    "differences": [
+      {
+        "pack": "enemy_1409_bdguad_2",
+        "name": "马特奥的近卫",
+        "slot": "N",
+        "local": "enemy_1405_boomer_2",
+        "local_name": "无畏掷弹兵",
+        "client": [
+          "enemy_1401_pogpro_2"
+        ],
+        "client_names": [
+          "联合政府军犬pro"
+        ],
+        "missing_in_training": [
+          "enemy_1401_pogpro_2"
+        ],
+        "actions": 31,
+        "expanded_by_round": {
+          "8": 4,
+          "9": 5,
+          "10": 5,
+          "11": 6,
+          "12": 6,
+          "13": 5
+        }
+      },
+      {
+        "pack": "enemy_9034_acblk",
+        "name": "假想敌：影役",
+        "slot": "N",
+        "local": "enemy_1009_lurker",
+        "local_name": "潜伏者",
+        "client": [
+          "enemy_1043_zomsbr"
+        ],
+        "client_names": [
+          "宿主士兵"
+        ],
+        "missing_in_training": [],
+        "actions": 31,
+        "expanded_by_round": {
+          "8": 15,
+          "9": 20,
+          "10": 20,
+          "11": 19,
+          "12": 21,
+          "13": 17
+        }
+      },
+      {
+        "pack": "enemy_9040_accrit",
+        "name": "假想敌：丛生",
+        "slot": "N",
+        "local": "enemy_1309_mhboar_2",
+        "local_name": "狂暴凶豕兽",
+        "client": [
+          "enemy_1401_pogpro_2"
+        ],
+        "client_names": [
+          "联合政府军犬pro"
+        ],
+        "missing_in_training": [
+          "enemy_1401_pogpro_2"
+        ],
+        "actions": 31,
+        "expanded_by_round": {
+          "8": 4,
+          "9": 5,
+          "10": 5,
+          "11": 6,
+          "12": 6,
+          "13": 5
+        }
+      },
+      {
+        "pack": "enemy_9040_accrit",
+        "name": "假想敌：丛生",
+        "slot": "E",
+        "local": "enemy_10163_mnctur_2",
+        "local_name": "神勇的帕拉杜利斯",
+        "client": [
+          "enemy_1309_mhboar_2"
+        ],
+        "client_names": [
+          "狂暴凶豕兽"
+        ],
+        "missing_in_training": [],
+        "actions": 16,
+        "expanded_by_round": {
+          "8": 2,
+          "9": 2,
+          "10": 2,
+          "11": 2,
+          "12": 4,
+          "13": 4
+        }
+      }
+    ],
+    "mismatched_groups": 18,
+    "halves": {
+      "7": {
+        "unique_candidates": 36,
+        "client_keys": 35,
+        "extra": [
+          "enemy_1431_lrmzrd"
+        ],
+        "missing": [],
+        "type_weight_sums": {
+          "FLY": 1.000001,
+          "TIMES": 1.0,
+          "ELEMENT": 1.0,
+          "DOT": 0.999999,
+          "INVISIBLE": 0.999999,
+          "REFLECTION": 0.999999,
+          "SPECIAL": 1.000002,
+          "CRITIC": 1.0,
+          "REBORN": 1.0
+        }
+      },
+      "13": {
+        "unique_candidates": 55,
+        "client_keys": 56,
+        "extra": [],
+        "missing": [
+          "enemy_1431_lrmzrd"
+        ],
+        "type_weight_sums": {
+          "FLY": 1.0,
+          "TIMES": 1.0,
+          "ELEMENT": 1.000001,
+          "DOT": 0.999999,
+          "INVISIBLE": 1.000001,
+          "REFLECTION": 1.000001,
+          "SPECIAL": 0.999999,
+          "CRITIC": 0.875,
+          "REBORN": 0.857142
+        }
+      }
+    },
+    "r6_special_template": [
+      {
+        "key": "enemy_1425_lrcmra",
+        "count": 2,
+        "preDelay": 28.0,
+        "interval": 14.0
+      }
+    ]
+  },
+  "modes": {
+    "mode_single_20": {
+      "client_maps": {
+        "m02": 50,
+        "m03": 50,
+        "m04": 50,
+        "m05": 50,
+        "m06": 50,
+        "m09": 10,
+        "m10": 50,
+        "m11": 50,
+        "m12": 10
+      },
+      "client_sp_rounds": [
+        3,
+        9,
+        11
+      ],
+      "client_boss_hp_reduce": [
+        150,
+        150
+      ],
+      "client_available_strategies": 60,
+      "shop_diffs": [],
+      "time_limits": [
+        45.0,
+        45.0,
+        55.0,
+        55.0,
+        55.0,
+        70.0,
+        85.0,
+        85.0,
+        95.0,
+        95.0,
+        115.0,
+        115.0,
+        115.0,
+        120.0,
+        120.0
+      ],
+      "late_groups": {
+        "1": [
+          0,
+          36,
+          24.0
+        ],
+        "2": [
+          0,
+          36,
+          43.0
+        ],
+        "3": [
+          2,
+          36,
+          58.0
+        ],
+        "4": [
+          2,
+          36,
+          61.0
+        ],
+        "5": [
+          1,
+          36,
+          61.0
+        ],
+        "6": [
+          6,
+          36,
+          84.0
+        ],
+        "7": [
+          1,
+          36,
+          96.0
+        ],
+        "8": [
+          0,
+          55,
+          78.0
+        ],
+        "9": [
+          0,
+          55,
+          85.0
+        ],
+        "10": [
+          0,
+          55,
+          71.0
+        ],
+        "11": [
+          0,
+          55,
+          82.0
+        ],
+        "12": [
+          0,
+          55,
+          81.0
+        ],
+        "13": [
+          0,
+          55,
+          91.0
+        ]
+      },
+      "bosses": {
+        "boss_1": {
+          "round": 14,
+          "key": "enemy_9013_acstmk",
+          "base_hp": 4334000,
+          "client_fixed": {
+            "enemy_1006_shield_2": 9,
+            "enemy_9013_acstmk": 1
+          },
+          "local": {
+            "enemy_9013_acstmk": 1,
+            "enemy_1006_shield_2": 14
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 67.0,
+          "isolated_leaks": 1
+        },
+        "boss_2": {
+          "round": 14,
+          "key": "enemy_9017_achunt",
+          "base_hp": 2025000,
+          "client_fixed": {
+            "enemy_1430_lrrook": 2,
+            "enemy_9017_achunt": 1
+          },
+          "local": {
+            "enemy_9017_achunt": 1,
+            "enemy_1430_lrrook": 2
+          },
+          "client_checkpoints": [
+            [
+              "PATROL_MOVE",
+              0.0
+            ],
+            [
+              "PATROL_MOVE",
+              0.0
+            ]
+          ],
+          "isolated_m02_seconds": 60.5,
+          "isolated_leaks": 1
+        },
+        "boss_3": {
+          "round": 14,
+          "key": "enemy_9021_acduml",
+          "base_hp": 4410000,
+          "client_fixed": {
+            "enemy_1209_sfden_2": 2,
+            "enemy_9023_acdums": 2,
+            "enemy_9021_acduml": 1
+          },
+          "local": {
+            "enemy_9023_acdums": 2,
+            "enemy_9021_acduml": 1,
+            "enemy_1209_sfden_2": 2
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 25.0,
+          "isolated_leaks": 1
+        },
+        "boss_4": {
+          "round": 14,
+          "key": "enemy_1521_dslily",
+          "base_hp": 4370000,
+          "client_fixed": {
+            "enemy_1438_dspred": 5,
+            "enemy_1521_dslily": 1
+          },
+          "local": {
+            "enemy_1521_dslily": 1,
+            "enemy_1438_dspred": 10
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 67.0,
+          "isolated_leaks": 1
+        },
+        "boss_6": {
+          "round": 14,
+          "key": "enemy_9032_aclionk",
+          "base_hp": 3885000,
+          "client_fixed": {
+            "enemy_10085_hllevi_2": 2,
+            "enemy_9032_aclionk": 1
+          },
+          "local": {
+            "enemy_9032_aclionk": 1,
+            "enemy_10085_hllevi_2": 2
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 67.0,
+          "isolated_leaks": 1
+        },
+        "boss_7": {
+          "round": 14,
+          "key": "enemy_9033_acdeer",
+          "base_hp": 4444000,
+          "client_fixed": {
+            "enemy_1067_snslime": 5,
+            "enemy_1081_sotisd": 4,
+            "enemy_9033_acdeer": 1
+          },
+          "local": {
+            "enemy_9033_acdeer": 1,
+            "enemy_1081_sotisd": 4,
+            "enemy_1067_snslime": 8
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 24.0,
+          "isolated_leaks": 1
+        },
+        "boss_11": {
+          "round": 14,
+          "key": "enemy_9029_acfnc",
+          "base_hp": 2660000,
+          "client_fixed": {
+            "enemy_1111_ucommd_2": 3,
+            "enemy_9029_acfnc": 1
+          },
+          "local": {
+            "enemy_9029_acfnc": 1,
+            "enemy_10196_ubba_2": 6
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 24.0,
+          "isolated_leaks": 1
+        },
+        "boss_12": {
+          "round": 14,
+          "key": "enemy_9035_acspider",
+          "base_hp": 4150000,
+          "client_fixed": {
+            "enemy_1424_lrboom": 4,
+            "enemy_9035_acspider": 1
+          },
+          "local": {
+            "enemy_9035_acspider": 1,
+            "enemy_1424_lrboom": 4
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 24.0,
+          "isolated_leaks": 1
+        },
+        "boss_13": {
+          "round": 14,
+          "key": "enemy_9037_aceel",
+          "base_hp": 2310000,
+          "client_fixed": {
+            "enemy_1435_dsflys": 3,
+            "enemy_9037_aceel": 1
+          },
+          "local": {
+            "enemy_9037_aceel": 1,
+            "enemy_1435_dsflys": 6
+          },
+          "client_checkpoints": [
+            [
+              "PATROL_MOVE",
+              0.0
+            ],
+            [
+              "PATROL_MOVE",
+              0.0
+            ]
+          ],
+          "isolated_m02_seconds": 30.5,
+          "isolated_leaks": 1
+        },
+        "boss_17": {
+          "round": 14,
+          "key": "enemy_2124_dyjsfg",
+          "base_hp": 1657500,
+          "client_fixed": {
+            "enemy_1299_ymkilr_2": 2,
+            "enemy_2124_dyjsfg": 1
+          },
+          "local": {
+            "enemy_2124_dyjsfg": 1,
+            "enemy_1299_ymkilr_2": 4
+          },
+          "client_checkpoints": [
+            [
+              "PATROL_MOVE",
+              0.0
+            ],
+            [
+              "PATROL_MOVE",
+              0.0
+            ]
+          ],
+          "isolated_m02_seconds": 67.0,
+          "isolated_leaks": 1
+        },
+        "boss_8": {
+          "round": 15,
+          "key": "enemy_9013_acstmk_2",
+          "base_hp": 7182000,
+          "client_fixed": {
+            "enemy_10027_vtsk": 3,
+            "enemy_9013_acstmk_2": 1,
+            "enemy_9014_acstma": 1,
+            "enemy_9015_acstmb": 1
+          },
+          "local": {
+            "enemy_9013_acstmk_2": 1,
+            "enemy_10027_vtsk": 6
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 67.0,
+          "isolated_leaks": 1
+        },
+        "boss_9": {
+          "round": 15,
+          "key": "enemy_9017_achunt_2",
+          "base_hp": 5382000,
+          "client_fixed": {
+            "enemy_9017_achunt_2": 1,
+            "enemy_9018_actrpa": 1,
+            "enemy_9019_actrpb": 1,
+            "enemy_9020_actrpc": 1,
+            "enemy_9007_acelem": 2
+          },
+          "local": {
+            "enemy_9017_achunt_2": 1,
+            "enemy_9007_acelem": 2
+          },
+          "client_checkpoints": [
+            [
+              "PATROL_MOVE",
+              0.0
+            ],
+            [
+              "PATROL_MOVE",
+              0.0
+            ]
+          ],
+          "isolated_m02_seconds": 61.0,
+          "isolated_leaks": 1
+        },
+        "boss_10": {
+          "round": 15,
+          "key": "enemy_9021_acduml_2",
+          "base_hp": 9386000,
+          "client_fixed": {
+            "enemy_9021_acduml_2": 1,
+            "enemy_9022_acdumm": 1,
+            "enemy_9023_acdums": 2,
+            "enemy_9010_acpupp": 2
+          },
+          "local": {
+            "enemy_9021_acduml_2": 1,
+            "enemy_9010_acpupp": 2
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 25.0,
+          "isolated_leaks": 1
+        },
+        "boss_14": {
+          "round": 15,
+          "key": "enemy_9029_acfnc_2",
+          "base_hp": 5486250,
+          "client_fixed": {
+            "enemy_1111_ucommd_2": 3,
+            "enemy_9029_acfnc_2": 1
+          },
+          "local": {
+            "enemy_9029_acfnc_2": 1,
+            "enemy_10196_ubba_2": 6
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 24.0,
+          "isolated_leaks": 1
+        },
+        "boss_15": {
+          "round": 15,
+          "key": "enemy_9035_acspider_2",
+          "base_hp": 7096500,
+          "client_fixed": {
+            "enemy_9040_accrit": 3,
+            "enemy_9035_acspider_2": 1
+          },
+          "local": {
+            "enemy_9035_acspider_2": 1,
+            "enemy_9040_accrit": 6
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 24.0,
+          "isolated_leaks": 1
+        },
+        "boss_16": {
+          "round": 15,
+          "key": "enemy_9037_aceel_2",
+          "base_hp": 5464583,
+          "client_fixed": {
+            "enemy_9037_aceel_2": 1,
+            "enemy_9007_acelem": 2
+          },
+          "local": {
+            "enemy_9037_aceel_2": 1,
+            "enemy_9007_acelem": 2
+          },
+          "client_checkpoints": [
+            [
+              "PATROL_MOVE",
+              0.0
+            ],
+            [
+              "PATROL_MOVE",
+              0.0
+            ]
+          ],
+          "isolated_m02_seconds": 31.5,
+          "isolated_leaks": 1
+        }
+      },
+      "hp_diff": [],
+      "fixed_group_diff": [
+        "boss_1",
+        "boss_4",
+        "boss_7",
+        "boss_11",
+        "boss_13",
+        "boss_17",
+        "boss_8",
+        "boss_9",
+        "boss_10",
+        "boss_14",
+        "boss_15"
+      ],
+      "client_intensity": "+19",
+      "first_half_mismatches": [
+        [
+          1,
+          "enemy_1431_lrmzrd"
+        ],
+        [
+          2,
+          "enemy_1431_lrmzrd"
+        ],
+        [
+          3,
+          "enemy_1431_lrmzrd"
+        ],
+        [
+          4,
+          "enemy_1431_lrmzrd"
+        ],
+        [
+          5,
+          "enemy_1431_lrmzrd"
+        ],
+        [
+          6,
+          "enemy_1431_lrmzrd"
+        ],
+        [
+          7,
+          "enemy_1431_lrmzrd"
+        ]
+      ],
+      "fallback_to_abyss_buffs": true
+    },
+    "mode_multi_abyss": {
+      "client_maps": {
+        "m02": 50,
+        "m03": 50,
+        "m04": 50,
+        "m05": 50,
+        "m06": 50,
+        "m09": 10,
+        "m10": 50,
+        "m11": 50,
+        "m12": 10
+      },
+      "client_sp_rounds": [
+        3,
+        9,
+        11
+      ],
+      "client_boss_hp_reduce": [
+        150,
+        150
+      ],
+      "client_available_strategies": 61,
+      "shop_diffs": [],
+      "time_limits": [
+        45.0,
+        45.0,
+        55.0,
+        55.0,
+        55.0,
+        70.0,
+        85.0,
+        85.0,
+        95.0,
+        95.0,
+        115.0,
+        115.0,
+        115.0,
+        120.0,
+        120.0
+      ],
+      "late_groups": {
+        "1": [
+          0,
+          36,
+          24.0
+        ],
+        "2": [
+          0,
+          36,
+          43.0
+        ],
+        "3": [
+          2,
+          36,
+          58.0
+        ],
+        "4": [
+          2,
+          36,
+          61.0
+        ],
+        "5": [
+          1,
+          36,
+          61.0
+        ],
+        "6": [
+          6,
+          36,
+          84.0
+        ],
+        "7": [
+          1,
+          36,
+          96.0
+        ],
+        "8": [
+          0,
+          55,
+          78.0
+        ],
+        "9": [
+          0,
+          55,
+          85.0
+        ],
+        "10": [
+          0,
+          55,
+          71.0
+        ],
+        "11": [
+          0,
+          55,
+          82.0
+        ],
+        "12": [
+          0,
+          55,
+          81.0
+        ],
+        "13": [
+          0,
+          55,
+          91.0
+        ]
+      },
+      "bosses": {
+        "boss_1": {
+          "round": 14,
+          "key": "enemy_9013_acstmk",
+          "base_hp": 6501000,
+          "client_fixed": {
+            "enemy_1006_shield_2": 14,
+            "enemy_9013_acstmk": 1
+          },
+          "local": {
+            "enemy_9013_acstmk": 1,
+            "enemy_1006_shield_2": 14
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 67.0,
+          "isolated_leaks": 1
+        },
+        "boss_2": {
+          "round": 14,
+          "key": "enemy_9017_achunt",
+          "base_hp": 3037500,
+          "client_fixed": {
+            "enemy_1430_lrrook": 2,
+            "enemy_9017_achunt": 1
+          },
+          "local": {
+            "enemy_9017_achunt": 1,
+            "enemy_1430_lrrook": 2
+          },
+          "client_checkpoints": [
+            [
+              "PATROL_MOVE",
+              0.0
+            ],
+            [
+              "PATROL_MOVE",
+              0.0
+            ]
+          ],
+          "isolated_m02_seconds": 60.5,
+          "isolated_leaks": 1
+        },
+        "boss_3": {
+          "round": 14,
+          "key": "enemy_9021_acduml",
+          "base_hp": 6615000,
+          "client_fixed": {
+            "enemy_1209_sfden_2": 2,
+            "enemy_9021_acduml": 1,
+            "enemy_9023_acdums": 2
+          },
+          "local": {
+            "enemy_9023_acdums": 2,
+            "enemy_9021_acduml": 1,
+            "enemy_1209_sfden_2": 2
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 25.0,
+          "isolated_leaks": 1
+        },
+        "boss_4": {
+          "round": 14,
+          "key": "enemy_1521_dslily",
+          "base_hp": 6555000,
+          "client_fixed": {
+            "enemy_1438_dspred": 10,
+            "enemy_1521_dslily": 1
+          },
+          "local": {
+            "enemy_1521_dslily": 1,
+            "enemy_1438_dspred": 10
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 67.0,
+          "isolated_leaks": 1
+        },
+        "boss_6": {
+          "round": 14,
+          "key": "enemy_9032_aclionk",
+          "base_hp": 5827500,
+          "client_fixed": {
+            "enemy_10085_hllevi_2": 2,
+            "enemy_9032_aclionk": 1
+          },
+          "local": {
+            "enemy_9032_aclionk": 1,
+            "enemy_10085_hllevi_2": 2
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 67.0,
+          "isolated_leaks": 1
+        },
+        "boss_7": {
+          "round": 14,
+          "key": "enemy_9033_acdeer",
+          "base_hp": 6666000,
+          "client_fixed": {
+            "enemy_1067_snslime": 8,
+            "enemy_1081_sotisd": 4,
+            "enemy_9033_acdeer": 1
+          },
+          "local": {
+            "enemy_9033_acdeer": 1,
+            "enemy_1081_sotisd": 4,
+            "enemy_1067_snslime": 8
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 24.0,
+          "isolated_leaks": 1
+        },
+        "boss_11": {
+          "round": 14,
+          "key": "enemy_9029_acfnc",
+          "base_hp": 3990000,
+          "client_fixed": {
+            "enemy_1111_ucommd_2": 6,
+            "enemy_9029_acfnc": 1
+          },
+          "local": {
+            "enemy_9029_acfnc": 1,
+            "enemy_10196_ubba_2": 6
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 24.0,
+          "isolated_leaks": 1
+        },
+        "boss_12": {
+          "round": 14,
+          "key": "enemy_9035_acspider",
+          "base_hp": 6225000,
+          "client_fixed": {
+            "enemy_1424_lrboom": 4,
+            "enemy_9035_acspider": 1
+          },
+          "local": {
+            "enemy_9035_acspider": 1,
+            "enemy_1424_lrboom": 4
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 24.0,
+          "isolated_leaks": 1
+        },
+        "boss_13": {
+          "round": 14,
+          "key": "enemy_9037_aceel",
+          "base_hp": 3465000,
+          "client_fixed": {
+            "enemy_1435_dsflys": 6,
+            "enemy_9037_aceel": 1
+          },
+          "local": {
+            "enemy_9037_aceel": 1,
+            "enemy_1435_dsflys": 6
+          },
+          "client_checkpoints": [
+            [
+              "PATROL_MOVE",
+              0.0
+            ],
+            [
+              "PATROL_MOVE",
+              0.0
+            ]
+          ],
+          "isolated_m02_seconds": 30.5,
+          "isolated_leaks": 1
+        },
+        "boss_17": {
+          "round": 14,
+          "key": "enemy_2124_dyjsfg",
+          "base_hp": 2486250,
+          "client_fixed": {
+            "enemy_1299_ymkilr_2": 4,
+            "enemy_2124_dyjsfg": 1
+          },
+          "local": {
+            "enemy_2124_dyjsfg": 1,
+            "enemy_1299_ymkilr_2": 4
+          },
+          "client_checkpoints": [
+            [
+              "PATROL_MOVE",
+              0.0
+            ],
+            [
+              "PATROL_MOVE",
+              0.0
+            ]
+          ],
+          "isolated_m02_seconds": 67.0,
+          "isolated_leaks": 1
+        },
+        "boss_8": {
+          "round": 15,
+          "key": "enemy_9013_acstmk_2",
+          "base_hp": 10773000,
+          "client_fixed": {
+            "enemy_10027_vtsk": 6,
+            "enemy_9013_acstmk_2": 1,
+            "enemy_9014_acstma": 1,
+            "enemy_9015_acstmb": 1
+          },
+          "local": {
+            "enemy_9013_acstmk_2": 1,
+            "enemy_10027_vtsk": 6
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 67.0,
+          "isolated_leaks": 1
+        },
+        "boss_9": {
+          "round": 15,
+          "key": "enemy_9017_achunt_2",
+          "base_hp": 8073000,
+          "client_fixed": {
+            "enemy_9017_achunt_2": 1,
+            "enemy_9018_actrpa": 1,
+            "enemy_9019_actrpb": 1,
+            "enemy_9020_actrpc": 1,
+            "enemy_9007_acelem": 2
+          },
+          "local": {
+            "enemy_9017_achunt_2": 1,
+            "enemy_9007_acelem": 2
+          },
+          "client_checkpoints": [
+            [
+              "PATROL_MOVE",
+              0.0
+            ],
+            [
+              "PATROL_MOVE",
+              0.0
+            ]
+          ],
+          "isolated_m02_seconds": 61.0,
+          "isolated_leaks": 1
+        },
+        "boss_10": {
+          "round": 15,
+          "key": "enemy_9021_acduml_2",
+          "base_hp": 14079000,
+          "client_fixed": {
+            "enemy_9021_acduml_2": 1,
+            "enemy_9022_acdumm": 1,
+            "enemy_9023_acdums": 4,
+            "enemy_9010_acpupp": 2
+          },
+          "local": {
+            "enemy_9021_acduml_2": 1,
+            "enemy_9010_acpupp": 2
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 25.0,
+          "isolated_leaks": 1
+        },
+        "boss_14": {
+          "round": 15,
+          "key": "enemy_9029_acfnc_2",
+          "base_hp": 8229375,
+          "client_fixed": {
+            "enemy_1111_ucommd_2": 6,
+            "enemy_9029_acfnc_2": 1
+          },
+          "local": {
+            "enemy_9029_acfnc_2": 1,
+            "enemy_10196_ubba_2": 6
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 24.0,
+          "isolated_leaks": 1
+        },
+        "boss_15": {
+          "round": 15,
+          "key": "enemy_9035_acspider_2",
+          "base_hp": 10644750,
+          "client_fixed": {
+            "enemy_9040_accrit": 6,
+            "enemy_9035_acspider_2": 1
+          },
+          "local": {
+            "enemy_9035_acspider_2": 1,
+            "enemy_9040_accrit": 6
+          },
+          "client_checkpoints": [
+            [
+              "WAIT_FOR_SECONDS",
+              999.0
+            ]
+          ],
+          "isolated_m02_seconds": 24.0,
+          "isolated_leaks": 1
+        },
+        "boss_16": {
+          "round": 15,
+          "key": "enemy_9037_aceel_2",
+          "base_hp": 8196875,
+          "client_fixed": {
+            "enemy_9037_aceel_2": 1,
+            "enemy_9007_acelem": 2
+          },
+          "local": {
+            "enemy_9037_aceel_2": 1,
+            "enemy_9007_acelem": 2
+          },
+          "client_checkpoints": [
+            [
+              "PATROL_MOVE",
+              0.0
+            ],
+            [
+              "PATROL_MOVE",
+              0.0
+            ]
+          ],
+          "isolated_m02_seconds": 31.5,
+          "isolated_leaks": 1
+        }
+      },
+      "hp_diff": [],
+      "fixed_group_diff": [
+        "boss_11",
+        "boss_8",
+        "boss_9",
+        "boss_10",
+        "boss_14"
+      ],
+      "client_intensity": "+20",
+      "first_half_mismatches": [
+        [
+          1,
+          "enemy_1431_lrmzrd"
+        ],
+        [
+          2,
+          "enemy_1431_lrmzrd"
+        ],
+        [
+          3,
+          "enemy_1431_lrmzrd"
+        ],
+        [
+          4,
+          "enemy_1431_lrmzrd"
+        ],
+        [
+          5,
+          "enemy_1431_lrmzrd"
+        ],
+        [
+          6,
+          "enemy_1431_lrmzrd"
+        ],
+        [
+          7,
+          "enemy_1431_lrmzrd"
+        ]
+      ],
+      "fallback_to_abyss_buffs": false
+    }
+  }
+}

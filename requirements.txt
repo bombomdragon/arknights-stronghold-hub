@@ -1,0 +1,8 @@
+# Stronghold Hub · 跨平台多大脑实机作战台依赖 (Python 3.11 / 3.12)
+maafw>=6.0.0
+onnxruntime>=1.18.0
+torch>=2.3.0
+numpy>=1.26.0
+opencv-python>=4.9.0
+httpx>=0.27.0
+pillow>=10.0.0

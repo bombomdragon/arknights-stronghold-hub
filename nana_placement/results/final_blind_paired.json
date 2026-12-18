@@ -1,0 +1,1647 @@
+{
+  "total_waves": 2154,
+  "methods": {
+    "ml_raw": {
+      "hold": 68.71,
+      "hp_dmg": 1.352,
+      "rd": 0.567,
+      "od": 1.279,
+      "boss_clr": 3.2,
+      "boss_dmg": 5.61,
+      "witness": 6.3,
+      "ms": 0.41
+    },
+    "ml_guarded": {
+      "hold": 62.07,
+      "hp_dmg": 1.683,
+      "rd": 0.603,
+      "od": 1.214,
+      "boss_clr": 3.11,
+      "boss_dmg": 5.28,
+      "witness": 6.55,
+      "ms": 0.1
+    },
+    "tactical_blue_turtle": {
+      "hold": 70.24,
+      "hp_dmg": 1.305,
+      "rd": 0.602,
+      "od": 1.317,
+      "boss_clr": 2.92,
+      "boss_dmg": 5.53,
+      "witness": 4.84,
+      "ms": 0.54
+    },
+    "tactical_auto": {
+      "hold": 69.03,
+      "hp_dmg": 1.427,
+      "rd": 0.601,
+      "od": 1.32,
+      "boss_clr": 1.76,
+      "boss_dmg": 4.03,
+      "witness": 4.83,
+      "ms": 0.49
+    },
+    "old_rule_v7": {
+      "hold": 74.05,
+      "hp_dmg": 1.125,
+      "rd": 0.583,
+      "od": 1.248,
+      "boss_clr": 3.06,
+      "boss_dmg": 5.77,
+      "witness": 5.38,
+      "ms": 1.14
+    },
+    "nana_tile": {
+      "hold": 77.62,
+      "hp_dmg": 0.903,
+      "rd": 0.284,
+      "od": 0.751,
+      "boss_clr": 4.78,
+      "boss_dmg": 6.54,
+      "witness": 7.2,
+      "ms": 26.78
+    },
+    "nana_tile_guarded": {
+      "hold": 77.81,
+      "hp_dmg": 0.919,
+      "rd": 0.289,
+      "od": 0.753,
+      "boss_clr": 4.87,
+      "boss_dmg": 6.61,
+      "witness": 6.86,
+      "ms": 23.14
+    },
+    "nana_tile:fast": {
+      "hold": 77.16,
+      "hp_dmg": 0.919,
+      "rd": 0.302,
+      "od": 0.778,
+      "boss_clr": 4.69,
+      "boss_dmg": 6.55,
+      "witness": 7.21,
+      "ms": 10.14
+    },
+    "nana_full": {
+      "hold": 78.32,
+      "hp_dmg": 0.866,
+      "rd": 0.304,
+      "od": 0.736,
+      "boss_clr": 4.97,
+      "boss_dmg": 6.63,
+      "witness": 7.4,
+      "ms": 63.99
+    },
+    "oracle_lookahead": {
+      "hold": 82.73,
+      "hp_dmg": 0.616,
+      "rd": 0.521,
+      "od": 1.075,
+      "boss_clr": 4.78,
+      "boss_dmg": 6.59,
+      "witness": 6.6,
+      "ms": 44.14
+    }
+  },
+  "by_map": {
+    "m02": {
+      "n": 253,
+      "ml_raw": {
+        "hold": 71.54,
+        "hp_dmg": 1.051,
+        "rd": 0.668
+      },
+      "ml_guarded": {
+        "hold": 66.01,
+        "hp_dmg": 1.336,
+        "rd": 0.502
+      },
+      "tactical_blue_turtle": {
+        "hold": 72.33,
+        "hp_dmg": 0.889,
+        "rd": 0.775
+      },
+      "tactical_auto": {
+        "hold": 69.96,
+        "hp_dmg": 1.261,
+        "rd": 0.779
+      },
+      "old_rule_v7": {
+        "hold": 74.31,
+        "hp_dmg": 1.051,
+        "rd": 0.957
+      },
+      "nana_tile": {
+        "hold": 80.63,
+        "hp_dmg": 0.542,
+        "rd": 0.225
+      },
+      "nana_tile_guarded": {
+        "hold": 80.24,
+        "hp_dmg": 0.569,
+        "rd": 0.249
+      },
+      "nana_tile:fast": {
+        "hold": 79.05,
+        "hp_dmg": 0.561,
+        "rd": 0.292
+      },
+      "nana_full": {
+        "hold": 83.0,
+        "hp_dmg": 0.502,
+        "rd": 0.312
+      },
+      "oracle_lookahead": {
+        "hold": 87.35,
+        "hp_dmg": 0.415,
+        "rd": 0.573
+      }
+    },
+    "m03": {
+      "n": 249,
+      "ml_raw": {
+        "hold": 64.26,
+        "hp_dmg": 1.518,
+        "rd": 0.329
+      },
+      "ml_guarded": {
+        "hold": 60.24,
+        "hp_dmg": 1.823,
+        "rd": 0.438
+      },
+      "tactical_blue_turtle": {
+        "hold": 64.66,
+        "hp_dmg": 1.538,
+        "rd": 0.39
+      },
+      "tactical_auto": {
+        "hold": 61.85,
+        "hp_dmg": 1.904,
+        "rd": 0.406
+      },
+      "old_rule_v7": {
+        "hold": 71.89,
+        "hp_dmg": 1.289,
+        "rd": 0.39
+      },
+      "nana_tile": {
+        "hold": 70.68,
+        "hp_dmg": 1.104,
+        "rd": 0.309
+      },
+      "nana_tile_guarded": {
+        "hold": 71.08,
+        "hp_dmg": 1.096,
+        "rd": 0.281
+      },
+      "nana_tile:fast": {
+        "hold": 70.68,
+        "hp_dmg": 1.213,
+        "rd": 0.289
+      },
+      "nana_full": {
+        "hold": 71.49,
+        "hp_dmg": 1.181,
+        "rd": 0.281
+      },
+      "oracle_lookahead": {
+        "hold": 76.71,
+        "hp_dmg": 0.803,
+        "rd": 0.402
+      }
+    },
+    "m04": {
+      "n": 235,
+      "ml_raw": {
+        "hold": 61.28,
+        "hp_dmg": 1.868,
+        "rd": 1.187
+      },
+      "ml_guarded": {
+        "hold": 56.6,
+        "hp_dmg": 2.234,
+        "rd": 1.409
+      },
+      "tactical_blue_turtle": {
+        "hold": 64.26,
+        "hp_dmg": 1.651,
+        "rd": 1.268
+      },
+      "tactical_auto": {
+        "hold": 63.4,
+        "hp_dmg": 1.723,
+        "rd": 1.264
+      },
+      "old_rule_v7": {
+        "hold": 68.09,
+        "hp_dmg": 1.464,
+        "rd": 1.051
+      },
+      "nana_tile": {
+        "hold": 66.81,
+        "hp_dmg": 1.468,
+        "rd": 0.643
+      },
+      "nana_tile_guarded": {
+        "hold": 69.36,
+        "hp_dmg": 1.374,
+        "rd": 0.685
+      },
+      "nana_tile:fast": {
+        "hold": 68.94,
+        "hp_dmg": 1.413,
+        "rd": 0.685
+      },
+      "nana_full": {
+        "hold": 65.53,
+        "hp_dmg": 1.4,
+        "rd": 0.634
+      },
+      "oracle_lookahead": {
+        "hold": 74.47,
+        "hp_dmg": 0.979,
+        "rd": 1.06
+      }
+    },
+    "m05": {
+      "n": 233,
+      "ml_raw": {
+        "hold": 69.1,
+        "hp_dmg": 1.416,
+        "rd": 0.751
+      },
+      "ml_guarded": {
+        "hold": 65.67,
+        "hp_dmg": 1.541,
+        "rd": 0.742
+      },
+      "tactical_blue_turtle": {
+        "hold": 68.67,
+        "hp_dmg": 1.545,
+        "rd": 0.893
+      },
+      "tactical_auto": {
+        "hold": 69.1,
+        "hp_dmg": 1.519,
+        "rd": 0.876
+      },
+      "old_rule_v7": {
+        "hold": 72.1,
+        "hp_dmg": 1.193,
+        "rd": 0.897
+      },
+      "nana_tile": {
+        "hold": 77.25,
+        "hp_dmg": 0.961,
+        "rd": 0.258
+      },
+      "nana_tile_guarded": {
+        "hold": 76.39,
+        "hp_dmg": 1.03,
+        "rd": 0.283
+      },
+      "nana_tile:fast": {
+        "hold": 76.82,
+        "hp_dmg": 0.944,
+        "rd": 0.253
+      },
+      "nana_full": {
+        "hold": 77.68,
+        "hp_dmg": 0.888,
+        "rd": 0.245
+      },
+      "oracle_lookahead": {
+        "hold": 80.69,
+        "hp_dmg": 0.622,
+        "rd": 0.601
+      }
+    },
+    "m06": {
+      "n": 321,
+      "ml_raw": {
+        "hold": 76.32,
+        "hp_dmg": 1.022,
+        "rd": 0.355
+      },
+      "ml_guarded": {
+        "hold": 67.91,
+        "hp_dmg": 1.421,
+        "rd": 0.231
+      },
+      "tactical_blue_turtle": {
+        "hold": 73.52,
+        "hp_dmg": 1.174,
+        "rd": 0.262
+      },
+      "tactical_auto": {
+        "hold": 73.21,
+        "hp_dmg": 1.187,
+        "rd": 0.249
+      },
+      "old_rule_v7": {
+        "hold": 81.31,
+        "hp_dmg": 0.773,
+        "rd": 0.249
+      },
+      "nana_tile": {
+        "hold": 84.74,
+        "hp_dmg": 0.632,
+        "rd": 0.134
+      },
+      "nana_tile_guarded": {
+        "hold": 85.05,
+        "hp_dmg": 0.657,
+        "rd": 0.097
+      },
+      "nana_tile:fast": {
+        "hold": 83.18,
+        "hp_dmg": 0.673,
+        "rd": 0.143
+      },
+      "nana_full": {
+        "hold": 84.42,
+        "hp_dmg": 0.626,
+        "rd": 0.137
+      },
+      "oracle_lookahead": {
+        "hold": 87.54,
+        "hp_dmg": 0.548,
+        "rd": 0.221
+      }
+    },
+    "m10": {
+      "n": 93,
+      "ml_raw": {
+        "hold": 76.34,
+        "hp_dmg": 0.828,
+        "rd": 0.559
+      },
+      "ml_guarded": {
+        "hold": 69.89,
+        "hp_dmg": 1.108,
+        "rd": 0.57
+      },
+      "tactical_blue_turtle": {
+        "hold": 74.19,
+        "hp_dmg": 1.247,
+        "rd": 0.323
+      },
+      "tactical_auto": {
+        "hold": 72.04,
+        "hp_dmg": 1.591,
+        "rd": 0.344
+      },
+      "old_rule_v7": {
+        "hold": 75.27,
+        "hp_dmg": 0.914,
+        "rd": 0.473
+      },
+      "nana_tile": {
+        "hold": 82.8,
+        "hp_dmg": 0.699,
+        "rd": 0.323
+      },
+      "nana_tile_guarded": {
+        "hold": 82.8,
+        "hp_dmg": 0.688,
+        "rd": 0.312
+      },
+      "nana_tile:fast": {
+        "hold": 80.65,
+        "hp_dmg": 0.731,
+        "rd": 0.376
+      },
+      "nana_full": {
+        "hold": 83.87,
+        "hp_dmg": 0.677,
+        "rd": 0.366
+      },
+      "oracle_lookahead": {
+        "hold": 86.02,
+        "hp_dmg": 0.505,
+        "rd": 0.559
+      }
+    },
+    "m11": {
+      "n": 521,
+      "ml_raw": {
+        "hold": 68.14,
+        "hp_dmg": 1.39,
+        "rd": 0.424
+      },
+      "ml_guarded": {
+        "hold": 57.97,
+        "hp_dmg": 1.712,
+        "rd": 0.453
+      },
+      "tactical_blue_turtle": {
+        "hold": 70.63,
+        "hp_dmg": 1.263,
+        "rd": 0.441
+      },
+      "tactical_auto": {
+        "hold": 69.29,
+        "hp_dmg": 1.307,
+        "rd": 0.441
+      },
+      "old_rule_v7": {
+        "hold": 72.74,
+        "hp_dmg": 1.179,
+        "rd": 0.37
+      },
+      "nana_tile": {
+        "hold": 77.93,
+        "hp_dmg": 0.846,
+        "rd": 0.251
+      },
+      "nana_tile_guarded": {
+        "hold": 77.35,
+        "hp_dmg": 0.912,
+        "rd": 0.25
+      },
+      "nana_tile:fast": {
+        "hold": 78.31,
+        "hp_dmg": 0.818,
+        "rd": 0.259
+      },
+      "nana_full": {
+        "hold": 79.27,
+        "hp_dmg": 0.758,
+        "rd": 0.29
+      },
+      "oracle_lookahead": {
+        "hold": 83.11,
+        "hp_dmg": 0.526,
+        "rd": 0.411
+      }
+    },
+    "m12": {
+      "n": 249,
+      "ml_raw": {
+        "hold": 65.46,
+        "hp_dmg": 1.49,
+        "rd": 0.522
+      },
+      "ml_guarded": {
+        "hold": 59.84,
+        "hp_dmg": 2.004,
+        "rd": 0.783
+      },
+      "tactical_blue_turtle": {
+        "hold": 74.3,
+        "hp_dmg": 1.221,
+        "rd": 0.614
+      },
+      "tactical_auto": {
+        "hold": 73.49,
+        "hp_dmg": 1.249,
+        "rd": 0.614
+      },
+      "old_rule_v7": {
+        "hold": 76.31,
+        "hp_dmg": 1.076,
+        "rd": 0.578
+      },
+      "nana_tile": {
+        "hold": 80.32,
+        "hp_dmg": 1.024,
+        "rd": 0.253
+      },
+      "nana_tile_guarded": {
+        "hold": 81.12,
+        "hp_dmg": 1.004,
+        "rd": 0.289
+      },
+      "nana_tile:fast": {
+        "hold": 78.31,
+        "hp_dmg": 1.1,
+        "rd": 0.277
+      },
+      "nana_full": {
+        "hold": 81.12,
+        "hp_dmg": 1.004,
+        "rd": 0.285
+      },
+      "oracle_lookahead": {
+        "hold": 85.54,
+        "hp_dmg": 0.602,
+        "rd": 0.61
+      }
+    }
+  },
+  "by_bucket": {
+    "all": {
+      "n": 2154,
+      "ml_raw": {
+        "hold": 68.71,
+        "hp_dmg": 1.352,
+        "rd": 0.567,
+        "od": 1.279,
+        "boss_clr": 3.2,
+        "boss_dmg": 5.61,
+        "witness": 6.3,
+        "ms": 0.41
+      },
+      "ml_guarded": {
+        "hold": 62.07,
+        "hp_dmg": 1.683,
+        "rd": 0.603,
+        "od": 1.214,
+        "boss_clr": 3.11,
+        "boss_dmg": 5.28,
+        "witness": 6.55,
+        "ms": 0.1
+      },
+      "tactical_blue_turtle": {
+        "hold": 70.24,
+        "hp_dmg": 1.305,
+        "rd": 0.602,
+        "od": 1.317,
+        "boss_clr": 2.92,
+        "boss_dmg": 5.53,
+        "witness": 4.84,
+        "ms": 0.54
+      },
+      "tactical_auto": {
+        "hold": 69.03,
+        "hp_dmg": 1.427,
+        "rd": 0.601,
+        "od": 1.32,
+        "boss_clr": 1.76,
+        "boss_dmg": 4.03,
+        "witness": 4.83,
+        "ms": 0.49
+      },
+      "old_rule_v7": {
+        "hold": 74.05,
+        "hp_dmg": 1.125,
+        "rd": 0.583,
+        "od": 1.248,
+        "boss_clr": 3.06,
+        "boss_dmg": 5.77,
+        "witness": 5.38,
+        "ms": 1.14
+      },
+      "nana_tile": {
+        "hold": 77.62,
+        "hp_dmg": 0.903,
+        "rd": 0.284,
+        "od": 0.751,
+        "boss_clr": 4.78,
+        "boss_dmg": 6.54,
+        "witness": 7.2,
+        "ms": 26.78
+      },
+      "nana_tile_guarded": {
+        "hold": 77.81,
+        "hp_dmg": 0.919,
+        "rd": 0.289,
+        "od": 0.753,
+        "boss_clr": 4.87,
+        "boss_dmg": 6.61,
+        "witness": 6.86,
+        "ms": 23.14
+      },
+      "nana_tile:fast": {
+        "hold": 77.16,
+        "hp_dmg": 0.919,
+        "rd": 0.302,
+        "od": 0.778,
+        "boss_clr": 4.69,
+        "boss_dmg": 6.55,
+        "witness": 7.21,
+        "ms": 10.14
+      },
+      "nana_full": {
+        "hold": 78.32,
+        "hp_dmg": 0.866,
+        "rd": 0.304,
+        "od": 0.736,
+        "boss_clr": 4.97,
+        "boss_dmg": 6.63,
+        "witness": 7.4,
+        "ms": 63.99
+      },
+      "oracle_lookahead": {
+        "hold": 82.73,
+        "hp_dmg": 0.616,
+        "rd": 0.521,
+        "od": 1.075,
+        "boss_clr": 4.78,
+        "boss_dmg": 6.59,
+        "witness": 6.6,
+        "ms": 44.14
+      }
+    },
+    "R1_R9": {
+      "n": 1420,
+      "ml_raw": {
+        "hold": 75.42,
+        "hp_dmg": 0.825,
+        "rd": 0.346,
+        "od": 0.885,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 2.2,
+        "ms": 0.34
+      },
+      "ml_guarded": {
+        "hold": 67.54,
+        "hp_dmg": 1.107,
+        "rd": 0.39,
+        "od": 0.856,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 2.28,
+        "ms": 0.08
+      },
+      "tactical_blue_turtle": {
+        "hold": 76.76,
+        "hp_dmg": 0.737,
+        "rd": 0.351,
+        "od": 0.894,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 2.26,
+        "ms": 0.47
+      },
+      "tactical_auto": {
+        "hold": 76.76,
+        "hp_dmg": 0.737,
+        "rd": 0.351,
+        "od": 0.894,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 2.26,
+        "ms": 0.42
+      },
+      "old_rule_v7": {
+        "hold": 81.41,
+        "hp_dmg": 0.608,
+        "rd": 0.339,
+        "od": 0.82,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 2.41,
+        "ms": 0.98
+      },
+      "nana_tile": {
+        "hold": 82.61,
+        "hp_dmg": 0.532,
+        "rd": 0.175,
+        "od": 0.501,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 2.88,
+        "ms": 22.24
+      },
+      "nana_tile_guarded": {
+        "hold": 82.82,
+        "hp_dmg": 0.532,
+        "rd": 0.164,
+        "od": 0.484,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 2.69,
+        "ms": 18.65
+      },
+      "nana_tile:fast": {
+        "hold": 82.46,
+        "hp_dmg": 0.542,
+        "rd": 0.176,
+        "od": 0.51,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 2.82,
+        "ms": 8.5
+      },
+      "nana_full": {
+        "hold": 83.03,
+        "hp_dmg": 0.513,
+        "rd": 0.186,
+        "od": 0.502,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 2.91,
+        "ms": 51.88
+      },
+      "oracle_lookahead": {
+        "hold": 87.54,
+        "hp_dmg": 0.341,
+        "rd": 0.353,
+        "od": 0.768,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 2.43,
+        "ms": 28.29
+      }
+    },
+    "R10_R13": {
+      "n": 575,
+      "ml_raw": {
+        "hold": 61.74,
+        "hp_dmg": 2.59,
+        "rd": 1.11,
+        "od": 2.224,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 12.69,
+        "ms": 0.53
+      },
+      "ml_guarded": {
+        "hold": 57.22,
+        "hp_dmg": 3.045,
+        "rd": 1.144,
+        "od": 2.089,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 13.15,
+        "ms": 0.12
+      },
+      "tactical_blue_turtle": {
+        "hold": 64.87,
+        "hp_dmg": 2.624,
+        "rd": 1.228,
+        "od": 2.33,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 10.21,
+        "ms": 0.68
+      },
+      "tactical_auto": {
+        "hold": 64.87,
+        "hp_dmg": 2.624,
+        "rd": 1.228,
+        "od": 2.33,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 10.21,
+        "ms": 0.61
+      },
+      "old_rule_v7": {
+        "hold": 67.65,
+        "hp_dmg": 2.195,
+        "rd": 1.174,
+        "od": 2.219,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 11.04,
+        "ms": 1.45
+      },
+      "nana_tile": {
+        "hold": 72.52,
+        "hp_dmg": 1.795,
+        "rd": 0.543,
+        "od": 1.275,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 15.25,
+        "ms": 35.08
+      },
+      "nana_tile_guarded": {
+        "hold": 72.35,
+        "hp_dmg": 1.859,
+        "rd": 0.588,
+        "od": 1.339,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 14.37,
+        "ms": 31.02
+      },
+      "nana_tile:fast": {
+        "hold": 71.65,
+        "hp_dmg": 1.824,
+        "rd": 0.61,
+        "od": 1.351,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 14.94,
+        "ms": 13.09
+      },
+      "nana_full": {
+        "hold": 73.22,
+        "hp_dmg": 1.723,
+        "rd": 0.588,
+        "od": 1.28,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 15.59,
+        "ms": 86.01
+      },
+      "oracle_lookahead": {
+        "hold": 79.3,
+        "hp_dmg": 1.162,
+        "rd": 0.91,
+        "od": 1.758,
+        "boss_clr": 0.0,
+        "boss_dmg": 0.0,
+        "witness": 13.48,
+        "ms": 64.95
+      }
+    },
+    "R14_boss": {
+      "n": 110,
+      "ml_raw": {
+        "hold": 32.73,
+        "hp_dmg": 1.636,
+        "rd": 0.382,
+        "od": 0.982,
+        "boss_clr": 46.36,
+        "boss_dmg": 76.41,
+        "witness": 17.84,
+        "ms": 0.53
+      },
+      "ml_guarded": {
+        "hold": 30.0,
+        "hp_dmg": 2.027,
+        "rd": 0.355,
+        "od": 0.918,
+        "boss_clr": 46.36,
+        "boss_dmg": 72.54,
+        "witness": 17.45,
+        "ms": 0.12
+      },
+      "tactical_blue_turtle": {
+        "hold": 32.73,
+        "hp_dmg": 1.682,
+        "rd": 0.409,
+        "od": 1.1,
+        "boss_clr": 44.55,
+        "boss_dmg": 75.67,
+        "witness": 9.37,
+        "ms": 0.68
+      },
+      "tactical_auto": {
+        "hold": 14.55,
+        "hp_dmg": 3.782,
+        "rd": 0.464,
+        "od": 1.236,
+        "boss_clr": 27.27,
+        "boss_dmg": 56.96,
+        "witness": 6.38,
+        "ms": 0.62
+      },
+      "old_rule_v7": {
+        "hold": 30.91,
+        "hp_dmg": 2.082,
+        "rd": 0.427,
+        "od": 1.227,
+        "boss_clr": 45.45,
+        "boss_dmg": 78.88,
+        "witness": 11.86,
+        "ms": 1.43
+      },
+      "nana_tile": {
+        "hold": 49.09,
+        "hp_dmg": 1.018,
+        "rd": 0.218,
+        "od": 0.736,
+        "boss_clr": 68.18,
+        "boss_dmg": 89.86,
+        "witness": 16.13,
+        "ms": 38.01
+      },
+      "nana_tile_guarded": {
+        "hold": 50.91,
+        "hp_dmg": 1.009,
+        "rd": 0.218,
+        "od": 0.727,
+        "boss_clr": 70.0,
+        "boss_dmg": 90.0,
+        "witness": 16.3,
+        "ms": 35.81
+      },
+      "nana_tile:fast": {
+        "hold": 47.27,
+        "hp_dmg": 1.036,
+        "rd": 0.236,
+        "od": 0.809,
+        "boss_clr": 67.27,
+        "boss_dmg": 89.18,
+        "witness": 16.89,
+        "ms": 14.47
+      },
+      "nana_full": {
+        "hold": 50.0,
+        "hp_dmg": 0.982,
+        "rd": 0.218,
+        "od": 0.627,
+        "boss_clr": 68.18,
+        "boss_dmg": 89.22,
+        "witness": 15.8,
+        "ms": 93.76
+      },
+      "oracle_lookahead": {
+        "hold": 48.18,
+        "hp_dmg": 1.255,
+        "rd": 0.491,
+        "od": 1.064,
+        "boss_clr": 66.36,
+        "boss_dmg": 89.73,
+        "witness": 17.38,
+        "ms": 112.62
+      }
+    },
+    "R15_boss": {
+      "n": 49,
+      "ml_raw": {
+        "hold": 36.73,
+        "hp_dmg": 1.469,
+        "rd": 1.02,
+        "od": 2.286,
+        "boss_clr": 36.73,
+        "boss_dmg": 75.2,
+        "witness": 24.22,
+        "ms": 0.51
+      },
+      "ml_guarded": {
+        "hold": 32.65,
+        "hp_dmg": 1.633,
+        "rd": 0.959,
+        "od": 2.02,
+        "boss_clr": 32.65,
+        "boss_dmg": 69.23,
+        "witness": 28.55,
+        "ms": 0.12
+      },
+      "tactical_blue_turtle": {
+        "hold": 28.57,
+        "hp_dmg": 1.449,
+        "rd": 0.959,
+        "od": 2.163,
+        "boss_clr": 28.57,
+        "boss_dmg": 73.04,
+        "witness": 6.29,
+        "ms": 0.61
+      },
+      "tactical_auto": {
+        "hold": 16.33,
+        "hp_dmg": 2.082,
+        "rd": 0.796,
+        "od": 1.98,
+        "boss_clr": 16.33,
+        "boss_dmg": 49.08,
+        "witness": 12.71,
+        "ms": 0.58
+      },
+      "old_rule_v7": {
+        "hold": 32.65,
+        "hp_dmg": 1.429,
+        "rd": 1.082,
+        "od": 2.327,
+        "boss_clr": 32.65,
+        "boss_dmg": 76.49,
+        "witness": 10.8,
+        "ms": 1.37
+      },
+      "nana_tile": {
+        "hold": 57.14,
+        "hp_dmg": 0.918,
+        "rd": 0.571,
+        "od": 1.898,
+        "boss_clr": 57.14,
+        "boss_dmg": 85.81,
+        "witness": 18.0,
+        "ms": 36.04
+      },
+      "nana_tile_guarded": {
+        "hold": 57.14,
+        "hp_dmg": 0.918,
+        "rd": 0.551,
+        "od": 1.735,
+        "boss_clr": 57.14,
+        "boss_dmg": 88.58,
+        "witness": 18.24,
+        "ms": 32.47
+      },
+      "nana_tile:fast": {
+        "hold": 55.1,
+        "hp_dmg": 0.959,
+        "rd": 0.49,
+        "od": 1.735,
+        "boss_clr": 55.1,
+        "boss_dmg": 87.91,
+        "witness": 21.9,
+        "ms": 13.28
+      },
+      "nana_full": {
+        "hold": 65.31,
+        "hp_dmg": 0.776,
+        "rd": 0.592,
+        "od": 1.388,
+        "boss_clr": 65.31,
+        "boss_dmg": 91.17,
+        "witness": 22.84,
+        "ms": 89.54
+      },
+      "oracle_lookahead": {
+        "hold": 61.22,
+        "hp_dmg": 0.755,
+        "rd": 0.918,
+        "od": 1.98,
+        "boss_clr": 61.22,
+        "boss_dmg": 88.23,
+        "witness": 22.49,
+        "ms": 105.59
+      }
+    },
+    "flying": {
+      "n": 222,
+      "ml_raw": {
+        "hold": 30.18,
+        "hp_dmg": 3.432,
+        "rd": 1.131,
+        "od": 1.378,
+        "boss_clr": 8.56,
+        "boss_dmg": 11.55,
+        "witness": 4.53,
+        "ms": 0.52
+      },
+      "ml_guarded": {
+        "hold": 29.73,
+        "hp_dmg": 3.698,
+        "rd": 1.257,
+        "od": 1.455,
+        "boss_clr": 9.01,
+        "boss_dmg": 11.65,
+        "witness": 4.64,
+        "ms": 0.11
+      },
+      "tactical_blue_turtle": {
+        "hold": 30.63,
+        "hp_dmg": 3.302,
+        "rd": 1.189,
+        "od": 1.405,
+        "boss_clr": 7.66,
+        "boss_dmg": 12.33,
+        "witness": 4.14,
+        "ms": 0.71
+      },
+      "tactical_auto": {
+        "hold": 29.73,
+        "hp_dmg": 3.32,
+        "rd": 1.176,
+        "od": 1.365,
+        "boss_clr": 6.31,
+        "boss_dmg": 11.08,
+        "witness": 4.24,
+        "ms": 0.65
+      },
+      "old_rule_v7": {
+        "hold": 35.14,
+        "hp_dmg": 3.077,
+        "rd": 1.18,
+        "od": 1.374,
+        "boss_clr": 9.01,
+        "boss_dmg": 12.24,
+        "witness": 4.18,
+        "ms": 1.44
+      },
+      "nana_tile": {
+        "hold": 34.68,
+        "hp_dmg": 2.905,
+        "rd": 0.842,
+        "od": 1.068,
+        "boss_clr": 11.26,
+        "boss_dmg": 13.15,
+        "witness": 5.58,
+        "ms": 34.83
+      },
+      "nana_tile_guarded": {
+        "hold": 35.59,
+        "hp_dmg": 2.901,
+        "rd": 0.847,
+        "od": 1.009,
+        "boss_clr": 11.26,
+        "boss_dmg": 12.96,
+        "witness": 4.96,
+        "ms": 31.83
+      },
+      "nana_tile:fast": {
+        "hold": 35.59,
+        "hp_dmg": 3.068,
+        "rd": 0.914,
+        "od": 1.113,
+        "boss_clr": 12.16,
+        "boss_dmg": 13.28,
+        "witness": 5.55,
+        "ms": 12.87
+      },
+      "nana_full": {
+        "hold": 35.14,
+        "hp_dmg": 2.851,
+        "rd": 0.824,
+        "od": 1.005,
+        "boss_clr": 11.26,
+        "boss_dmg": 13.28,
+        "witness": 4.73,
+        "ms": 85.65
+      },
+      "oracle_lookahead": {
+        "hold": 46.85,
+        "hp_dmg": 2.068,
+        "rd": 0.946,
+        "od": 1.194,
+        "boss_clr": 11.26,
+        "boss_dmg": 13.59,
+        "witness": 5.55,
+        "ms": 68.23
+      }
+    },
+    "ranged_hi": {
+      "n": 558,
+      "ml_raw": {
+        "hold": 57.71,
+        "hp_dmg": 2.0,
+        "rd": 1.24,
+        "od": 1.858,
+        "boss_clr": 4.48,
+        "boss_dmg": 6.74,
+        "witness": 5.2,
+        "ms": 0.44
+      },
+      "ml_guarded": {
+        "hold": 51.97,
+        "hp_dmg": 2.251,
+        "rd": 1.283,
+        "od": 1.805,
+        "boss_clr": 4.84,
+        "boss_dmg": 6.81,
+        "witness": 5.96,
+        "ms": 0.1
+      },
+      "tactical_blue_turtle": {
+        "hold": 59.32,
+        "hp_dmg": 1.855,
+        "rd": 1.315,
+        "od": 1.912,
+        "boss_clr": 4.12,
+        "boss_dmg": 7.19,
+        "witness": 4.48,
+        "ms": 0.58
+      },
+      "tactical_auto": {
+        "hold": 58.6,
+        "hp_dmg": 1.885,
+        "rd": 1.297,
+        "od": 1.909,
+        "boss_clr": 3.23,
+        "boss_dmg": 6.13,
+        "witness": 5.01,
+        "ms": 0.55
+      },
+      "old_rule_v7": {
+        "hold": 62.72,
+        "hp_dmg": 1.661,
+        "rd": 1.349,
+        "od": 1.842,
+        "boss_clr": 4.84,
+        "boss_dmg": 7.21,
+        "witness": 5.06,
+        "ms": 1.27
+      },
+      "nana_tile": {
+        "hold": 66.49,
+        "hp_dmg": 1.446,
+        "rd": 0.656,
+        "od": 1.056,
+        "boss_clr": 5.91,
+        "boss_dmg": 7.66,
+        "witness": 6.38,
+        "ms": 30.12
+      },
+      "nana_tile_guarded": {
+        "hold": 66.49,
+        "hp_dmg": 1.468,
+        "rd": 0.672,
+        "od": 1.038,
+        "boss_clr": 6.27,
+        "boss_dmg": 7.84,
+        "witness": 6.01,
+        "ms": 25.9
+      },
+      "nana_tile:fast": {
+        "hold": 66.31,
+        "hp_dmg": 1.525,
+        "rd": 0.703,
+        "od": 1.1,
+        "boss_clr": 6.27,
+        "boss_dmg": 7.86,
+        "witness": 6.45,
+        "ms": 11.12
+      },
+      "nana_full": {
+        "hold": 66.67,
+        "hp_dmg": 1.407,
+        "rd": 0.728,
+        "od": 1.097,
+        "boss_clr": 6.45,
+        "boss_dmg": 8.08,
+        "witness": 6.42,
+        "ms": 74.29
+      },
+      "oracle_lookahead": {
+        "hold": 74.37,
+        "hp_dmg": 0.953,
+        "rd": 0.975,
+        "od": 1.443,
+        "boss_clr": 6.45,
+        "boss_dmg": 8.13,
+        "witness": 6.25,
+        "ms": 49.62
+      }
+    }
+  },
+  "elapsed_sec": 44.53,
+  "by_source": {
+    "phase1_ban_oracle_dagger": {
+      "n": 1003,
+      "n_boss": 83,
+      "ml_raw": {
+        "hold": 69.29,
+        "boss_clr": 46.99,
+        "rd": 0.501
+      },
+      "ml_guarded": {
+        "hold": 63.41,
+        "boss_clr": 49.4,
+        "rd": 0.519
+      },
+      "old_rule_v7": {
+        "hold": 74.68,
+        "boss_clr": 49.4,
+        "rd": 0.499
+      },
+      "nana_tile": {
+        "hold": 77.87,
+        "boss_clr": 73.49,
+        "rd": 0.264
+      },
+      "nana_tile:fast": {
+        "hold": 77.47,
+        "boss_clr": 72.29,
+        "rd": 0.267
+      },
+      "nana_full": {
+        "hold": 78.66,
+        "boss_clr": 77.11,
+        "rd": 0.278
+      },
+      "oracle_lookahead": {
+        "hold": 82.35,
+        "boss_clr": 74.7,
+        "rd": 0.456
+      }
+    },
+    "v8_v311_solo20_nolock_aegir": {
+      "n": 118,
+      "n_boss": 2,
+      "ml_raw": {
+        "hold": 67.8,
+        "boss_clr": 0.0,
+        "rd": 0.39
+      },
+      "ml_guarded": {
+        "hold": 60.17,
+        "boss_clr": 0.0,
+        "rd": 0.356
+      },
+      "old_rule_v7": {
+        "hold": 69.49,
+        "boss_clr": 0.0,
+        "rd": 0.203
+      },
+      "nana_tile": {
+        "hold": 75.42,
+        "boss_clr": 0.0,
+        "rd": 0.119
+      },
+      "nana_tile:fast": {
+        "hold": 72.03,
+        "boss_clr": 0.0,
+        "rd": 0.127
+      },
+      "nana_full": {
+        "hold": 72.03,
+        "boss_clr": 0.0,
+        "rd": 0.102
+      },
+      "oracle_lookahead": {
+        "hold": 77.12,
+        "boss_clr": 0.0,
+        "rd": 0.331
+      }
+    },
+    "v8_v311_solo20_nolock_iberia": {
+      "n": 142,
+      "n_boss": 13,
+      "ml_raw": {
+        "hold": 66.9,
+        "boss_clr": 23.08,
+        "rd": 0.754
+      },
+      "ml_guarded": {
+        "hold": 67.61,
+        "boss_clr": 30.77,
+        "rd": 0.817
+      },
+      "old_rule_v7": {
+        "hold": 74.65,
+        "boss_clr": 23.08,
+        "rd": 0.894
+      },
+      "nana_tile": {
+        "hold": 79.58,
+        "boss_clr": 46.15,
+        "rd": 0.5
+      },
+      "nana_tile:fast": {
+        "hold": 78.87,
+        "boss_clr": 38.46,
+        "rd": 0.444
+      },
+      "nana_full": {
+        "hold": 77.46,
+        "boss_clr": 30.77,
+        "rd": 0.451
+      },
+      "oracle_lookahead": {
+        "hold": 85.92,
+        "boss_clr": 53.85,
+        "rd": 0.627
+      }
+    },
+    "v8_v311_solo20_nolock_kjerag": {
+      "n": 132,
+      "n_boss": 9,
+      "ml_raw": {
+        "hold": 75.76,
+        "boss_clr": 33.33,
+        "rd": 0.432
+      },
+      "ml_guarded": {
+        "hold": 68.18,
+        "boss_clr": 33.33,
+        "rd": 0.424
+      },
+      "old_rule_v7": {
+        "hold": 74.24,
+        "boss_clr": 11.11,
+        "rd": 0.53
+      },
+      "nana_tile": {
+        "hold": 79.55,
+        "boss_clr": 55.56,
+        "rd": 0.25
+      },
+      "nana_tile:fast": {
+        "hold": 80.3,
+        "boss_clr": 55.56,
+        "rd": 0.273
+      },
+      "nana_full": {
+        "hold": 81.82,
+        "boss_clr": 66.67,
+        "rd": 0.258
+      },
+      "oracle_lookahead": {
+        "hold": 86.36,
+        "boss_clr": 44.44,
+        "rd": 0.371
+      }
+    },
+    "v8_v311_solo20_nolock_leithanien": {
+      "n": 117,
+      "n_boss": 6,
+      "ml_raw": {
+        "hold": 54.7,
+        "boss_clr": 16.67,
+        "rd": 1.325
+      },
+      "ml_guarded": {
+        "hold": 56.41,
+        "boss_clr": 16.67,
+        "rd": 1.427
+      },
+      "old_rule_v7": {
+        "hold": 63.25,
+        "boss_clr": 16.67,
+        "rd": 1.41
+      },
+      "nana_tile": {
+        "hold": 68.38,
+        "boss_clr": 16.67,
+        "rd": 0.624
+      },
+      "nana_tile:fast": {
+        "hold": 66.67,
+        "boss_clr": 33.33,
+        "rd": 0.795
+      },
+      "nana_full": {
+        "hold": 67.52,
+        "boss_clr": 16.67,
+        "rd": 0.709
+      },
+      "oracle_lookahead": {
+        "hold": 75.21,
+        "boss_clr": 16.67,
+        "rd": 1.265
+      }
+    },
+    "v8_v311_solo20_nolock_sargon": {
+      "n": 121,
+      "n_boss": 5,
+      "ml_raw": {
+        "hold": 72.73,
+        "boss_clr": 60.0,
+        "rd": 0.595
+      },
+      "ml_guarded": {
+        "hold": 57.02,
+        "boss_clr": 20.0,
+        "rd": 0.736
+      },
+      "old_rule_v7": {
+        "hold": 78.51,
+        "boss_clr": 40.0,
+        "rd": 0.57
+      },
+      "nana_tile": {
+        "hold": 80.99,
+        "boss_clr": 60.0,
+        "rd": 0.264
+      },
+      "nana_tile:fast": {
+        "hold": 80.99,
+        "boss_clr": 60.0,
+        "rd": 0.339
+      },
+      "nana_full": {
+        "hold": 83.47,
+        "boss_clr": 60.0,
+        "rd": 0.331
+      },
+      "oracle_lookahead": {
+        "hold": 84.3,
+        "boss_clr": 40.0,
+        "rd": 0.661
+      }
+    },
+    "v8_v311_solo20_nolock_siracusa": {
+      "n": 128,
+      "n_boss": 8,
+      "ml_raw": {
+        "hold": 66.41,
+        "boss_clr": 37.5,
+        "rd": 1.195
+      },
+      "ml_guarded": {
+        "hold": 62.5,
+        "boss_clr": 12.5,
+        "rd": 1.328
+      },
+      "old_rule_v7": {
+        "hold": 77.34,
+        "boss_clr": 25.0,
+        "rd": 1.398
+      },
+      "nana_tile": {
+        "hold": 78.12,
+        "boss_clr": 37.5,
+        "rd": 0.602
+      },
+      "nana_tile:fast": {
+        "hold": 76.56,
+        "boss_clr": 37.5,
+        "rd": 0.617
+      },
+      "nana_full": {
+        "hold": 80.47,
+        "boss_clr": 50.0,
+        "rd": 0.617
+      },
+      "oracle_lookahead": {
+        "hold": 85.94,
+        "boss_clr": 50.0,
+        "rd": 1.289
+      }
+    },
+    "v8_v311_solo20_nolock_ursus": {
+      "n": 133,
+      "n_boss": 9,
+      "ml_raw": {
+        "hold": 62.41,
+        "boss_clr": 22.22,
+        "rd": 0.338
+      },
+      "ml_guarded": {
+        "hold": 66.17,
+        "boss_clr": 22.22,
+        "rd": 0.323
+      },
+      "old_rule_v7": {
+        "hold": 74.44,
+        "boss_clr": 44.44,
+        "rd": 0.391
+      },
+      "nana_tile": {
+        "hold": 75.94,
+        "boss_clr": 55.56,
+        "rd": 0.12
+      },
+      "nana_tile:fast": {
+        "hold": 77.44,
+        "boss_clr": 55.56,
+        "rd": 0.173
+      },
+      "nana_full": {
+        "hold": 80.45,
+        "boss_clr": 55.56,
+        "rd": 0.158
+      },
+      "oracle_lookahead": {
+        "hold": 81.95,
+        "boss_clr": 33.33,
+        "rd": 0.278
+      }
+    },
+    "v8_v311_solo20_nolock_victoria": {
+      "n": 139,
+      "n_boss": 14,
+      "ml_raw": {
+        "hold": 76.26,
+        "boss_clr": 71.43,
+        "rd": 0.353
+      },
+      "ml_guarded": {
+        "hold": 61.87,
+        "boss_clr": 71.43,
+        "rd": 0.446
+      },
+      "old_rule_v7": {
+        "hold": 81.29,
+        "boss_clr": 78.57,
+        "rd": 0.331
+      },
+      "nana_tile": {
+        "hold": 85.61,
+        "boss_clr": 92.86,
+        "rd": 0.137
+      },
+      "nana_tile:fast": {
+        "hold": 85.61,
+        "boss_clr": 92.86,
+        "rd": 0.158
+      },
+      "nana_full": {
+        "hold": 84.89,
+        "boss_clr": 92.86,
+        "rd": 0.209
+      },
+      "oracle_lookahead": {
+        "hold": 92.09,
+        "boss_clr": 100.0,
+        "rd": 0.273
+      }
+    },
+    "v8_v311_solo20_nolock_yan": {
+      "n": 121,
+      "n_boss": 10,
+      "ml_raw": {
+        "hold": 69.42,
+        "boss_clr": 50.0,
+        "rd": 0.289
+      },
+      "ml_guarded": {
+        "hold": 45.45,
+        "boss_clr": 40.0,
+        "rd": 0.264
+      },
+      "old_rule_v7": {
+        "hold": 66.12,
+        "boss_clr": 10.0,
+        "rd": 0.198
+      },
+      "nana_tile": {
+        "hold": 71.07,
+        "boss_clr": 60.0,
+        "rd": 0.099
+      },
+      "nana_tile:fast": {
+        "hold": 71.07,
+        "boss_clr": 50.0,
+        "rd": 0.091
+      },
+      "nana_full": {
+        "hold": 71.9,
+        "boss_clr": 70.0,
+        "rd": 0.116
+      },
+      "oracle_lookahead": {
+        "hold": 76.03,
+        "boss_clr": 60.0,
+        "rd": 0.174
+      }
+    }
+  }
+}

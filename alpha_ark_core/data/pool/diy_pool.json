@@ -1,0 +1,7 @@
+{
+  "_doc": "选择自编 pool for ECON_DIY=1 (econ/full/diy.mjs loadPoolConfig): the default when ECON_DIY_POOL is unset; ECON_DIY_POOL=all restores the whole pool the game offers. Setting of 2026-12-02: for now the 自选编队 offers two choices only; the model decides each match whether to bring each of them and in which tier slot (5 or 6; an owned operator fills one slot in all). skill: 1-based (S1-S3) as the game shows it; module: the uniEquipId (each has one module besides the 证章), \"default\" = the roster UI's default, null = none; tiers: optional, [5, 6] by default.",
+  "pool": [
+    { "charId": "char_4152_morphs", "name": "莫菲丝", "skill": 3, "module": "uniequip_002_morphs" },
+    { "charId": "char_1050_chen3", "name": "赤刃明霄陈", "skill": 3, "module": "uniequip_002_chen3" }
+  ]
+}
